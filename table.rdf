@@ -1,69 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
   xmlns:dct="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:prov="http://www.w3.org/ns/prov#"
-  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:cc="http://creativecommons.org/ns#"
   xmlns:vann="http://purl.org/vocab/vann/"
+  xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:cc="http://creativecommons.org/ns#"
 >
-  <owl:DatatypeProperty rdf:about="caption">
-    <rdfs:label xml:lang="en">caption</rdfs:label>
-    <rdfs:comment xml:lang="en">The caption of a table, image, etc. </rdfs:comment>
-    <rdfs:domain>
-      <owl:Class rdf:nodeID="nb836303534234f6da204ac9c66c58162b12">
-        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-        <owl:unionOf rdf:parseType="Collection">
-          <rdf:Description rdf:about="Table"/>
-          <rdf:Description rdf:about="Image"/>
-        </owl:unionOf>
-        <ns1:inDomainOf rdf:resource="caption"/>
-      </owl:Class>
-    </rdfs:domain>
-    <rdfs:isDefinedBy>
-      <owl:Ontology rdf:about="table">
-        <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-        <dct:contributor rdf:resource="edlira"/>
-        <dct:description xml:lang="en">The AEC3PO Table module describes tables as representations of data in rows and columns. Tables are described by captions.</dct:description>
-        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-26</dct:modified>
-        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-11-01</dct:modified>
-        <dct:title xml:lang="en">AEC3PO: Table</dct:title>
-        <owl:imports rdf:resource="document"/>
-        <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
-        <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
-        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-26</dct:created>
-      </owl:Ontology>
-    </rdfs:isDefinedBy>
-    <dct:title xml:lang="en">caption</dct:title>
-    <dct:description xml:lang="en">The caption of a table, image, etc. </dct:description>
-  </owl:DatatypeProperty>
-  <owl:Class rdf:about="Column">
+  <owl:Ontology rdf:about="table">
+    <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:contributor>
+      <prov:Agent rdf:about="edlira"/>
+    </dct:contributor>
+    <dct:description xml:lang="en">The AEC3PO Table module describes tables as representations of data in rows and columns. Tables are described by captions.</dct:description>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-26</dct:modified>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-11-01</dct:modified>
+    <dct:title xml:lang="en">AEC3PO: Table</dct:title>
+    <owl:imports rdf:resource="document"/>
+    <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-26</dct:created>
+  </owl:Ontology>
+  <owl:Class rdf:about="Row">
     <rdf:type>
       <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
         <ns1:hasMember rdf:resource="Container"/>
         <ns1:hasMember rdf:resource="Table"/>
-        <ns1:hasMember rdf:nodeID="nb836303534234f6da204ac9c66c58162b1"/>
-        <ns1:hasMember rdf:nodeID="nb836303534234f6da204ac9c66c58162b6"/>
-        <ns1:hasMember rdf:nodeID="nb836303534234f6da204ac9c66c58162b12"/>
+        <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb1"/>
+        <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb6"/>
+        <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb12"/>
         <ns1:hasMember rdf:resource="Column"/>
         <ns1:hasMember rdf:resource="Row"/>
         <ns1:hasMember rdf:resource="Cell"/>
       </rdf:Description>
     </rdf:type>
-    <rdfs:label xml:lang="en">Column</rdfs:label>
+    <rdfs:label xml:lang="en">Row</rdfs:label>
     <rdfs:subClassOf rdf:resource="Table"/>
-    <rdfs:comment>A column in a table.</rdfs:comment>
+    <rdfs:comment>A row in a table.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="table"/>
-    <dct:title xml:lang="en">Column</dct:title>
-    <dct:description>A column in a table.</dct:description>
+    <dct:title xml:lang="en">Row</dct:title>
+    <dct:description>A row in a table.</dct:description>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
-    <ns1:hasMember rdf:resource="Container"/>
-    <ns1:hasMember rdf:resource="Table"/>
-    <ns1:hasMember>
-      <owl:Class rdf:nodeID="nb836303534234f6da204ac9c66c58162b1">
+  <owl:ObjectProperty rdf:about="contains">
+    <rdfs:label xml:lang="en">Contains</rdfs:label>
+    <rdfs:comment xml:lang="en">A container contains a table and its caption. A table contains row, columns and other elements.</rdfs:comment>
+    <rdfs:domain>
+      <owl:Class rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb1">
         <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
         <owl:unionOf rdf:parseType="Collection">
           <rdf:Description rdf:about="Table"/>
@@ -73,9 +57,25 @@
         </owl:unionOf>
         <ns1:inDomainOf rdf:resource="contains"/>
       </owl:Class>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:Class rdf:nodeID="nb836303534234f6da204ac9c66c58162b6">
+    </rdfs:domain>
+    <rdfs:isDefinedBy rdf:resource="table"/>
+    <dct:title xml:lang="en">Contains</dct:title>
+    <dct:description xml:lang="en">A container contains a table and its caption. A table contains row, columns and other elements.</dct:description>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="Column">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Column</rdfs:label>
+    <rdfs:subClassOf rdf:resource="Table"/>
+    <rdfs:comment>A column in a table.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="table"/>
+    <dct:title xml:lang="en">Column</dct:title>
+    <dct:description>A column in a table.</dct:description>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="isContainedIn">
+    <rdfs:label xml:lang="en">is contained by</rdfs:label>
+    <rdfs:comment xml:lang="en">A table contains row, columns and other elements.</rdfs:comment>
+    <rdfs:range>
+      <owl:Class rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb6">
         <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
         <owl:unionOf rdf:parseType="Collection">
           <rdf:Description rdf:about="Table"/>
@@ -86,20 +86,36 @@
         </owl:unionOf>
         <ns1:inRangeOf rdf:resource="isContainedIn"/>
       </owl:Class>
-    </ns1:hasMember>
-    <ns1:hasMember rdf:nodeID="nb836303534234f6da204ac9c66c58162b12"/>
-    <ns1:hasMember rdf:resource="Column"/>
-    <ns1:hasMember rdf:resource="Row"/>
-    <ns1:hasMember rdf:resource="Cell"/>
-  </rdf:Description>
-  <owl:Class rdf:about="Row">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Row</rdfs:label>
-    <rdfs:subClassOf rdf:resource="Table"/>
-    <rdfs:comment>A row in a table.</rdfs:comment>
+    </rdfs:range>
     <rdfs:isDefinedBy rdf:resource="table"/>
-    <dct:title xml:lang="en">Row</dct:title>
-    <dct:description>A row in a table.</dct:description>
+    <dct:title xml:lang="en">is contained by</dct:title>
+    <dct:description xml:lang="en">A table contains row, columns and other elements.</dct:description>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="caption">
+    <rdfs:label xml:lang="en">caption</rdfs:label>
+    <rdfs:comment xml:lang="en">The caption of a table, image, etc. </rdfs:comment>
+    <rdfs:domain>
+      <owl:Class rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb12">
+        <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+        <owl:unionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="Table"/>
+          <rdf:Description rdf:about="Image"/>
+        </owl:unionOf>
+        <ns1:inDomainOf rdf:resource="caption"/>
+      </owl:Class>
+    </rdfs:domain>
+    <rdfs:isDefinedBy rdf:resource="table"/>
+    <dct:title xml:lang="en">caption</dct:title>
+    <dct:description xml:lang="en">The caption of a table, image, etc. </dct:description>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="Cell">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Cell</rdfs:label>
+    <rdfs:subClassOf rdf:resource="Table"/>
+    <rdfs:comment>A cell in a table. Cells are contained in rows and columns</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="table"/>
+    <dct:title xml:lang="en">Cell</dct:title>
+    <dct:description>A cell in a table. Cells are contained in rows and columns</dct:description>
   </owl:Class>
   <owl:Class rdf:about="Container">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
@@ -114,38 +130,16 @@
     <dct:title xml:lang="en">Container</dct:title>
     <dct:description>A rectangular shape within a document containing and object such as table, image, equation and their respective caption. (Inspired by DoCo ontology)</dct:description>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
-    <ns1:hasMember>
-      <owl:ObjectProperty rdf:about="contains">
-        <rdfs:label xml:lang="en">Contains</rdfs:label>
-        <rdfs:comment xml:lang="en">A container contains a table and its caption. A table contains row, columns and other elements.</rdfs:comment>
-        <rdfs:domain rdf:nodeID="nb836303534234f6da204ac9c66c58162b1"/>
-        <rdfs:isDefinedBy rdf:resource="table"/>
-        <dct:title xml:lang="en">Contains</dct:title>
-        <dct:description xml:lang="en">A container contains a table and its caption. A table contains row, columns and other elements.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:ObjectProperty rdf:about="isContainedIn">
-        <rdfs:label xml:lang="en">is contained by</rdfs:label>
-        <rdfs:comment xml:lang="en">A table contains row, columns and other elements.</rdfs:comment>
-        <rdfs:range rdf:nodeID="nb836303534234f6da204ac9c66c58162b6"/>
-        <rdfs:isDefinedBy rdf:resource="table"/>
-        <dct:title xml:lang="en">is contained by</dct:title>
-        <dct:description xml:lang="en">A table contains row, columns and other elements.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:hasMember>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
+    <ns1:hasMember rdf:resource="Container"/>
+    <ns1:hasMember rdf:resource="Table"/>
+    <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb1"/>
+    <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb6"/>
+    <ns1:hasMember rdf:nodeID="nc8d989a4c0c64068a9b43c4f6c22728eb12"/>
+    <ns1:hasMember rdf:resource="Column"/>
+    <ns1:hasMember rdf:resource="Row"/>
+    <ns1:hasMember rdf:resource="Cell"/>
   </rdf:Description>
-  <prov:Agent rdf:about="edlira"/>
-  <owl:Class rdf:about="Cell">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Cell</rdfs:label>
-    <rdfs:subClassOf rdf:resource="Table"/>
-    <rdfs:comment>A cell in a table. Cells are contained in rows and columns</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="table"/>
-    <dct:title xml:lang="en">Cell</dct:title>
-    <dct:description>A cell in a table. Cells are contained in rows and columns</dct:description>
-  </owl:Class>
   <owl:Class rdf:about="Table">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Table</rdfs:label>
@@ -157,10 +151,14 @@
     <ns1:superClassOf rdf:resource="Row"/>
     <ns1:superClassOf rdf:resource="Cell"/>
   </owl:Class>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <ns1:hasMember rdf:resource="table"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#DatatypeProperty">
     <ns1:hasMember rdf:resource="caption"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
-    <ns1:hasMember rdf:resource="table"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <ns1:hasMember rdf:resource="contains"/>
+    <ns1:hasMember rdf:resource="isContainedIn"/>
   </rdf:Description>
 </rdf:RDF>

@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <check_method_operators> ;
     rdfs:subClassOf skos:Concept,
         <CheckMethod> ;
-    owl:equivalentClass _:ncd40fcca593946c0922d72e5497c0bb1b1 ;
+    owl:equivalentClass _:n9e330af0e41845bd93dbf6113d6aa1afb1 ;
     ns1:hasMember <CheckMethodOperator-addition>,
         <CheckMethodOperator-division>,
         <CheckMethodOperator-exists>,
@@ -37,7 +37,7 @@ owl:ObjectProperty ns1:hasMember <hasOperator> .
 
 owl:Ontology ns1:hasMember <check_method_operators> .
 
-owl:Restriction ns1:hasMember _:ncd40fcca593946c0922d72e5497c0bb1b2 .
+owl:Restriction ns1:hasMember _:n9e330af0e41845bd93dbf6113d6aa1afb2 .
 
 skos:ConceptScheme ns1:hasMember <CheckMethodOperatorNomenclature> .
 
@@ -45,7 +45,7 @@ skos:ConceptScheme ns1:hasMember <CheckMethodOperatorNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasOperator> .
 
-owl:Class ns1:hasMember _:ncd40fcca593946c0922d72e5497c0bb1b1,
+owl:Class ns1:hasMember _:n9e330af0e41845bd93dbf6113d6aa1afb1,
         <CheckMethodOperator> .
 
 <CheckMethod> ns1:inRangeOf <hasOperator> ;
@@ -192,13 +192,13 @@ skos:Concept ns1:hasMember <CheckMethodOperator-addition>,
         <CheckMethodOperator-notExists>,
         <CheckMethodOperator-subtraction> .
 
-_:ncd40fcca593946c0922d72e5497c0bb1b3 rdf:first skos:Concept ;
-    rdf:rest ( _:ncd40fcca593946c0922d72e5497c0bb1b2 ) .
+_:n9e330af0e41845bd93dbf6113d6aa1afb3 rdf:first skos:Concept ;
+    rdf:rest ( _:n9e330af0e41845bd93dbf6113d6aa1afb2 ) .
 
-_:ncd40fcca593946c0922d72e5497c0bb1b1 a owl:Class ;
-    owl:intersectionOf _:ncd40fcca593946c0922d72e5497c0bb1b3 .
+_:n9e330af0e41845bd93dbf6113d6aa1afb1 a owl:Class ;
+    owl:intersectionOf _:n9e330af0e41845bd93dbf6113d6aa1afb3 .
 
-_:ncd40fcca593946c0922d72e5497c0bb1b2 a owl:Restriction ;
+_:n9e330af0e41845bd93dbf6113d6aa1afb2 a owl:Restriction ;
     owl:hasValue <CheckMethodOperatorNomenclature> ;
     owl:onProperty skos:inScheme .
 

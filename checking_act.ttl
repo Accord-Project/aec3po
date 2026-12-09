@@ -31,10 +31,10 @@
 
 """@en ;
     rdfs:isDefinedBy <checking_act> ;
-    rdfs:subClassOf _:n48cd45d74c6f4dddb05908134fc4f707b1,
-        _:n48cd45d74c6f4dddb05908134fc4f707b2,
-        _:n48cd45d74c6f4dddb05908134fc4f707b3,
-        _:n48cd45d74c6f4dddb05908134fc4f707b4,
+    rdfs:subClassOf _:n9d4ffe59c84b4fba92123412bb7b9ebfb1,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb2,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb3,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb4,
         dul:Event ;
     ns1:inDomainOf <checked>,
         <endTime>,
@@ -96,10 +96,10 @@ owl:ObjectProperty ns1:hasMember <checked>,
         <madeBy>,
         <usedMethod> .
 
-owl:Restriction ns1:hasMember _:n48cd45d74c6f4dddb05908134fc4f707b1,
-        _:n48cd45d74c6f4dddb05908134fc4f707b2,
-        _:n48cd45d74c6f4dddb05908134fc4f707b3,
-        _:n48cd45d74c6f4dddb05908134fc4f707b4 .
+owl:Restriction ns1:hasMember _:n9d4ffe59c84b4fba92123412bb7b9ebfb1,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb2,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb3,
+        _:n9d4ffe59c84b4fba92123412bb7b9ebfb4 .
 
 <hasReport> a owl:ObjectProperty ;
     rdfs:label "has report"@en ;
@@ -141,22 +141,22 @@ owl:Restriction ns1:hasMember _:n48cd45d74c6f4dddb05908134fc4f707b1,
     owl:imports <check_method>,
         <compliance_verification_report> .
 
-_:n48cd45d74c6f4dddb05908134fc4f707b1 a owl:Restriction ;
+_:n9d4ffe59c84b4fba92123412bb7b9ebfb1 a owl:Restriction ;
     owl:onProperty <usedMethod> ;
     owl:someValuesFrom <CheckMethod> ;
     ns1:superClassOf <CheckingAct> .
 
-_:n48cd45d74c6f4dddb05908134fc4f707b2 a owl:Restriction ;
+_:n9d4ffe59c84b4fba92123412bb7b9ebfb2 a owl:Restriction ;
     owl:onProperty <madeBy> ;
     owl:someValuesFrom <ProcessVerifier> ;
     ns1:superClassOf <CheckingAct> .
 
-_:n48cd45d74c6f4dddb05908134fc4f707b3 a owl:Restriction ;
+_:n9d4ffe59c84b4fba92123412bb7b9ebfb3 a owl:Restriction ;
     owl:onProperty <checked> ;
     owl:someValuesFrom owl:Thing ;
     ns1:superClassOf <CheckingAct> .
 
-_:n48cd45d74c6f4dddb05908134fc4f707b4 a owl:Restriction ;
+_:n9d4ffe59c84b4fba92123412bb7b9ebfb4 a owl:Restriction ;
     owl:onProperty <hasReport> ;
     owl:someValuesFrom <ComplianceVerificationReport> ;
     ns1:superClassOf <CheckingAct> .

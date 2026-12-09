@@ -19,7 +19,7 @@
     rdfs:comment "The AEC discipline to which something pertains." ;
     rdfs:isDefinedBy <discipline> ;
     rdfs:subClassOf skos:Concept ;
-    owl:equivalentClass _:na7de9198548b4c55afa6de393edb9ac4b1 ;
+    owl:equivalentClass _:n0a5b7963a195414da4ba2a9e2fc87150b1 ;
     ns1:hasMember <Discipline-architecture>,
         <Discipline-buildingServices>,
         <Discipline-construction>,
@@ -35,11 +35,11 @@ owl:ObjectProperty ns1:hasMember <hasDiscipline> .
 
 owl:Ontology ns1:hasMember <discipline> .
 
-owl:Restriction ns1:hasMember _:na7de9198548b4c55afa6de393edb9ac4b2 .
+owl:Restriction ns1:hasMember _:n0a5b7963a195414da4ba2a9e2fc87150b2 .
 
 skos:ConceptScheme ns1:hasMember <DisciplineNomenclature> .
 
-owl:Class ns1:hasMember _:na7de9198548b4c55afa6de393edb9ac4b1,
+owl:Class ns1:hasMember _:n0a5b7963a195414da4ba2a9e2fc87150b1,
         <Discipline> .
 
 <hasDiscipline> a owl:ObjectProperty ;
@@ -155,13 +155,13 @@ skos:Concept ns1:hasMember <Discipline-architecture>,
         <Discipline-planning>,
         <Discipline-structuralEngineering> .
 
-_:na7de9198548b4c55afa6de393edb9ac4b3 rdf:first skos:Concept ;
-    rdf:rest ( _:na7de9198548b4c55afa6de393edb9ac4b2 ) .
+_:n0a5b7963a195414da4ba2a9e2fc87150b3 rdf:first skos:Concept ;
+    rdf:rest ( _:n0a5b7963a195414da4ba2a9e2fc87150b2 ) .
 
-_:na7de9198548b4c55afa6de393edb9ac4b1 a owl:Class ;
-    owl:intersectionOf _:na7de9198548b4c55afa6de393edb9ac4b3 .
+_:n0a5b7963a195414da4ba2a9e2fc87150b1 a owl:Class ;
+    owl:intersectionOf _:n0a5b7963a195414da4ba2a9e2fc87150b3 .
 
-_:na7de9198548b4c55afa6de393edb9ac4b2 a owl:Restriction ;
+_:n0a5b7963a195414da4ba2a9e2fc87150b2 a owl:Restriction ;
     owl:hasValue <DisciplineNomenclature> ;
     owl:onProperty skos:inScheme .
 

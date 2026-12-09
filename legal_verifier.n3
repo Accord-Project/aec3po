@@ -17,7 +17,7 @@
     dct:title "Legal Verifier"@en ;
     rdfs:comment "An entity that has the legal capacity to verify compliance with this regulation."@en ;
     rdfs:isDefinedBy <legal_verifier> ;
-    rdfs:subClassOf _:n102769d7c7574bda8f1460ab86120f72b1,
+    rdfs:subClassOf _:n7f31a252033d43ec9c4c5f129eade280b1,
         foaf:Agent ;
     ns1:superClassOf <PrivateVerifier>,
         <StateVerifier> .
@@ -44,7 +44,7 @@
 
 owl:Ontology ns1:hasMember <legal_verifier> .
 
-owl:Restriction ns1:hasMember _:n102769d7c7574bda8f1460ab86120f72b1 .
+owl:Restriction ns1:hasMember _:n7f31a252033d43ec9c4c5f129eade280b1 .
 
 foaf:Agent ns1:superClassOf <LegalVerifier> .
 
@@ -68,7 +68,7 @@ owl:Class ns1:hasMember <LegalVerifier>,
     vann:preferredNamespacePrefix "aec3po" ;
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" .
 
-_:n102769d7c7574bda8f1460ab86120f72b1 a owl:Restriction ;
+_:n7f31a252033d43ec9c4c5f129eade280b1 a owl:Restriction ;
     owl:allValuesFrom <Document> ;
     owl:onProperty <forDocument> ;
     ns1:superClassOf <LegalVerifier> .

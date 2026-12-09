@@ -11,7 +11,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-_:nc0f080bccd924c81abf464f4effbc0c8b1 a rdfs:Class,
+_:nd34b27c584a9472a84590ef5a8809a0ab1 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( schema:Place <AdministrativeArea> ) ;
     ns1:inRangeOf <locationCoverage> .
@@ -133,7 +133,7 @@ schema:Model ns1:inDomainOf <location>,
     dct:title "location coverage"@en ;
     rdfs:comment "The spatialCoverage indicates the place(s) or the administrative areas which are the focus of the BIM model."@en ;
     rdfs:domain schema:Model ;
-    rdfs:range _:nc0f080bccd924c81abf464f4effbc0c8b1 ;
+    rdfs:range _:nd34b27c584a9472a84590ef5a8809a0ab1 ;
     owl:equivalentProperty schema:spatialCoverage .
 
 <material> a owl:DatatypeProperty ;
@@ -145,14 +145,14 @@ schema:Model ns1:inDomainOf <location>,
     rdfs:range xsd:string ;
     owl:equivalentProperty schema:material .
 
-rdfs:Class ns1:hasMember _:nc0f080bccd924c81abf464f4effbc0c8b1,
+rdfs:Class ns1:hasMember _:nd34b27c584a9472a84590ef5a8809a0ab1,
         <Classification>,
         <Dimension>,
         <Element>,
         <Model>,
         <Phase> .
 
-owl:Class ns1:hasMember _:nc0f080bccd924c81abf464f4effbc0c8b1,
+owl:Class ns1:hasMember _:nd34b27c584a9472a84590ef5a8809a0ab1,
         <Classification>,
         <Dimension>,
         <Element>,

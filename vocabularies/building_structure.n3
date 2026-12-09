@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <building_structure> ;
     rdfs:subClassOf skos:Concept,
         <Design> ;
-    owl:equivalentClass _:n88b237b49fbd40648b75e4e27ab8d090b1 ;
+    owl:equivalentClass _:na5796514428543489cf6f7ff2c484825b1 ;
     ns1:hasMember <BuildingStructure-steel>,
         <BuildingStructure-timber> ;
     ns1:inRangeOf <forBuildingStructure>,
@@ -34,7 +34,7 @@ owl:FunctionalProperty ns1:hasMember <hasBuildingStructure> .
 
 owl:Ontology ns1:hasMember <building_structure> .
 
-owl:Restriction ns1:hasMember _:n88b237b49fbd40648b75e4e27ab8d090b2 .
+owl:Restriction ns1:hasMember _:na5796514428543489cf6f7ff2c484825b2 .
 
 skos:ConceptScheme ns1:hasMember <BuildingStructureNomenclature> .
 
@@ -46,7 +46,7 @@ skos:ConceptScheme ns1:hasMember <BuildingStructureNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasBuildingStructure> .
 
-owl:Class ns1:hasMember _:n88b237b49fbd40648b75e4e27ab8d090b1,
+owl:Class ns1:hasMember _:na5796514428543489cf6f7ff2c484825b1,
         <BuildingStructure> .
 
 owl:NamedIndividual ns1:hasMember <BuildingStructure-steel>,
@@ -133,13 +133,13 @@ skos:Concept ns1:hasMember <BuildingStructure-steel>,
     vann:preferredNamespacePrefix "aec3po" ;
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" .
 
-_:n88b237b49fbd40648b75e4e27ab8d090b3 rdf:first skos:Concept ;
-    rdf:rest ( _:n88b237b49fbd40648b75e4e27ab8d090b2 ) .
+_:na5796514428543489cf6f7ff2c484825b3 rdf:first skos:Concept ;
+    rdf:rest ( _:na5796514428543489cf6f7ff2c484825b2 ) .
 
-_:n88b237b49fbd40648b75e4e27ab8d090b1 a owl:Class ;
-    owl:intersectionOf _:n88b237b49fbd40648b75e4e27ab8d090b3 .
+_:na5796514428543489cf6f7ff2c484825b1 a owl:Class ;
+    owl:intersectionOf _:na5796514428543489cf6f7ff2c484825b3 .
 
-_:n88b237b49fbd40648b75e4e27ab8d090b2 a owl:Restriction ;
+_:na5796514428543489cf6f7ff2c484825b2 a owl:Restriction ;
     owl:hasValue <BuildingStructureNomenclature> ;
     owl:onProperty skos:inScheme .
 

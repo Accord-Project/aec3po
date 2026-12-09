@@ -3,40 +3,45 @@
   xmlns:dct="http://purl.org/dc/terms/"
   xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:prov="http://www.w3.org/ns/prov#"
   xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:cc="http://creativecommons.org/ns#"
-  xmlns:vann="http://purl.org/vocab/vann/"
 >
-  <owl:Ontology rdf:about="legal_verifier">
-    <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dct:contributor>
-      <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
-    </dct:contributor>
-    <dct:description xml:lang="en">The AEC3PO Legal Verifier module describes actors of the compliance and permitting process that have the legal capacity to verify that a specific Statement of a compliance document has been met in a satisfactory manner.</dct:description>
-    <dct:description rdf:resource="file:///home/runner/work/aec3po/aec3po/src/diagrams/legal_verifier.png"/>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-31</dct:modified>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
-    <dct:title xml:lang="en">AEC3PO: legal verifier</dct:title>
-    <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
-    <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
-    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-31</dct:created>
-  </owl:Ontology>
-  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
+  <owl:Class rdf:about="PrivateVerifier">
+    <rdf:type>
+      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
+        <ns1:hasMember rdf:resource="LegalVerifier"/>
+        <ns1:hasMember rdf:resource="PrivateVerifier"/>
+        <ns1:hasMember rdf:resource="StateVerifier"/>
+      </rdf:Description>
+    </rdf:type>
+    <rdfs:label xml:lang="en">Private Verifier</rdfs:label>
+    <rdfs:comment xml:lang="en">Private verifier refers to an individual or organisation in the private sector, responsible for independently assessing and verifying compliance with regulatory, safety, quality, and design requirements in a construction project. </rdfs:comment>
+    <rdfs:subClassOf rdf:resource="LegalVerifier"/>
+    <rdfs:isDefinedBy>
+      <owl:Ontology rdf:about="legal_verifier">
+        <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dct:contributor rdf:resource="http://maxime-lefrancois.info/me#"/>
+        <dct:description xml:lang="en">The AEC3PO Legal Verifier module describes actors of the compliance and permitting process that have the legal capacity to verify that a specific Statement of a compliance document has been met in a satisfactory manner.</dct:description>
+        <dct:description rdf:resource="file:///home/runner/work/aec3po/aec3po/src/diagrams/legal_verifier.png"/>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-31</dct:modified>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
+        <dct:title xml:lang="en">AEC3PO: legal verifier</dct:title>
+        <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-31</dct:created>
+      </owl:Ontology>
+    </rdfs:isDefinedBy>
+    <dct:title xml:lang="en">Private Verifier</dct:title>
+    <dct:description xml:lang="en">Private verifier refers to an individual or organisation in the private sector, responsible for independently assessing and verifying compliance with regulatory, safety, quality, and design requirements in a construction project. </dct:description>
+  </owl:Class>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="LegalVerifier"/>
     <ns1:hasMember rdf:resource="PrivateVerifier"/>
     <ns1:hasMember rdf:resource="StateVerifier"/>
   </rdf:Description>
-  <owl:Class rdf:about="StateVerifier">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">State Verifier</rdfs:label>
-    <rdfs:comment xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </rdfs:comment>
-    <rdfs:subClassOf rdf:resource="LegalVerifier"/>
-    <rdfs:isDefinedBy rdf:resource="legal_verifier"/>
-    <dct:title xml:lang="en">State Verifier</dct:title>
-    <dct:description xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </dct:description>
-  </owl:Class>
   <owl:Class rdf:about="LegalVerifier">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Legal Verifier</rdfs:label>
@@ -46,7 +51,7 @@
       </rdf:Description>
     </rdfs:subClassOf>
     <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="n102769d7c7574bda8f1460ab86120f72b1">
+      <owl:Restriction rdf:nodeID="n7f31a252033d43ec9c4c5f129eade280b1">
         <owl:onProperty rdf:resource="forDocument"/>
         <owl:allValuesFrom rdf:resource="Document"/>
         <ns1:superClassOf rdf:resource="LegalVerifier"/>
@@ -59,24 +64,20 @@
     <ns1:superClassOf rdf:resource="PrivateVerifier"/>
     <ns1:superClassOf rdf:resource="StateVerifier"/>
   </owl:Class>
-  <owl:Class rdf:about="PrivateVerifier">
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
+    <ns1:hasMember rdf:nodeID="n7f31a252033d43ec9c4c5f129eade280b1"/>
+  </rdf:Description>
+  <owl:Class rdf:about="StateVerifier">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Private Verifier</rdfs:label>
-    <rdfs:comment xml:lang="en">Private verifier refers to an individual or organisation in the private sector, responsible for independently assessing and verifying compliance with regulatory, safety, quality, and design requirements in a construction project. </rdfs:comment>
+    <rdfs:label xml:lang="en">State Verifier</rdfs:label>
+    <rdfs:comment xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </rdfs:comment>
     <rdfs:subClassOf rdf:resource="LegalVerifier"/>
     <rdfs:isDefinedBy rdf:resource="legal_verifier"/>
-    <dct:title xml:lang="en">Private Verifier</dct:title>
-    <dct:description xml:lang="en">Private verifier refers to an individual or organisation in the private sector, responsible for independently assessing and verifying compliance with regulatory, safety, quality, and design requirements in a construction project. </dct:description>
+    <dct:title xml:lang="en">State Verifier</dct:title>
+    <dct:description xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </dct:description>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
-    <ns1:hasMember rdf:resource="LegalVerifier"/>
-    <ns1:hasMember rdf:resource="PrivateVerifier"/>
-    <ns1:hasMember rdf:resource="StateVerifier"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
     <ns1:hasMember rdf:resource="legal_verifier"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="n102769d7c7574bda8f1460ab86120f72b1"/>
   </rdf:Description>
 </rdf:RDF>

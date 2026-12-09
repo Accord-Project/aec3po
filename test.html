@@ -2,7 +2,7 @@
 <html>
  <head>
   <title>
-   Quantity Kind nomenclature
+   check method nomenclature
   </title>
   <style>
    #pylode {
@@ -381,40 +381,26 @@
   <script id="schema.org" type="application/ld+json">
    [
   {
-    "@id": "https://w3id.org/lbd/aec3po/QuantityKindNomenclature",
-    "@type": [
-      "https://schema.org/DefinedTermSet"
-    ],
-    "https://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "A set of values for quantity kinds.\n    AEC3PO includes a set of values for this nomenclature."
-      }
-    ],
-    "https://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Quantity Kind nomenclature"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/lbd/aec3po/quantity_kinds",
+    "@id": "https://w3id.org/lbd/aec3po/check_method_comparators",
     "@type": [
       "https://schema.org/DefinedTermSet"
     ],
     "https://schema.org/contributor": [
       {
-        "@id": "http://maxime-lefrancois.info/me#"
+        "@id": "https://w3id.org/lbd/aec3po/amna"
       }
     ],
     "https://schema.org/dateCreated": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-08-31"
+        "@value": "2024-01-24'\n'2023-09-25"
       }
     ],
     "https://schema.org/dateModified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-01-24"
+      },
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
         "@value": "2025-04-22"
@@ -423,13 +409,31 @@
     "https://schema.org/description": [
       {
         "@language": "en",
-        "@value": "Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity. (source: QUDT)\n\n  Whenever applicable, instances of qudt:QuantityKind from the QUDT Quantity Kind vocabulary should be reused [QUDT Quantity Kind vocabulary](http://qudt.org/2.1/vocab/quantitykind) \n\n  This AEC3PO module defines `c3po:QuantityKind` as an equivalent to `qudt:QuantityKind`, and some instances that a relevant for the AEC3PO domain."
+        "@value": "Definition of comparators scheme for AEC3PO."
       }
     ],
     "https://schema.org/name": [
       {
         "@language": "en",
-        "@value": "AEC3PO: Quantity Kinds"
+        "@value": "AEC3PO: comparators"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/lbd/aec3po/CheckMethodComparatorNomenclature",
+    "@type": [
+      "https://schema.org/DefinedTermSet"
+    ],
+    "https://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "A set of comparators for the check method.\n\n  AEC3PO includes a set of comparators for this nomenclature.\n\n  These comparators are :\n\n  - _eq : equal-to comparator;\n  - comparator_neq : not equal-to comparator.\n  - comparator_lt : less-than comparator.\n  - comparator_le : less-equal comparator.\n  - comparator_gt : greater-than comparator.\n  - comparator_ge : greater-equal comparator.\n  "
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "check method nomenclature"
       }
     ]
   }
@@ -440,7 +444,7 @@
   <div id="content">
    <div class="section" id="metadata">
     <h1>
-     AEC3PO: Quantity KindsQuantity Kind nomenclature
+     AEC3PO: comparatorscheck method nomenclature
     </h1>
     <h2>
      Metadata
@@ -454,7 +458,7 @@
       </dt>
       <dd>
        <code>
-        https://w3id.org/lbd/aec3po/QuantityKindNomenclature
+        https://w3id.org/lbd/aec3po/CheckMethodComparatorNomenclature
        </code>
       </dd>
      </div>
@@ -468,12 +472,12 @@
        <ul class="pylodelitlist">
         <li>
          <p>
-          AEC3PO: Quantity Kinds
+          AEC3PO: comparators
          </p>
         </li>
         <li>
          <p>
-          Quantity Kind nomenclature
+          check method nomenclature
          </p>
         </li>
        </ul>
@@ -486,7 +490,7 @@
        </a>
       </dt>
       <dd>
-       http://maxime-lefrancois.info/me#
+       https://w3id.org/lbd/aec3po/amna
       </dd>
      </div>
      <div>
@@ -497,7 +501,8 @@
       </dt>
       <dd>
        <p>
-        2023-08-31
+        2024-01-24'
+'2023-09-25
        </p>
       </dd>
      </div>
@@ -508,9 +513,18 @@
        </a>
       </dt>
       <dd>
-       <p>
-        2025-04-22
-       </p>
+       <ul class="pylodelitlist">
+        <li>
+         <p>
+          2024-01-24
+         </p>
+        </li>
+        <li>
+         <p>
+          2025-04-22
+         </p>
+        </li>
+       </ul>
       </dd>
      </div>
      <div>
@@ -547,31 +561,39 @@
        <ul class="pylodelitlist">
         <li>
          <p>
-          Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity. (source: QUDT)
-         </p>
-         <p>
-          Whenever applicable, instances of qudt:QuantityKind from the QUDT Quantity Kind vocabulary should be reused
-          <a href="http://qudt.org/2.1/vocab/quantitykind">
-           QUDT Quantity Kind vocabulary
-          </a>
-         </p>
-         <p>
-          This AEC3PO module defines
-          <code>
-           c3po:QuantityKind
-          </code>
-          as an equivalent to
-          <code>
-           qudt:QuantityKind
-          </code>
-          , and some instances that a relevant for the AEC3PO domain.
+          Definition of comparators scheme for AEC3PO.
          </p>
         </li>
         <li>
          <p>
-          A set of values for quantity kinds.
-    AEC3PO includes a set of values for this nomenclature.
+          A set of comparators for the check method.
          </p>
+         <p>
+          AEC3PO includes a set of comparators for this nomenclature.
+         </p>
+         <p>
+          These comparators are :
+         </p>
+         <ul>
+          <li>
+           _eq : equal-to comparator;
+          </li>
+          <li>
+           comparator_neq : not equal-to comparator.
+          </li>
+          <li>
+           comparator_lt : less-than comparator.
+          </li>
+          <li>
+           comparator_le : less-equal comparator.
+          </li>
+          <li>
+           comparator_gt : greater-than comparator.
+          </li>
+          <li>
+           comparator_ge : greater-equal comparator.
+          </li>
+         </ul>
         </li>
        </ul>
       </dd>
@@ -595,9 +617,60 @@
        </a>
       </dt>
       <dd>
-       <a href="#quantity_kinds">
-        AEC3PO: Quantity Kinds
+       <a href="#check_method_comparators">
+        AEC3PO: comparators
        </a>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#hasTopConcept" title="Relates, by convention, a concept scheme to a concept which is topmost in the broader/narrower concept hierarchies for that scheme, providing an entry point to these hierarchies. Defined in None">
+        Has Top Concept
+       </a>
+      </dt>
+      <dd>
+       <ul class="pylodelitlist">
+        <li>
+         <a href="#CheckMethodComparator-eq">
+          aec3po:CheckMethodComparator-eq
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-neq">
+          aec3po:CheckMethodcomparator-neq
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-lt">
+          aec3po:CheckMethodcomparator-lt
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-le">
+          aec3po:CheckMethodcomparator-le
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-gt">
+          aec3po:CheckMethodcomparator-gt
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-ge">
+          aec3po:CheckMethodcomparator-ge
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-logicalAND">
+          logicalAND
+         </a>
+        </li>
+        <li>
+         <a href="#CheckMethodcomparator-logicalOR">
+          aec3po:CheckMethodcomparator-logicalOR
+         </a>
+        </li>
+       </ul>
       </dd>
      </div>
     </dl>
@@ -612,25 +685,18 @@
     <div class="hierarchy">
      <ul class="hierarchy">
       <li>
-       <a href="#QuantityKind">
-        Quantity Kind
+       <a href="#CheckMethodComparator">
+        check method comparator
        </a>
-       <ul class="hierarchy">
-        <li>
-         <a href="#QuantityKind1">
-          Quantity Kind
-         </a>
-        </li>
-       </ul>
       </li>
      </ul>
     </div>
     <h3 id="class-definitions">
      Class Definitions
     </h3>
-    <div class="property entity" id="QuantityKind1">
+    <div class="property entity" id="CheckMethodComparator">
      <h3>
-      Quantity Kind
+      check method comparator
       <sup class="sup-c" title="OWL/RDFS Class">
        c
       </sup>
@@ -642,7 +708,7 @@
        </th>
        <td>
         <code>
-         https://w3id.org/lbd/aec3po/QuantityKind
+         https://w3id.org/lbd/aec3po/CheckMethodComparator
         </code>
        </td>
       </tr>
@@ -653,8 +719,8 @@
         </a>
        </th>
        <td>
-        <a href="#quantity_kinds">
-         AEC3PO: Quantity Kinds
+        <a href="#check_method_comparators">
+         AEC3PO: comparators
         </a>
        </td>
       </tr>
@@ -666,46 +732,7 @@
        </th>
        <td>
         <p>
-         A Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity.
-        </p>
-        <p>
-         It is expected that the property kinds are organized in a hierarchy of concepts using
-         <code>
-          skos:broader
-         </code>
-         /
-         <code>
-          skos:narrower
-         </code>
-         .
-        </p>
-        <p>
-         Property kinds may be taken from the
-         <a href="http://qudt.org/2.1/vocab/quantitykind">
-          QUDT Quantity Kind vocabulary
-         </a>
-        </p>
-       </td>
-      </tr>
-      <tr>
-       <th>
-        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#example" title="An example of the use of a concept. Defined in SKOS Vocabulary">
-         Example
-        </a>
-       </th>
-       <td>
-        <pre>Length, Area, U-Value.</pre>
-       </td>
-      </tr>
-      <tr>
-       <th>
-        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#note" title="A general note, for any purpose. Defined in SKOS Vocabulary">
-         Note
-        </a>
-       </th>
-       <td>
-        <p>
-         Maxime Lefrançois argues that both qudt:QuantityKind and qudt:QuantityValue are aligned to dul:Region. A dimensional space such as "Length" or "Thermal Transmittance" is a maximal Region, and a specific quantity value such as "13 m" or "3.5 W/(m^2.K)" is a minimal Region.
+         Formally defined as the set of skos:Concept in concept scheme aec3po:CheckMethodComparatorNomenclature
         </p>
        </td>
       </tr>
@@ -728,19 +755,9 @@
           </span>
          </li>
          <li>
-          <a href="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Region">
-           dul:Region
+          <a href="#CheckMethod">
+           aec3po:CheckMethod
           </a>
-         </li>
-         <li>
-          <span>
-           <a href="http://qudt.org/schema/qudt/QuantityKind">
-            qudt:QuantityKind
-           </a>
-           <sup class="sup-c" title="OWL/RDFS Class">
-            c
-           </sup>
-          </span>
          </li>
         </ul>
        </td>
@@ -779,8 +796,8 @@
            </span>
            <span>
             <span>
-             <a href="#QuantityKindNomenclature">
-              Quantity Kind nomenclature
+             <a href="#CheckMethodComparatorNomenclature">
+              check method nomenclature
              </a>
              <sup class="sup-c" title="OWL/RDFS Class">
               c
@@ -802,43 +819,38 @@
        <td>
         <ul class="pylodelitlist">
          <li>
-          <a href="#ModularRoomHeight">
-           modular room height
+          <a href="#CheckMethodComparator-neq">
+           not equal-to
           </a>
          </li>
          <li>
-          <a href="#WidthOfAngledCorridor">
-           width of angled corridor
+          <a href="#CheckMethodComparator-lt">
+           less than
           </a>
          </li>
          <li>
-          <a href="#CompressiveForce">
-           compressive force
+          <a href="#CheckMethodComparator-le">
+           less equal
           </a>
          </li>
          <li>
-          <a href="#PartialSafetyFactor">
-           Partial Safety Factor
+          <a href="#CheckMethodComparator-gt">
+           greater than
           </a>
          </li>
          <li>
-          <a href="#PartialSafetyFactor0">
-           Partial Safety Factor
+          <a href="#CheckMethodComparator-ge">
+           greater equal
           </a>
          </li>
          <li>
-          <a href="#PartialSafetyFactor1">
-           Partial Safety Factor
+          <a href="#CheckMethodcomparator-logicalAND">
+           logicalAND
           </a>
          </li>
          <li>
-          <a href="#AxialCompressionStress">
-           axial compression stress
-          </a>
-         </li>
-         <li>
-          <a href="#ModificationFactorKmod">
-           Modification Factor Kmod
+          <a href="#CheckMethodComparator-logicalOR">
+           logicalOR
           </a>
          </li>
         </ul>
@@ -846,11 +858,31 @@
       </tr>
      </table>
     </div>
-    <div class="property entity" id="QuantityKind">
+   </div>
+   <div class="section" id="objectproperties">
+    <h2>
+     Object Properties
+    </h2>
+    <h3 id="object-property-hierarchy">
+     Object Property Hierarchy
+    </h3>
+    <div class="hierarchy">
+     <ul class="hierarchy">
+      <li>
+       <a href="#hasComparator">
+        has comparator
+       </a>
+      </li>
+     </ul>
+    </div>
+    <h3 id="object-property-definitions">
+     Object Property Definitions
+    </h3>
+    <div class="property entity" id="hasComparator">
      <h3>
-      Quantity Kind
-      <sup class="sup-c" title="OWL/RDFS Class">
-       c
+      has comparator
+      <sup class="sup-op" title="OWL Object Property">
+       op
       </sup>
      </h3>
      <table>
@@ -860,7 +892,7 @@
        </th>
        <td>
         <code>
-         http://qudt.org/schema/qudt/QuantityKind
+         https://w3id.org/lbd/aec3po/hasComparator
         </code>
        </td>
       </tr>
@@ -871,26 +903,120 @@
         </a>
        </th>
        <td>
-        <a href="http://qudt.org/2.1/schema/qudt">
-         http://qudt.org/2.1/schema/qudt
+        <a href="#check_method_comparators">
+         AEC3PO: comparators
         </a>
        </td>
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
-         Super Class Of
+        <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">
+         Description
         </a>
        </th>
        <td>
-        <span>
-         <a href="#QuantityKind1">
-          Quantity Kind
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
+        <p>
+         The comparator of a feature of interest or a property of that is needed by the check method.
+  A set of comparators is defined by aec3po in the corresponding concept scheme.
+        </p>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">
+         Sub Property Of
+        </a>
+       </th>
+       <td>
+        <a href="#hasDesign">
+         aec3po:hasDesign
+        </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">
+         Range
+        </a>
+       </th>
+       <td>
+        <a href="#CheckMethod">
+         aec3po:CheckMethod
+        </a>
+       </td>
+      </tr>
+     </table>
+    </div>
+   </div>
+   <div class="section" id="functionalproperties">
+    <h2>
+     Functional Properties
+    </h2>
+    <div class="property entity" id="hasComparator">
+     <h3>
+      has comparator
+      <sup class="sup-fp" title="OWL Functional Property">
+       fp
+      </sup>
+     </h3>
+     <table>
+      <tr>
+       <th>
+        IRI
+       </th>
+       <td>
+        <code>
+         https://w3id.org/lbd/aec3po/hasComparator
+        </code>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">
+         Is Defined By
+        </a>
+       </th>
+       <td>
+        <a href="#check_method_comparators">
+         AEC3PO: comparators
+        </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">
+         Description
+        </a>
+       </th>
+       <td>
+        <p>
+         The comparator of a feature of interest or a property of that is needed by the check method.
+  A set of comparators is defined by aec3po in the corresponding concept scheme.
+        </p>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">
+         Sub Property Of
+        </a>
+       </th>
+       <td>
+        <a href="#hasDesign">
+         aec3po:hasDesign
+        </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">
+         Range
+        </a>
+       </th>
+       <td>
+        <a href="#CheckMethod">
+         aec3po:CheckMethod
+        </a>
        </td>
       </tr>
      </table>
@@ -925,14 +1051,6 @@
        http://purl.org/dc/terms/
       </code>
      </dd>
-     <dt id="dul">
-      dul
-     </dt>
-     <dd>
-      <code>
-       http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#
-      </code>
-     </dd>
      <dt id="owl">
       owl
      </dt>
@@ -947,30 +1065,6 @@
      <dd>
       <code>
        http://www.w3.org/ns/prov#
-      </code>
-     </dd>
-     <dt id="qkdv">
-      qkdv
-     </dt>
-     <dd>
-      <code>
-       http://qudt.org/vocab/dimensionvector/
-      </code>
-     </dd>
-     <dt id="quantitykind">
-      quantitykind
-     </dt>
-     <dd>
-      <code>
-       http://qudt.org/vocab/quantitykind/
-      </code>
-     </dd>
-     <dt id="qudt">
-      qudt
-     </dt>
-     <dd>
-      <code>
-       http://qudt.org/schema/qudt/
       </code>
      </dd>
      <dt id="rdf">
@@ -1020,6 +1114,26 @@
       </td>
       <td>
        Classes
+      </td>
+     </tr>
+     <tr>
+      <td>
+       <sup class="sup-op" title="OWL Object Property">
+        op
+       </sup>
+      </td>
+      <td>
+       Object Properties
+      </td>
+     </tr>
+     <tr>
+      <td>
+       <sup class="sup-fp" title="OWL Functional Property">
+        fp
+       </sup>
+      </td>
+      <td>
+       Functional Properties
       </td>
      </tr>
     </table>
@@ -1083,13 +1197,46 @@
      </h5>
      <ul class="second">
       <li style="margin-left:10px;">
-       <a href="#QuantityKind1">
-        Quantity Kind
+       <a href="#CheckMethodComparator">
+        check method comparator
        </a>
       </li>
+     </ul>
+    </li>
+    <li>
+     <h4>
+      <a href="#objectproperties">
+       Object Properties
+      </a>
+     </h4>
+     <h5>
+      <a href="#object-property-hierarchy" style="margin-left:10px;">
+       Object Property Hierarchy
+      </a>
+     </h5>
+     <h5>
+      <a href="#object-property-definitions" style="margin-left:10px;">
+       Object Property Definitions
+      </a>
+     </h5>
+     <ul class="second">
       <li style="margin-left:10px;">
-       <a href="#QuantityKind">
-        Quantity Kind
+       <a href="#hasComparator">
+        has comparator
+       </a>
+      </li>
+     </ul>
+    </li>
+    <li>
+     <h4>
+      <a href="#functionalproperties">
+       Functional Properties
+      </a>
+     </h4>
+     <ul class="second">
+      <li>
+       <a href="#hasComparator">
+        has comparator
        </a>
       </li>
      </ul>
@@ -1117,11 +1264,6 @@
        </a>
       </li>
       <li>
-       <a href="#dul">
-        dul
-       </a>
-      </li>
-      <li>
        <a href="#owl">
         owl
        </a>
@@ -1129,21 +1271,6 @@
       <li>
        <a href="#prov">
         prov
-       </a>
-      </li>
-      <li>
-       <a href="#qkdv">
-        qkdv
-       </a>
-      </li>
-      <li>
-       <a href="#quantitykind">
-        quantitykind
-       </a>
-      </li>
-      <li>
-       <a href="#qudt">
-        qudt
        </a>
       </li>
       <li>
