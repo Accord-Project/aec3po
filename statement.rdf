@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
   xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
   xmlns:cc="http://creativecommons.org/ns#"
+  xmlns:vann="http://purl.org/vocab/vann/"
 >
   <owl:Class rdf:about="CheckStatement">
     <rdf:type>
@@ -53,38 +53,6 @@
     <ns1:superClassOf rdf:resource="NumericalCheckStatement"/>
     <ns1:superClassOf rdf:resource="BooleanCheckStatement"/>
   </owl:Class>
-  <owl:ObjectProperty rdf:about="hasInlinePart">
-    <rdfs:label xml:lang="en">hasInlinePart</rdfs:label>
-    <rdfs:comment xml:lang="en">Links a statement to an inline subdivision of that statement.</rdfs:comment>
-    <rdfs:subPropertyOf>
-      <rdf:Description rdf:about="http://purl.org/dc/terms/hasPart">
-        <ns1:superPropertyOf rdf:resource="hasInlinePart"/>
-      </rdf:Description>
-    </rdfs:subPropertyOf>
-    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/43"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">hasInlinePart</dct:title>
-    <dct:description xml:lang="en">Links a statement to an inline subdivision of that statement.</dct:description>
-  </owl:ObjectProperty>
-  <owl:ObjectProperty rdf:about="hasEvaluator">
-    <rdfs:label xml:lang="en">has evaluator</rdfs:label>
-    <rdfs:comment xml:lang="en">Links a human evaluated statement to the subdivision that expresses who shall verify this check</rdfs:comment>
-    <rdfs:domain rdf:resource="HumanEvaluatedCheckStatement"/>
-    <rdfs:range rdf:resource="Statement"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">has evaluator</dct:title>
-    <dct:description xml:lang="en">Links a human evaluated statement to the subdivision that expresses who shall verify this check</dct:description>
-  </owl:ObjectProperty>
-  <owl:Class rdf:about="CertificateCheckStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Certificate Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Certificate check statement refers to a type of statement or requirement that focuses on verifying and validating the authenticity and compliance of certificates related to construction projects</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="CheckStatement"/>
-    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/59"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Certificate Check Statement</dct:title>
-    <dct:description xml:lang="en">Certificate check statement refers to a type of statement or requirement that focuses on verifying and validating the authenticity and compliance of certificates related to construction projects</dct:description>
-  </owl:Class>
   <owl:Class rdf:about="NumericalCheckStatement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Numerical Check Statement</rdfs:label>
@@ -95,15 +63,76 @@
     <dct:title xml:lang="en">Numerical Check Statement</dct:title>
     <dct:description>A type of check that involves checking one numerical property against another, i.e. x &lt; y or similar.</dct:description>
   </owl:Class>
-  <owl:Class rdf:about="BooleanCheckStatement">
+  <owl:Class rdf:about="NotCheckStatement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Boolean Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">A type of check that checks the existence of an element (property) related to a feature of interest.</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/58"/>
-    <rdfs:subClassOf rdf:resource="CheckStatement"/>
+    <rdfs:label xml:lang="en">Not Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Check verified if and only if the sub-check is not verified.</rdfs:comment>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb3">
+        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+        <owl:onProperty rdf:resource="hasSubdivision"/>
+        <ns1:superClassOf rdf:resource="NotCheckStatement"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
     <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Boolean Check Statement</dct:title>
-    <dct:description xml:lang="en">A type of check that checks the existence of an element (property) related to a feature of interest.</dct:description>
+    <dct:title xml:lang="en">Not Check Statement</dct:title>
+    <dct:description xml:lang="en">Check verified if and only if the sub-check is not verified.</dct:description>
+  </owl:Class>
+  <owl:Class rdf:about="AndCheckStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">And Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Check verified if and only if all of its sub-checks are verified.</rdfs:comment>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb1">
+        <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+        <owl:onProperty rdf:resource="hasSubdivision"/>
+        <ns1:superClassOf rdf:resource="AndCheckStatement"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf rdf:resource="ChecklistStatement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">And Check Statement</dct:title>
+    <dct:description xml:lang="en">Check verified if and only if all of its sub-checks are verified.</dct:description>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="hasEvidence">
+    <rdfs:label xml:lang="en">hasEvidence</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a statement to a piece of evidence for that statement (assertion, statement, or claim).</rdfs:comment>
+    <skos:note xml:lang="en">Unstable. Need evidence of how this property is intended to be used</skos:note>
+    <rdfs:domain rdf:resource="Statement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">hasEvidence</dct:title>
+    <dct:description xml:lang="en">Links a statement to a piece of evidence for that statement (assertion, statement, or claim).</dct:description>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="OrCheckStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Or Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Check verified if and only if at least one of its sub-checks is verified.</rdfs:comment>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb2">
+        <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+        <owl:onProperty rdf:resource="hasSubdivision"/>
+        <ns1:superClassOf rdf:resource="OrCheckStatement"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf rdf:resource="ChecklistStatement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">Or Check Statement</dct:title>
+    <dct:description xml:lang="en">Check verified if and only if at least one of its sub-checks is verified.</dct:description>
+  </owl:Class>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
+    <ns1:hasMember rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb1"/>
+    <ns1:hasMember rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb2"/>
+    <ns1:hasMember rdf:nodeID="ncc9d6cc29dbd484398379c826071611eb3"/>
+  </rdf:Description>
+  <owl:Class rdf:about="CertificateCheckStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Certificate Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Certificate check statement refers to a type of statement or requirement that focuses on verifying and validating the authenticity and compliance of certificates related to construction projects</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="CheckStatement"/>
+    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/59"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">Certificate Check Statement</dct:title>
+    <dct:description xml:lang="en">Certificate check statement refers to a type of statement or requirement that focuses on verifying and validating the authenticity and compliance of certificates related to construction projects</dct:description>
   </owl:Class>
   <owl:Class rdf:about="DefinitionStatement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
@@ -136,82 +165,49 @@
       </owl:ObjectProperty>
     </ns1:inDomainOf>
   </owl:Class>
-  <owl:ObjectProperty rdf:about="hasEvidence">
-    <rdfs:label xml:lang="en">hasEvidence</rdfs:label>
-    <rdfs:comment xml:lang="en">Links a statement to a piece of evidence for that statement (assertion, statement, or claim).</rdfs:comment>
-    <skos:note xml:lang="en">Unstable. Need evidence of how this property is intended to be used</skos:note>
-    <rdfs:domain rdf:resource="Statement"/>
+  <owl:ObjectProperty rdf:about="hasInlinePart">
+    <rdfs:label xml:lang="en">hasInlinePart</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a statement to an inline subdivision of that statement.</rdfs:comment>
+    <rdfs:subPropertyOf>
+      <rdf:Description rdf:about="http://purl.org/dc/terms/hasPart">
+        <ns1:superPropertyOf rdf:resource="hasInlinePart"/>
+      </rdf:Description>
+    </rdfs:subPropertyOf>
+    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/43"/>
     <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">hasEvidence</dct:title>
-    <dct:description xml:lang="en">Links a statement to a piece of evidence for that statement (assertion, statement, or claim).</dct:description>
+    <dct:title xml:lang="en">hasInlinePart</dct:title>
+    <dct:description xml:lang="en">Links a statement to an inline subdivision of that statement.</dct:description>
   </owl:ObjectProperty>
-  <owl:Class rdf:about="HumanEvaluatedCheckStatement">
+  <owl:Class rdf:about="Statement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Human Evaluated Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">A type of check statement that is evaluated by a human.</rdfs:comment>
-    <skos:note xml:lang="en">Those are primarily for issues of perception</skos:note>
-    <skos:example xml:lang="en">"is aesthetically appropriate"</skos:example>
-    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/60"/>
-    <rdfs:subClassOf rdf:resource="CheckStatement"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Human Evaluated Check Statement</dct:title>
-    <dct:description xml:lang="en">A type of check statement that is evaluated by a human.</dct:description>
-    <ns1:inDomainOf rdf:resource="hasEvaluator"/>
-  </owl:Class>
-  <owl:Class rdf:about="NotCheckStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Not Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Check verified if and only if the sub-check is not verified.</rdfs:comment>
+    <rdfs:label xml:lang="en">Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Something stated in a building compliance-related document</rdfs:comment>
+    <skos:example xml:lang="en">Any solar protection solutions in the building shall be taken into account in the calculation of solar energy gains for the building.</skos:example>
     <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb3">
-        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
-        <owl:onProperty rdf:resource="hasSubdivision"/>
-        <ns1:superClassOf rdf:resource="NotCheckStatement"/>
-      </owl:Restriction>
+      <rdf:Description rdf:about="DocumentSubdivision">
+        <ns1:superClassOf rdf:resource="Statement"/>
+        <ns1:inRangeOf rdf:resource="definitionOf"/>
+        <ns1:inRangeOf rdf:resource="hasDefinition"/>
+      </rdf:Description>
     </rdfs:subClassOf>
     <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Not Check Statement</dct:title>
-    <dct:description xml:lang="en">Check verified if and only if the sub-check is not verified.</dct:description>
+    <dct:title xml:lang="en">Statement</dct:title>
+    <dct:description xml:lang="en">Something stated in a building compliance-related document</dct:description>
+    <ns1:superClassOf rdf:resource="DefinitionStatement"/>
+    <ns1:superClassOf rdf:resource="CheckStatement"/>
+    <ns1:inDomainOf rdf:resource="hasEvidence"/>
+    <ns1:inRangeOf>
+      <owl:ObjectProperty rdf:about="hasEvaluator">
+        <rdfs:label xml:lang="en">has evaluator</rdfs:label>
+        <rdfs:comment xml:lang="en">Links a human evaluated statement to the subdivision that expresses who shall verify this check</rdfs:comment>
+        <rdfs:domain rdf:resource="HumanEvaluatedCheckStatement"/>
+        <rdfs:range rdf:resource="Statement"/>
+        <rdfs:isDefinedBy rdf:resource="statement"/>
+        <dct:title xml:lang="en">has evaluator</dct:title>
+        <dct:description xml:lang="en">Links a human evaluated statement to the subdivision that expresses who shall verify this check</dct:description>
+      </owl:ObjectProperty>
+    </ns1:inRangeOf>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
-    <ns1:hasMember rdf:resource="hasEvidence"/>
-    <ns1:hasMember rdf:resource="hasInlinePart"/>
-    <ns1:hasMember rdf:resource="definitionOf"/>
-    <ns1:hasMember rdf:resource="hasDefinition"/>
-    <ns1:hasMember rdf:resource="hasEvaluator"/>
-  </rdf:Description>
-  <owl:Class rdf:about="ChecklistStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Checklist Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Checklist statement is a type of check statement that represents a list of checks that need to be verified.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="CheckStatement"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Checklist Statement</dct:title>
-    <dct:description xml:lang="en">Checklist statement is a type of check statement that represents a list of checks that need to be verified.</dct:description>
-    <ns1:superClassOf rdf:resource="AndCheckStatement"/>
-    <ns1:superClassOf rdf:resource="OrCheckStatement"/>
-  </owl:Class>
-  <owl:Class rdf:about="OrCheckStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Or Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Check verified if and only if at least one of its sub-checks is verified.</rdfs:comment>
-    <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb2">
-        <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
-        <owl:onProperty rdf:resource="hasSubdivision"/>
-        <ns1:superClassOf rdf:resource="OrCheckStatement"/>
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf rdf:resource="ChecklistStatement"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Or Check Statement</dct:title>
-    <dct:description xml:lang="en">Check verified if and only if at least one of its sub-checks is verified.</dct:description>
-  </owl:Class>
-  <rdf:Description rdf:about="DocumentSubdivision">
-    <ns1:superClassOf rdf:resource="Statement"/>
-    <ns1:inRangeOf rdf:resource="definitionOf"/>
-    <ns1:inRangeOf rdf:resource="hasDefinition"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="Statement"/>
     <ns1:hasMember rdf:resource="DefinitionStatement"/>
@@ -236,43 +232,49 @@
     <dct:title xml:lang="en">Category Check Statement</dct:title>
     <dct:description xml:lang="en">Category check statement refers to a type of statement or requirement that focuses on verifying compliance with specific categories of regulations, standards, or guidelines within the construction industry. Category check statements are used to assess whether a construction project aligns with predefined categories of criteria, such as safety, environmental impact, energy efficiency, accessibility, and more.</dct:description>
   </owl:Class>
-  <owl:Class rdf:about="Statement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Something stated in a building compliance-related document</rdfs:comment>
-    <skos:example xml:lang="en">Any solar protection solutions in the building shall be taken into account in the calculation of solar energy gains for the building.</skos:example>
-    <rdfs:subClassOf rdf:resource="DocumentSubdivision"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">Statement</dct:title>
-    <dct:description xml:lang="en">Something stated in a building compliance-related document</dct:description>
-    <ns1:superClassOf rdf:resource="DefinitionStatement"/>
-    <ns1:superClassOf rdf:resource="CheckStatement"/>
-    <ns1:inDomainOf rdf:resource="hasEvidence"/>
-    <ns1:inRangeOf rdf:resource="hasEvaluator"/>
-  </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember>
-      <owl:Restriction rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb1">
-        <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
-        <owl:onProperty rdf:resource="hasSubdivision"/>
-        <ns1:superClassOf rdf:resource="AndCheckStatement"/>
-      </owl:Restriction>
-    </ns1:hasMember>
-    <ns1:hasMember rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb2"/>
-    <ns1:hasMember rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb3"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <ns1:hasMember rdf:resource="hasEvidence"/>
+    <ns1:hasMember rdf:resource="hasInlinePart"/>
+    <ns1:hasMember rdf:resource="definitionOf"/>
+    <ns1:hasMember rdf:resource="hasDefinition"/>
+    <ns1:hasMember rdf:resource="hasEvaluator"/>
   </rdf:Description>
+  <owl:Class rdf:about="HumanEvaluatedCheckStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Human Evaluated Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">A type of check statement that is evaluated by a human.</rdfs:comment>
+    <skos:note xml:lang="en">Those are primarily for issues of perception</skos:note>
+    <skos:example xml:lang="en">"is aesthetically appropriate"</skos:example>
+    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/60"/>
+    <rdfs:subClassOf rdf:resource="CheckStatement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">Human Evaluated Check Statement</dct:title>
+    <dct:description xml:lang="en">A type of check statement that is evaluated by a human.</dct:description>
+    <ns1:inDomainOf rdf:resource="hasEvaluator"/>
+  </owl:Class>
+  <owl:Class rdf:about="BooleanCheckStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Boolean Check Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">A type of check that checks the existence of an element (property) related to a feature of interest.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://github.com/Accord-Project/aec3po/issues/58"/>
+    <rdfs:subClassOf rdf:resource="CheckStatement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">Boolean Check Statement</dct:title>
+    <dct:description xml:lang="en">A type of check that checks the existence of an element (property) related to a feature of interest.</dct:description>
+  </owl:Class>
+  <owl:Class rdf:about="ChecklistStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Checklist Statement</rdfs:label>
+    <rdfs:comment xml:lang="en">Checklist statement is a type of check statement that represents a list of checks that need to be verified.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="CheckStatement"/>
+    <rdfs:isDefinedBy rdf:resource="statement"/>
+    <dct:title xml:lang="en">Checklist Statement</dct:title>
+    <dct:description xml:lang="en">Checklist statement is a type of check statement that represents a list of checks that need to be verified.</dct:description>
+    <ns1:superClassOf rdf:resource="AndCheckStatement"/>
+    <ns1:superClassOf rdf:resource="OrCheckStatement"/>
+  </owl:Class>
   <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
     <ns1:hasMember rdf:resource="statement"/>
   </rdf:Description>
-  <owl:Class rdf:about="AndCheckStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">And Check Statement</rdfs:label>
-    <rdfs:comment xml:lang="en">Check verified if and only if all of its sub-checks are verified.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="nbd906781e9394080b9d56cc451d8668cb1"/>
-    <rdfs:subClassOf rdf:resource="ChecklistStatement"/>
-    <rdfs:isDefinedBy rdf:resource="statement"/>
-    <dct:title xml:lang="en">And Check Statement</dct:title>
-    <dct:description xml:lang="en">Check verified if and only if all of its sub-checks are verified.</dct:description>
-  </owl:Class>
 </rdf:RDF>

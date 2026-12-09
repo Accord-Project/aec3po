@@ -1,128 +1,128 @@
-<https://w3id.org/lbd/aec3po/RequirementStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/requires> .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Excepted/Exception statements are highlighted in yellow."@en .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Excepted/Exception statements are highlighted in yellow."@en .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/contributor> <http://maxime-lefrancois.info/me#> .
-<http://www.w3.org/2002/07/owl#Ontology> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/rase_statement> .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/requires> .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
-<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/SelectionStatement> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/title> "AEC3PO: RASE statement"@en .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
-_:n856037cd5a8447c688b346a35c0da505b1 <http://www.w3.org/2002/07/owl#members> _:n856037cd5a8447c688b346a35c0da505b2 .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#label> "applies to"@en .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://purl.org/dc/terms/description> "Represents the Exception tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/description> <file:///home/runner/work/aec3po/aec3po/src/diagrams/rase_statement.png> .
+<https://w3id.org/lbd/aec3po/selects> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#label> "selects"@en .
 <https://w3id.org/lbd/aec3po/ExceptionStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/except> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://purl.org/dc/terms/description> "Represents the Requirement tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/except> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/appliesTo> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Select/Selection statements are highlighted in purple."@en .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#label> "requires"@en .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/SelectionStatement> .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://purl.org/dc/terms/title> "ApplicationStatement"@en .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#label> "ApplicationStatement"@en .
+_:n810460bb95ad487d8086d2b15237145ab4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n810460bb95ad487d8086d2b15237145ab5 .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Applies/Application statements are highlighted in green."@en .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Requirement tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is required by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/except> .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/appliesTo> .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://purl.org/dc/terms/description> "Represents the Selection tag in the semantic mark-up Requirements Applications Selections and Exceptions (RASE) methodology."@en .
+_:n810460bb95ad487d8086d2b15237145ab1 <http://www.w3.org/2002/07/owl#members> _:n810460bb95ad487d8086d2b15237145ab2 .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://purl.org/dc/terms/title> "applies to"@en .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#label> "except"@en .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
+_:n810460bb95ad487d8086d2b15237145ab4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/RequirementStatement> .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
 <http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/RequirementStatement> .
+_:n810460bb95ad487d8086d2b15237145ab2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
+_:n810460bb95ad487d8086d2b15237145ab5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://purl.org/dc/terms/title> "Requirement Statement"@en .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#label> "Requirement Statement"@en .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/requires> .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/selects> .
 <https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Required/Requirement statements are highlighted in blue."@en .
+_:n810460bb95ad487d8086d2b15237145ab3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/SelectionStatement> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/contributor> <http://maxime-lefrancois.info/me#> .
+<http://maxime-lefrancois.info/me#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> .
+<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/appliesTo> .
+<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/except> .
+<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/vocab/vann/preferredNamespacePrefix> "aec3po" .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/modified> "2025-04-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/SelectionStatement> .
+<http://www.w3.org/2002/07/owl#AllDifferent> <https://linked.data.gov.au/def/ontpub/hasMember> _:n810460bb95ad487d8086d2b15237145ab1 .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#label> "applies to"@en .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://purl.org/dc/terms/title> "Exception Statement"@en .
+<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/SelectionStatement> .
+<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/requires> .
+<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/selects> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/description> "The AEC3PO RASE Statement module describes statements decomposed following the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/requires> .
 <https://w3id.org/lbd/aec3po/RequirementStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/selects> .
 <https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#label> "Exception Statement"@en .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/except> .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/appliesTo> .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/selects> .
-<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/appliesTo> .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#label> "selects"@en .
-_:n856037cd5a8447c688b346a35c0da505b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/lbd/aec3po/statement> .
-<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/selects> .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://purl.org/dc/terms/description> "Represents the Selection tag in the semantic mark-up Requirements Applications Selections and Exceptions (RASE) methodology."@en .
-<http://www.w3.org/2002/07/owl#AllDifferent> <https://linked.data.gov.au/def/ontpub/hasMember> _:n856037cd5a8447c688b346a35c0da505b1 .
-<https://w3id.org/lbd/aec3po/requires> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is required by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Required/Requirement statements are highlighted in blue."@en .
-_:n856037cd5a8447c688b346a35c0da505b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n856037cd5a8447c688b346a35c0da505b3 .
-_:n856037cd5a8447c688b346a35c0da505b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
-<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/requires> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://purl.org/dc/terms/title> "ApplicationStatement"@en .
-<https://w3id.org/lbd/aec3po/except> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#label> "requires"@en .
-<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/appliesTo> .
-<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/selects> .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://purl.org/dc/terms/title> "Requirement Statement"@en .
-<https://w3id.org/lbd/aec3po/selects> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
-<https://w3id.org/lbd/aec3po/except> <http://purl.org/dc/terms/title> "except"@en .
-<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/requires> .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Select/Selection statements are highlighted in purple."@en .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
-_:n856037cd5a8447c688b346a35c0da505b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/RequirementStatement> .
-<http://maxime-lefrancois.info/me#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://purl.org/dc/terms/title> "Selection Statement"@en .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/SelectionStatement> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://purl.org/dc/terms/description> "Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/except> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://purl.org/dc/terms/description> "Represents the Requirement tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
 <https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://purl.org/dc/terms/title> "Exception Statement"@en .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/RequirementStatement> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/modified> "2025-04-22"^^<http://www.w3.org/2001/XMLSchema#date> .
-<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/RequirementStatement> .
-_:n856037cd5a8447c688b346a35c0da505b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n856037cd5a8447c688b346a35c0da505b5 .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/selects> <http://purl.org/dc/terms/title> "selects"@en .
-<https://w3id.org/lbd/aec3po/CheckStatement> <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/except> .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by/4.0/> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/vocab/vann/preferredNamespacePrefix> "aec3po" .
-<https://w3id.org/lbd/aec3po/requires> <http://purl.org/dc/terms/title> "requires"@en .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Exception tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
-_:n856037cd5a8447c688b346a35c0da505b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/SelectionStatement> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://purl.org/dc/terms/title> "applies to"@en .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Applies/Application statements are highlighted in green."@en .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/description> "The AEC3PO RASE Statement module describes statements decomposed following the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Requirement tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-_:n856037cd5a8447c688b346a35c0da505b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Applies/Application statements are highlighted in green."@en .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#label> "Requirement Statement"@en .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#label> "ApplicationStatement"@en .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#label> "except"@en .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Selection tag in the semantic mark-up Requirements Applications Selections and Exceptions (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/RequirementStatement> .
-<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is required by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Select/Selection statements are highlighted in purple."@en .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/appliesTo> .
-<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/appliesTo> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
-<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-_:n856037cd5a8447c688b346a35c0da505b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/SelectionStatement> .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
-_:n856037cd5a8447c688b346a35c0da505b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n856037cd5a8447c688b346a35c0da505b4 .
-<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#label> "Selection Statement"@en .
-<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/lbd/aec3po/" .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
 <https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/created> "2023-09-07"^^<http://www.w3.org/2001/XMLSchema#date> .
-<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/appliesTo> .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/lbd/aec3po/CheckStatement> .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Required/Requirement statements are highlighted in blue."@en .
 <http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/RequirementStatement> .
-<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://purl.org/dc/terms/title> "Selection Statement"@en .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Applies/Application statements are highlighted in green."@en .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/except> <http://purl.org/dc/terms/title> "except"@en .
+<https://w3id.org/lbd/aec3po/Statement> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/RequirementStatement> .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/description> <file:///home/runner/work/aec3po/aec3po/src/diagrams/rase_statement.png> .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/dc/terms/title> "AEC3PO: RASE statement"@en .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ApplicationStatement> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#label> "Selection Statement"@en .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/RequirementStatement> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
+<https://w3id.org/lbd/aec3po/selects> <http://purl.org/dc/terms/title> "selects"@en .
+<http://www.w3.org/2002/07/owl#Ontology> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Excepted/Exception statements are highlighted in yellow."@en .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Select/Selection statements are highlighted in purple."@en .
+<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/requires> .
+<https://w3id.org/lbd/aec3po/hasSubdivision> <https://linked.data.gov.au/def/ontpub/superPropertyOf> <https://w3id.org/lbd/aec3po/selects> .
 <https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/lbd/aec3po/" .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Required/Requirement statements are highlighted in blue."@en .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://purl.org/dc/terms/description> "Represents the Exception tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+_:n810460bb95ad487d8086d2b15237145ab5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Exception tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/lbd/aec3po/RequirementStatement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/requires> <http://purl.org/dc/terms/title> "requires"@en .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/lbd/aec3po/ApplicationStatement> <http://purl.org/dc/terms/description> "Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Statement> .
+<https://w3id.org/lbd/aec3po/requires> <http://purl.org/dc/terms/description> "Links a check statement to the expression of a thing that is required by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/ExceptionStatement> <http://www.w3.org/2004/02/skos/core#note> "Usually, the Excepted/Exception statements are highlighted in yellow."@en .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the Selection tag in the semantic mark-up Requirements Applications Selections and Exceptions (RASE) methodology."@en .
+<https://w3id.org/lbd/aec3po/requires> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/lbd/aec3po/RequirementStatement> .
+<https://w3id.org/lbd/aec3po/selects> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/lbd/aec3po/hasSubdivision> .
+<https://w3id.org/lbd/aec3po/appliesTo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/rase_statement> .
+<https://w3id.org/lbd/aec3po/SelectionStatement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/except> .
+<https://w3id.org/lbd/aec3po/except> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology."@en .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/ExceptionStatement> .
+<https://w3id.org/lbd/aec3po/rase_statement> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/lbd/aec3po/statement> .
+_:n810460bb95ad487d8086d2b15237145ab1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:n810460bb95ad487d8086d2b15237145ab2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n810460bb95ad487d8086d2b15237145ab3 .
+_:n810460bb95ad487d8086d2b15237145ab3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:n810460bb95ad487d8086d2b15237145ab4 .

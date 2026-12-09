@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
   xmlns:cc="http://creativecommons.org/ns#"
   xmlns:aec3po="https://w3id.org/lbd/aec3po/"
+  xmlns:vann="http://purl.org/vocab/vann/"
 >
-  <owl:ObjectProperty rdf:about="hasResult">
-    <rdfs:label xml:lang="en">has result</rdfs:label>
-    <rdfs:comment xml:lang="en">Links a compliance verification report to some verification result.</rdfs:comment>
+  <owl:Class rdf:about="ComplianceVerificationReport">
+    <rdf:type>
+      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
+        <ns1:hasMember rdf:resource="ComplianceVerificationReport"/>
+        <ns1:hasMember rdf:resource="VerificationResult"/>
+        <ns1:hasMember rdf:resource="Severity"/>
+      </rdf:Description>
+    </rdf:type>
+    <rdfs:label xml:lang="en">Compliance Verification Report</rdfs:label>
+    <rdfs:comment xml:lang="en">Result of a checking act. May be compliant or not.</rdfs:comment>
     <rdfs:isDefinedBy>
       <owl:Ontology rdf:about="compliance_verification_report">
         <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -26,24 +33,8 @@
         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
       </owl:Ontology>
     </rdfs:isDefinedBy>
-    <rdfs:domain rdf:resource="ComplianceVerificationReport"/>
-    <rdfs:range rdf:resource="VerificationResult"/>
-    <dct:title xml:lang="en">has result</dct:title>
-    <dct:description xml:lang="en">Links a compliance verification report to some verification result.</dct:description>
-  </owl:ObjectProperty>
-  <owl:Class rdf:about="ComplianceVerificationReport">
-    <rdf:type>
-      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
-        <ns1:hasMember rdf:resource="ComplianceVerificationReport"/>
-        <ns1:hasMember rdf:resource="VerificationResult"/>
-        <ns1:hasMember rdf:resource="Severity"/>
-      </rdf:Description>
-    </rdf:type>
-    <rdfs:label xml:lang="en">Compliance Verification Report</rdfs:label>
-    <rdfs:comment xml:lang="en">Result of a checking act. May be compliant or not.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
     <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b1">
+      <owl:Restriction rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b1">
         <owl:onProperty rdf:resource="conforms"/>
         <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
         <ns1:superClassOf rdf:resource="ComplianceVerificationReport"/>
@@ -62,15 +53,26 @@
         <dct:description xml:lang="en">True if the Checking act confirms the check was validated, and false otherwise.</dct:description>
       </owl:DatatypeProperty>
     </ns1:inDomainOf>
-    <ns1:inDomainOf rdf:resource="hasResult"/>
+    <ns1:inDomainOf>
+      <owl:ObjectProperty rdf:about="hasResult">
+        <rdfs:label xml:lang="en">has result</rdfs:label>
+        <rdfs:comment xml:lang="en">Links a compliance verification report to some verification result.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
+        <rdfs:domain rdf:resource="ComplianceVerificationReport"/>
+        <rdfs:range rdf:resource="VerificationResult"/>
+        <dct:title xml:lang="en">has result</dct:title>
+        <dct:description xml:lang="en">Links a compliance verification report to some verification result.</dct:description>
+      </owl:ObjectProperty>
+    </ns1:inDomainOf>
   </owl:Class>
-  <owl:ObjectProperty rdf:about="verificationFocus">
-    <rdfs:label xml:lang="en">verification focus</rdfs:label>
-    <rdfs:comment>Each verification result has exactly one value for the property aec3po:verificationFocus that is equal to the focus entity that has caused the result. This is the focus entity that was validated when the verification result was produced.</rdfs:comment>
+  <owl:ObjectProperty rdf:about="hasSeverity">
+    <rdfs:label xml:lang="en">has severity</rdfs:label>
+    <rdfs:comment>Each verification result has exactly one value for the property aec3po:resultSeverity, and this value is an IRI. The value is equal to the value of aec3po:hasSeverity of the statement in the AEC3PO graph that caused the result, defaulting to aec3po:Violation if no aec3po:hasSeverity has been specified for the statement.</rdfs:comment>
     <rdfs:domain rdf:resource="VerificationResult"/>
+    <rdfs:range rdf:resource="Severity"/>
     <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
-    <dct:title xml:lang="en">verification focus</dct:title>
-    <dct:description>Each verification result has exactly one value for the property aec3po:verificationFocus that is equal to the focus entity that has caused the result. This is the focus entity that was validated when the verification result was produced.</dct:description>
+    <dct:title xml:lang="en">has severity</dct:title>
+    <dct:description>Each verification result has exactly one value for the property aec3po:resultSeverity, and this value is an IRI. The value is equal to the value of aec3po:hasSeverity of the statement in the AEC3PO graph that caused the result, defaulting to aec3po:Violation if no aec3po:hasSeverity has been specified for the statement.</dct:description>
   </owl:ObjectProperty>
   <owl:ObjectProperty rdf:about="verificationPlanZone">
     <rdfs:label xml:lang="en">verification plan zone</rdfs:label>
@@ -80,6 +82,62 @@
     <dct:title xml:lang="en">verification plan zone</dct:title>
     <dct:description>Planning (urban regulation) zone where the verificationFocus entity (building or building component) is located, and that defines the regulation (verificationStatement) that was validated when the verification result was produced.</dct:description>
   </owl:ObjectProperty>
+  <owl:Class rdf:about="VerificationResult">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">Verification Result</rdfs:label>
+    <rdfs:comment xml:lang="en">Individual verification result of a Compliance Verification Report.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b2">
+        <owl:onProperty rdf:resource="verificationFocus"/>
+        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+        <ns1:superClassOf rdf:resource="VerificationResult"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b3">
+        <owl:onProperty rdf:resource="hasSeverity"/>
+        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
+        <ns1:superClassOf rdf:resource="VerificationResult"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <dct:title xml:lang="en">Verification Result</dct:title>
+    <dct:description xml:lang="en">Individual verification result of a Compliance Verification Report.</dct:description>
+    <ns1:inDomainOf>
+      <owl:ObjectProperty rdf:about="verificationFocus">
+        <rdfs:label xml:lang="en">verification focus</rdfs:label>
+        <rdfs:comment>Each verification result has exactly one value for the property aec3po:verificationFocus that is equal to the focus entity that has caused the result. This is the focus entity that was validated when the verification result was produced.</rdfs:comment>
+        <rdfs:domain rdf:resource="VerificationResult"/>
+        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
+        <dct:title xml:lang="en">verification focus</dct:title>
+        <dct:description>Each verification result has exactly one value for the property aec3po:verificationFocus that is equal to the focus entity that has caused the result. This is the focus entity that was validated when the verification result was produced.</dct:description>
+      </owl:ObjectProperty>
+    </ns1:inDomainOf>
+    <ns1:inDomainOf>
+      <owl:ObjectProperty rdf:about="verificationStatement">
+        <rdfs:label xml:lang="en">verification statement</rdfs:label>
+        <rdfs:comment>Statement that was validated when the verification result was produced.</rdfs:comment>
+        <rdfs:domain rdf:resource="VerificationResult"/>
+        <rdfs:range rdf:resource="CheckStatement"/>
+        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
+        <dct:title xml:lang="en">verification statement</dct:title>
+        <dct:description>Statement that was validated when the verification result was produced.</dct:description>
+      </owl:ObjectProperty>
+    </ns1:inDomainOf>
+    <ns1:inDomainOf rdf:resource="verificationPlanZone"/>
+    <ns1:inDomainOf>
+      <owl:DatatypeProperty rdf:about="resultMessage">
+        <rdfs:label xml:lang="en">result message</rdfs:label>
+        <rdfs:comment>Verification results may have values for the property aec3po:resultMessage, for example to communicate additional textual details to humans. While aec3po:resultMessage may have multiple values, there should not be two values with the same language tag. These values may be produced based on the statements in the AEC3PO graph.</rdfs:comment>
+        <rdfs:domain rdf:resource="VerificationResult"/>
+        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
+        <dct:title xml:lang="en">result message</dct:title>
+        <dct:description>Verification results may have values for the property aec3po:resultMessage, for example to communicate additional textual details to humans. While aec3po:resultMessage may have multiple values, there should not be two values with the same language tag. These values may be produced based on the statements in the AEC3PO graph.</dct:description>
+      </owl:DatatypeProperty>
+    </ns1:inDomainOf>
+    <ns1:inDomainOf rdf:resource="hasSeverity"/>
+    <ns1:inRangeOf rdf:resource="hasResult"/>
+  </owl:Class>
   <owl:Class rdf:about="Severity">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Severity</rdfs:label>
@@ -87,17 +145,7 @@
     <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
     <dct:title xml:lang="en">Severity</dct:title>
     <dct:description xml:lang="en">The class of validation result severity levels, including violation and warning levels.</dct:description>
-    <ns1:inRangeOf>
-      <owl:ObjectProperty rdf:about="hasSeverity">
-        <rdfs:label xml:lang="en">has severity</rdfs:label>
-        <rdfs:comment>Each verification result has exactly one value for the property aec3po:resultSeverity, and this value is an IRI. The value is equal to the value of aec3po:hasSeverity of the statement in the AEC3PO graph that caused the result, defaulting to aec3po:Violation if no aec3po:hasSeverity has been specified for the statement.</rdfs:comment>
-        <rdfs:domain rdf:resource="VerificationResult"/>
-        <rdfs:range rdf:resource="Severity"/>
-        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
-        <dct:title xml:lang="en">has severity</dct:title>
-        <dct:description>Each verification result has exactly one value for the property aec3po:resultSeverity, and this value is an IRI. The value is equal to the value of aec3po:hasSeverity of the statement in the AEC3PO graph that caused the result, defaulting to aec3po:Violation if no aec3po:hasSeverity has been specified for the statement.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:inRangeOf>
+    <ns1:inRangeOf rdf:resource="hasSeverity"/>
     <ns1:hasMember>
       <owl:NamedIndividual rdf:about="Info">
         <rdf:type rdf:resource="Severity"/>
@@ -129,53 +177,14 @@
       </owl:NamedIndividual>
     </ns1:hasMember>
   </owl:Class>
-  <owl:Class rdf:about="VerificationResult">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Verification Result</rdfs:label>
-    <rdfs:comment xml:lang="en">Individual verification result of a Compliance Verification Report.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
-    <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b2">
-        <owl:onProperty rdf:resource="verificationFocus"/>
-        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
-        <ns1:superClassOf rdf:resource="VerificationResult"/>
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b3">
-        <owl:onProperty rdf:resource="hasSeverity"/>
-        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:cardinality>
-        <ns1:superClassOf rdf:resource="VerificationResult"/>
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <dct:title xml:lang="en">Verification Result</dct:title>
-    <dct:description xml:lang="en">Individual verification result of a Compliance Verification Report.</dct:description>
-    <ns1:inDomainOf rdf:resource="verificationFocus"/>
-    <ns1:inDomainOf>
-      <owl:ObjectProperty rdf:about="verificationStatement">
-        <rdfs:label xml:lang="en">verification statement</rdfs:label>
-        <rdfs:comment>Statement that was validated when the verification result was produced.</rdfs:comment>
-        <rdfs:domain rdf:resource="VerificationResult"/>
-        <rdfs:range rdf:resource="CheckStatement"/>
-        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
-        <dct:title xml:lang="en">verification statement</dct:title>
-        <dct:description>Statement that was validated when the verification result was produced.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:inDomainOf>
-    <ns1:inDomainOf rdf:resource="verificationPlanZone"/>
-    <ns1:inDomainOf>
-      <owl:DatatypeProperty rdf:about="resultMessage">
-        <rdfs:label xml:lang="en">result message</rdfs:label>
-        <rdfs:comment>Verification results may have values for the property aec3po:resultMessage, for example to communicate additional textual details to humans. While aec3po:resultMessage may have multiple values, there should not be two values with the same language tag. These values may be produced based on the statements in the AEC3PO graph.</rdfs:comment>
-        <rdfs:domain rdf:resource="VerificationResult"/>
-        <rdfs:isDefinedBy rdf:resource="compliance_verification_report"/>
-        <dct:title xml:lang="en">result message</dct:title>
-        <dct:description>Verification results may have values for the property aec3po:resultMessage, for example to communicate additional textual details to humans. While aec3po:resultMessage may have multiple values, there should not be two values with the same language tag. These values may be produced based on the statements in the AEC3PO graph.</dct:description>
-      </owl:DatatypeProperty>
-    </ns1:inDomainOf>
-    <ns1:inDomainOf rdf:resource="hasSeverity"/>
-    <ns1:inRangeOf rdf:resource="hasResult"/>
-  </owl:Class>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <ns1:hasMember rdf:resource="compliance_verification_report"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#NamedIndividual">
+    <ns1:hasMember rdf:resource="Info"/>
+    <ns1:hasMember rdf:resource="Violation"/>
+    <ns1:hasMember rdf:resource="Warning"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
     <ns1:hasMember rdf:resource="hasResult"/>
     <ns1:hasMember rdf:resource="verificationFocus"/>
@@ -183,33 +192,25 @@
     <ns1:hasMember rdf:resource="verificationPlanZone"/>
     <ns1:hasMember rdf:resource="hasSeverity"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#NamedIndividual">
-    <ns1:hasMember rdf:resource="Info"/>
-    <ns1:hasMember rdf:resource="Violation"/>
-    <ns1:hasMember rdf:resource="Warning"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#boolean">
     <ns1:inRangeOf rdf:resource="conforms"/>
   </rdf:Description>
+  <rdf:Description rdf:about="CheckStatement">
+    <ns1:inRangeOf rdf:resource="verificationStatement"/>
+  </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#DatatypeProperty">
     <ns1:hasMember rdf:resource="conforms"/>
     <ns1:hasMember rdf:resource="resultMessage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
+    <ns1:hasMember rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b1"/>
+    <ns1:hasMember rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b2"/>
+    <ns1:hasMember rdf:nodeID="nf2ef03af053e4cd4b96eaea7fb2a1151b3"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="ComplianceVerificationReport"/>
     <ns1:hasMember rdf:resource="VerificationResult"/>
     <ns1:hasMember rdf:resource="Severity"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
-    <ns1:hasMember rdf:resource="compliance_verification_report"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b1"/>
-    <ns1:hasMember rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b2"/>
-    <ns1:hasMember rdf:nodeID="n682b632447e845ccaa5135ce44eed8c3b3"/>
-  </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
-  <rdf:Description rdf:about="CheckStatement">
-    <ns1:inRangeOf rdf:resource="verificationStatement"/>
   </rdf:Description>
 </rdf:RDF>

@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <check_method_comparators> ;
     rdfs:subClassOf skos:Concept,
         <CheckMethod> ;
-    owl:equivalentClass _:n67405376f1b8441a85869b215e42c8ddb1 ;
+    owl:equivalentClass _:n2c444b7e152542cbaccc9e7b97116982b1 ;
     ns1:hasMember <CheckMethodComparator-ge>,
         <CheckMethodComparator-gt>,
         <CheckMethodComparator-le>,
@@ -37,7 +37,7 @@ owl:ObjectProperty ns1:hasMember <hasComparator> .
 
 owl:Ontology ns1:hasMember <check_method_comparators> .
 
-owl:Restriction ns1:hasMember _:n67405376f1b8441a85869b215e42c8ddb2 .
+owl:Restriction ns1:hasMember _:n2c444b7e152542cbaccc9e7b97116982b2 .
 
 skos:ConceptScheme ns1:hasMember <CheckMethodComparatorNomenclature> .
 
@@ -47,7 +47,7 @@ skos:ConceptScheme ns1:hasMember <CheckMethodComparatorNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasComparator> .
 
-owl:Class ns1:hasMember _:n67405376f1b8441a85869b215e42c8ddb1,
+owl:Class ns1:hasMember _:n2c444b7e152542cbaccc9e7b97116982b1,
         <CheckMethodComparator> .
 
 <CheckMethod> ns1:inRangeOf <hasComparator> ;
@@ -223,13 +223,13 @@ skos:Concept ns1:hasMember <CheckMethodComparator-ge>,
         <CheckMethodcomparator-lt>,
         <CheckMethodcomparator-neq> .
 
-_:n67405376f1b8441a85869b215e42c8ddb3 rdf:first skos:Concept ;
-    rdf:rest ( _:n67405376f1b8441a85869b215e42c8ddb2 ) .
+_:n2c444b7e152542cbaccc9e7b97116982b3 rdf:first skos:Concept ;
+    rdf:rest ( _:n2c444b7e152542cbaccc9e7b97116982b2 ) .
 
-_:n67405376f1b8441a85869b215e42c8ddb1 a owl:Class ;
-    owl:intersectionOf _:n67405376f1b8441a85869b215e42c8ddb3 .
+_:n2c444b7e152542cbaccc9e7b97116982b1 a owl:Class ;
+    owl:intersectionOf _:n2c444b7e152542cbaccc9e7b97116982b3 .
 
-_:n67405376f1b8441a85869b215e42c8ddb2 a owl:Restriction ;
+_:n2c444b7e152542cbaccc9e7b97116982b2 a owl:Restriction ;
     owl:hasValue <CheckMethodComparatorNomenclature> ;
     owl:onProperty skos:inScheme .
 

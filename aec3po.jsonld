@@ -8,7 +8,7 @@
     "dc": "http://purl.org/dc/elements/1.1/",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
     "qudt": "http://qudt.org/schema/qudt/",
-    "unit": "http://qudt.org/vocab/unit/",
+    "unit": "qudt:unit",
     "fno": "https://w3id.org/function/ontology#",
     "hasPart": {
       "@id": "dct:hasPart",

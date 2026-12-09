@@ -1,15 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
   xmlns:cc="http://creativecommons.org/ns#"
+  xmlns:vann="http://purl.org/vocab/vann/"
 >
+  <owl:ObjectProperty rdf:about="selects">
+    <rdfs:label xml:lang="en">selects</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
+    <skos:note xml:lang="en">Usually, the Select/Selection statements are highlighted in purple.</skos:note>
+    <rdfs:subPropertyOf>
+      <rdf:Description rdf:about="hasSubdivision">
+        <ns1:superPropertyOf rdf:resource="requires"/>
+        <ns1:superPropertyOf rdf:resource="appliesTo"/>
+        <ns1:superPropertyOf rdf:resource="except"/>
+        <ns1:superPropertyOf rdf:resource="selects"/>
+      </rdf:Description>
+    </rdfs:subPropertyOf>
+    <rdfs:domain>
+      <rdf:Description rdf:about="CheckStatement">
+        <ns1:inDomainOf rdf:resource="requires"/>
+        <ns1:inDomainOf rdf:resource="appliesTo"/>
+        <ns1:inDomainOf rdf:resource="except"/>
+        <ns1:inDomainOf rdf:resource="selects"/>
+      </rdf:Description>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="RequirementStatement"/>
+    <rdfs:isDefinedBy>
+      <owl:Ontology rdf:about="rase_statement">
+        <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dct:contributor rdf:resource="http://maxime-lefrancois.info/me#"/>
+        <dct:description xml:lang="en">The AEC3PO RASE Statement module describes statements decomposed following the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
+        <dct:description rdf:resource="file:///home/runner/work/aec3po/aec3po/src/diagrams/rase_statement.png"/>
+        <dct:title xml:lang="en">AEC3PO: RASE statement</dct:title>
+        <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
+        <owl:imports rdf:resource="statement"/>
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-09-07</dct:created>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
+      </owl:Ontology>
+    </rdfs:isDefinedBy>
+    <dct:title xml:lang="en">selects</dct:title>
+    <dct:description xml:lang="en">Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
+  </owl:ObjectProperty>
   <owl:Class rdf:about="RequirementStatement">
     <rdf:type>
       <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
@@ -30,20 +68,7 @@
         <ns1:superClassOf rdf:resource="SelectionStatement"/>
       </rdf:Description>
     </rdfs:subClassOf>
-    <rdfs:isDefinedBy>
-      <owl:Ontology rdf:about="rase_statement">
-        <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-        <dct:contributor rdf:resource="http://maxime-lefrancois.info/me#"/>
-        <dct:description xml:lang="en">The AEC3PO RASE Statement module describes statements decomposed following the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-        <dct:description rdf:resource="file:///home/runner/work/aec3po/aec3po/src/diagrams/rase_statement.png"/>
-        <dct:title xml:lang="en">AEC3PO: RASE statement</dct:title>
-        <vann:preferredNamespacePrefix>aec3po</vann:preferredNamespacePrefix>
-        <vann:preferredNamespaceUri>https://w3id.org/lbd/aec3po/</vann:preferredNamespaceUri>
-        <owl:imports rdf:resource="statement"/>
-        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-09-07</dct:created>
-        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
-      </owl:Ontology>
-    </rdfs:isDefinedBy>
+    <rdfs:isDefinedBy rdf:resource="rase_statement"/>
     <dct:title xml:lang="en">Requirement Statement</dct:title>
     <dct:description xml:lang="en">Represents the Requirement tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</dct:description>
     <ns1:inRangeOf>
@@ -59,67 +84,7 @@
         <dct:description xml:lang="en">Links a check statement to the expression of a thing that is required by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
       </owl:ObjectProperty>
     </ns1:inRangeOf>
-    <ns1:inRangeOf>
-      <owl:ObjectProperty rdf:about="selects">
-        <rdfs:label xml:lang="en">selects</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
-        <skos:note xml:lang="en">Usually, the Select/Selection statements are highlighted in purple.</skos:note>
-        <rdfs:subPropertyOf rdf:resource="hasSubdivision"/>
-        <rdfs:domain rdf:resource="CheckStatement"/>
-        <rdfs:range rdf:resource="RequirementStatement"/>
-        <rdfs:isDefinedBy rdf:resource="rase_statement"/>
-        <dct:title xml:lang="en">selects</dct:title>
-        <dct:description xml:lang="en">Links a check statement to the expression of a thing that is selected by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:inRangeOf>
-  </owl:Class>
-  <owl:ObjectProperty rdf:about="except">
-    <rdfs:label xml:lang="en">except</rdfs:label>
-    <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
-    <skos:note xml:lang="en">Usually, the Excepted/Exception statements are highlighted in yellow.</skos:note>
-    <rdfs:subPropertyOf>
-      <rdf:Description rdf:about="hasSubdivision">
-        <ns1:superPropertyOf rdf:resource="requires"/>
-        <ns1:superPropertyOf rdf:resource="appliesTo"/>
-        <ns1:superPropertyOf rdf:resource="except"/>
-        <ns1:superPropertyOf rdf:resource="selects"/>
-      </rdf:Description>
-    </rdfs:subPropertyOf>
-    <rdfs:domain>
-      <rdf:Description rdf:about="CheckStatement">
-        <ns1:inDomainOf rdf:resource="requires"/>
-        <ns1:inDomainOf rdf:resource="appliesTo"/>
-        <ns1:inDomainOf rdf:resource="except"/>
-        <ns1:inDomainOf rdf:resource="selects"/>
-      </rdf:Description>
-    </rdfs:domain>
-    <rdfs:range rdf:resource="ExceptionStatement"/>
-    <rdfs:isDefinedBy rdf:resource="rase_statement"/>
-    <dct:title xml:lang="en">except</dct:title>
-    <dct:description xml:lang="en">Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-  </owl:ObjectProperty>
-  <owl:Class rdf:about="ApplicationStatement">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">ApplicationStatement</rdfs:label>
-    <rdfs:comment xml:lang="en">Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
-    <skos:note xml:lang="en">Usually, the Applies/Application statements are highlighted in green.</skos:note>
-    <rdfs:subClassOf rdf:resource="Statement"/>
-    <rdfs:isDefinedBy rdf:resource="rase_statement"/>
-    <dct:title xml:lang="en">ApplicationStatement</dct:title>
-    <dct:description xml:lang="en">Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-    <ns1:inRangeOf>
-      <owl:ObjectProperty rdf:about="appliesTo">
-        <rdfs:label xml:lang="en">applies to</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
-        <skos:note xml:lang="en">Usually, the Applies/Application statements are highlighted in green.</skos:note>
-        <rdfs:subPropertyOf rdf:resource="hasSubdivision"/>
-        <rdfs:domain rdf:resource="CheckStatement"/>
-        <rdfs:range rdf:resource="ApplicationStatement"/>
-        <rdfs:isDefinedBy rdf:resource="rase_statement"/>
-        <dct:title xml:lang="en">applies to</dct:title>
-        <dct:description xml:lang="en">Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-      </owl:ObjectProperty>
-    </ns1:inRangeOf>
+    <ns1:inRangeOf rdf:resource="selects"/>
   </owl:Class>
   <owl:Class rdf:about="ExceptionStatement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
@@ -130,17 +95,42 @@
     <rdfs:isDefinedBy rdf:resource="rase_statement"/>
     <dct:title xml:lang="en">Exception Statement</dct:title>
     <dct:description xml:lang="en">Represents the Exception tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</dct:description>
-    <ns1:inRangeOf rdf:resource="except"/>
+    <ns1:inRangeOf>
+      <owl:ObjectProperty rdf:about="except">
+        <rdfs:label xml:lang="en">except</rdfs:label>
+        <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
+        <skos:note xml:lang="en">Usually, the Excepted/Exception statements are highlighted in yellow.</skos:note>
+        <rdfs:subPropertyOf rdf:resource="hasSubdivision"/>
+        <rdfs:domain rdf:resource="CheckStatement"/>
+        <rdfs:range rdf:resource="ExceptionStatement"/>
+        <rdfs:isDefinedBy rdf:resource="rase_statement"/>
+        <dct:title xml:lang="en">except</dct:title>
+        <dct:description xml:lang="en">Links a check statement to the expression of a thing that is excepted by the check, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
+      </owl:ObjectProperty>
+    </ns1:inRangeOf>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
-    <ns1:hasMember rdf:resource="rase_statement"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
-    <ns1:hasMember rdf:resource="requires"/>
-    <ns1:hasMember rdf:resource="appliesTo"/>
-    <ns1:hasMember rdf:resource="except"/>
-    <ns1:hasMember rdf:resource="selects"/>
-  </rdf:Description>
+  <owl:ObjectProperty rdf:about="appliesTo">
+    <rdfs:label xml:lang="en">applies to</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
+    <skos:note xml:lang="en">Usually, the Applies/Application statements are highlighted in green.</skos:note>
+    <rdfs:subPropertyOf rdf:resource="hasSubdivision"/>
+    <rdfs:domain rdf:resource="CheckStatement"/>
+    <rdfs:range rdf:resource="ApplicationStatement"/>
+    <rdfs:isDefinedBy rdf:resource="rase_statement"/>
+    <dct:title xml:lang="en">applies to</dct:title>
+    <dct:description xml:lang="en">Links a check statement to the expression of a thing it applies to, as per the Requirement Application Selection and Exception (RASE) methodology.</dct:description>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="ApplicationStatement">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">ApplicationStatement</rdfs:label>
+    <rdfs:comment xml:lang="en">Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</rdfs:comment>
+    <skos:note xml:lang="en">Usually, the Applies/Application statements are highlighted in green.</skos:note>
+    <rdfs:subClassOf rdf:resource="Statement"/>
+    <rdfs:isDefinedBy rdf:resource="rase_statement"/>
+    <dct:title xml:lang="en">ApplicationStatement</dct:title>
+    <dct:description xml:lang="en">Represents the Applications tag in the semantic mark-up Requirement Application Selection and Exception (RASE) methodology.</dct:description>
+    <ns1:inRangeOf rdf:resource="appliesTo"/>
+  </owl:Class>
   <owl:Class rdf:about="SelectionStatement">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Selection Statement</rdfs:label>
@@ -151,15 +141,22 @@
     <dct:title xml:lang="en">Selection Statement</dct:title>
     <dct:description xml:lang="en">Represents the Selection tag in the semantic mark-up Requirements Applications Selections and Exceptions (RASE) methodology.</dct:description>
   </owl:Class>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <ns1:hasMember rdf:resource="requires"/>
+    <ns1:hasMember rdf:resource="appliesTo"/>
+    <ns1:hasMember rdf:resource="except"/>
+    <ns1:hasMember rdf:resource="selects"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="RequirementStatement"/>
     <ns1:hasMember rdf:resource="ApplicationStatement"/>
     <ns1:hasMember rdf:resource="ExceptionStatement"/>
     <ns1:hasMember rdf:resource="SelectionStatement"/>
   </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#AllDifferent">
     <ns1:hasMember>
-      <owl:AllDifferent rdf:nodeID="n856037cd5a8447c688b346a35c0da505b1">
+      <owl:AllDifferent rdf:nodeID="n810460bb95ad487d8086d2b15237145ab1">
         <owl:members rdf:parseType="Collection">
           <rdf:Description rdf:about="ApplicationStatement"/>
           <rdf:Description rdf:about="SelectionStatement"/>
@@ -169,5 +166,14 @@
       </owl:AllDifferent>
     </ns1:hasMember>
   </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <ns1:hasMember rdf:resource="rase_statement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n810460bb95ad487d8086d2b15237145ab3">
+    <rdf:first rdf:resource="SelectionStatement"/>
+    <rdf:rest rdf:parseType="Collection">
+      <rdf:Description rdf:about="RequirementStatement"/>
+      <rdf:Description rdf:about="ExceptionStatement"/>
+    </rdf:rest>
+  </rdf:Description>
 </rdf:RDF>

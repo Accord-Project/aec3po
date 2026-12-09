@@ -1,130 +1,130 @@
-<https://w3id.org/lbd/aec3po/Column> <http://purl.org/dc/terms/description> "A column in a table." .
-<https://w3id.org/lbd/aec3po/contains> <http://purl.org/dc/terms/title> "Contains"@en .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-<https://w3id.org/lbd/aec3po/Row> <http://purl.org/dc/terms/title> "Row"@en .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://purl.org/dc/terms/description> "A table contains row, columns and other elements."@en .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/created> "2023-05-26"^^<http://www.w3.org/2001/XMLSchema#date> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b1 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b6 <http://www.w3.org/2002/07/owl#unionOf> _:nb01d4609da1d4036b9d27fdb8e9579b3b7 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b12 <http://www.w3.org/2002/07/owl#unionOf> _:nb01d4609da1d4036b9d27fdb8e9579b3b13 .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Container> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b6 .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/contains> .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/caption> <http://purl.org/dc/terms/description> "The caption of a table, image, etc. "@en .
-<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#domain> _:nb01d4609da1d4036b9d27fdb8e9579b3b1 .
-<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/lbd/aec3po/Cell> <http://purl.org/dc/terms/title> "Cell"@en .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#comment> "A row in a table." .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Cell> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b12 <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/caption> .
-<https://w3id.org/lbd/aec3po/Column> <http://purl.org/dc/terms/title> "Column"@en .
-<https://w3id.org/lbd/aec3po/Cell> <http://purl.org/dc/terms/description> "A cell in a table. Cells are contained in rows and columns" .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<http://www.w3.org/2002/07/owl#DatatypeProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/caption> .
-<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#label> "Table"@en .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Column> .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/title> "AEC3PO: Table"@en .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Container> .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Row> .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#label> "Container"@en .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#range> _:nb01d4609da1d4036b9d27fdb8e9579b3b6 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#comment> "A column in a table." .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/vocab/vann/preferredNamespacePrefix> "aec3po" .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b1 <http://www.w3.org/2002/07/owl#unionOf> _:nb01d4609da1d4036b9d27fdb8e9579b3b2 .
-<https://w3id.org/lbd/aec3po/table> <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by/4.0/> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Cell> .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Cell> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b8 .
+_:nb836303534234f6da204ac9c66c58162b6 <http://www.w3.org/2002/07/owl#unionOf> _:nb836303534234f6da204ac9c66c58162b7 .
 <https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#label> "caption"@en .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#comment> "The caption of a table, image, etc. "@en .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b12 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/contains> <http://purl.org/dc/terms/description> "A container contains a table and its caption. A table contains row, columns and other elements."@en .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/DocumentSubdivision> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b6 <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/isContainedIn> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-<https://w3id.org/lbd/aec3po/Table> <http://purl.org/dc/terms/description> "A table is a form of representing information or data in rows and columns. Tables are described by captions." .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Row> .
-<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#label> "Contains"@en .
-<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#comment> "A table is a form of representing information or data in rows and columns. Tables are described by captions." .
-<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#domain> _:nb01d4609da1d4036b9d27fdb8e9579b3b12 .
-<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#label> "Row"@en .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Table> .
-<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/DocumentSubdivision> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Container> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b4 .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/Table> <http://purl.org/dc/terms/title> "Table"@en .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/contributor> <https://w3id.org/lbd/aec3po/edlira> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b5 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b3 .
-<https://w3id.org/lbd/aec3po/Row> <http://purl.org/dc/terms/description> "A row in a table." .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#label> "Cell"@en .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/lbd/aec3po/" .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#label> "is contained by"@en .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#label> "Column"@en .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b12 .
-<https://w3id.org/lbd/aec3po/Container> <http://purl.org/dc/terms/title> "Container"@en .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "A table contains row, columns and other elements."@en .
-<http://www.w3.org/2002/07/owl#Ontology> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Table> .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/modified> "2023-05-26"^^<http://www.w3.org/2001/XMLSchema#date> .
-<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Cell> .
-<https://w3id.org/lbd/aec3po/Container> <http://purl.org/dc/terms/description> "A rectangular shape within a document containing and object such as table, image, equation and their respective caption. (Inspired by DoCo ontology)" .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell in a table. Cells are contained in rows and columns" .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Table> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b14 .
-<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
 <http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Column> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b1 <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/contains> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b9 .
-<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
-<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/isContainedIn> .
-<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Row> .
+_:nb836303534234f6da204ac9c66c58162b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Table> .
-<https://w3id.org/lbd/aec3po/table> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/lbd/aec3po/document> .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/modified> "2023-11-01"^^<http://www.w3.org/2001/XMLSchema#date> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b10 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Column> .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Table> .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b1 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb01d4609da1d4036b9d27fdb8e9579b3b11 .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Column> .
-<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb01d4609da1d4036b9d27fdb8e9579b3b6 .
-<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Column> .
-<https://w3id.org/lbd/aec3po/edlira> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> .
-<https://w3id.org/lbd/aec3po/isContainedIn> <http://purl.org/dc/terms/title> "is contained by"@en .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#comment> "A rectangular shape within a document containing and object such as table, image, equation and their respective caption. (Inspired by DoCo ontology)" .
-<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#comment> "A container contains a table and its caption. A table contains row, columns and other elements."@en .
-<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/description> "The AEC3PO Table module describes tables as representations of data in rows and columns. Tables are described by captions."@en .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Row> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
-_:nb01d4609da1d4036b9d27fdb8e9579b3b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Row> .
-<https://w3id.org/lbd/aec3po/caption> <http://purl.org/dc/terms/title> "caption"@en .
-<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+_:nb836303534234f6da204ac9c66c58162b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+_:nb836303534234f6da204ac9c66c58162b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Row> .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Container> .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/contributor> <https://w3id.org/lbd/aec3po/edlira> .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/isContainedIn> .
+_:nb836303534234f6da204ac9c66c58162b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+_:nb836303534234f6da204ac9c66c58162b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Cell> .
+_:nb836303534234f6da204ac9c66c58162b12 <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/caption> .
+<https://w3id.org/lbd/aec3po/edlira> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> .
+_:nb836303534234f6da204ac9c66c58162b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/DocumentSubdivision> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Container> .
+<https://w3id.org/lbd/aec3po/caption> <http://purl.org/dc/terms/description> "The caption of a table, image, etc. "@en .
+<https://w3id.org/lbd/aec3po/Cell> <http://purl.org/dc/terms/title> "Cell"@en .
+<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Row> .
+<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://purl.org/dc/terms/title> "is contained by"@en .
+<https://w3id.org/lbd/aec3po/contains> <http://purl.org/dc/terms/title> "Contains"@en .
+_:nb836303534234f6da204ac9c66c58162b12 <http://www.w3.org/2002/07/owl#unionOf> _:nb836303534234f6da204ac9c66c58162b13 .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+<https://w3id.org/lbd/aec3po/Container> <http://purl.org/dc/terms/description> "A rectangular shape within a document containing and object such as table, image, equation and their respective caption. (Inspired by DoCo ontology)" .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/title> "AEC3PO: Table"@en .
+<https://w3id.org/lbd/aec3po/Table> <http://purl.org/dc/terms/description> "A table is a form of representing information or data in rows and columns. Tables are described by captions." .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+_:nb836303534234f6da204ac9c66c58162b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b3 .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b1 .
+<http://www.w3.org/2002/07/owl#DatatypeProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/caption> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Table> .
+_:nb836303534234f6da204ac9c66c58162b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
+<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/description> "The AEC3PO Table module describes tables as representations of data in rows and columns. Tables are described by captions."@en .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Cell> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Column> .
+<https://w3id.org/lbd/aec3po/Table> <http://purl.org/dc/terms/title> "Table"@en .
+<http://www.w3.org/2002/07/owl#Ontology> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/table> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Row> .
+_:nb836303534234f6da204ac9c66c58162b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b5 .
+<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#domain> _:nb836303534234f6da204ac9c66c58162b1 .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#range> _:nb836303534234f6da204ac9c66c58162b6 .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#comment> "A column in a table." .
+<https://w3id.org/lbd/aec3po/Row> <http://purl.org/dc/terms/title> "Row"@en .
+<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Cell> .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/modified> "2023-05-26"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#label> "Cell"@en .
+_:nb836303534234f6da204ac9c66c58162b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#label> "is contained by"@en .
+<https://w3id.org/lbd/aec3po/Column> <http://purl.org/dc/terms/description> "A column in a table." .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#label> "Container"@en .
+<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#label> "Contains"@en .
+<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#label> "Row"@en .
+_:nb836303534234f6da204ac9c66c58162b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b9 .
+<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#comment> "A table is a form of representing information or data in rows and columns. Tables are described by captions." .
+_:nb836303534234f6da204ac9c66c58162b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Column> .
+_:nb836303534234f6da204ac9c66c58162b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b4 .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b12 .
+_:nb836303534234f6da204ac9c66c58162b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b6 .
+<http://www.w3.org/2002/07/owl#ObjectProperty> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/contains> .
+_:nb836303534234f6da204ac9c66c58162b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/lbd/aec3po/Column> <http://purl.org/dc/terms/title> "Column"@en .
+_:nb836303534234f6da204ac9c66c58162b1 <https://linked.data.gov.au/def/ontpub/inDomainOf> <https://w3id.org/lbd/aec3po/contains> .
+_:nb836303534234f6da204ac9c66c58162b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Image> .
+_:nb836303534234f6da204ac9c66c58162b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b14 .
+<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/2000/01/rdf-schema#comment> "A row in a table." .
+<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#label> "Table"@en .
+_:nb836303534234f6da204ac9c66c58162b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Table> .
+<https://w3id.org/lbd/aec3po/table> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/lbd/aec3po/document> .
+_:nb836303534234f6da204ac9c66c58162b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Row> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b1 .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Table> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Table> .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/lbd/aec3po/" .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+<https://w3id.org/lbd/aec3po/caption> <http://purl.org/dc/terms/title> "caption"@en .
+<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+_:nb836303534234f6da204ac9c66c58162b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b10 .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/modified> "2023-11-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://purl.org/dc/terms/description> "A table contains row, columns and other elements."@en .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Container> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Cell> .
+<http://www.w3.org/2000/01/rdf-schema#Class> <https://linked.data.gov.au/def/ontpub/hasMember> <https://w3id.org/lbd/aec3po/Row> .
+_:nb836303534234f6da204ac9c66c58162b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b11 .
+<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:nb836303534234f6da204ac9c66c58162b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+_:nb836303534234f6da204ac9c66c58162b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/lbd/aec3po/Column> .
+<https://w3id.org/lbd/aec3po/Row> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/Table> <https://linked.data.gov.au/def/ontpub/superClassOf> <https://w3id.org/lbd/aec3po/Column> .
+<https://w3id.org/lbd/aec3po/Table> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#domain> _:nb836303534234f6da204ac9c66c58162b12 .
+<https://w3id.org/lbd/aec3po/contains> <http://purl.org/dc/terms/description> "A container contains a table and its caption. A table contains row, columns and other elements."@en .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+_:nb836303534234f6da204ac9c66c58162b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/lbd/aec3po/contains> <http://www.w3.org/2000/01/rdf-schema#comment> "A container contains a table and its caption. A table contains row, columns and other elements."@en .
+_:nb836303534234f6da204ac9c66c58162b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/vocab/vann/preferredNamespacePrefix> "aec3po" .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/lbd/aec3po/table> .
+_:nb836303534234f6da204ac9c66c58162b1 <http://www.w3.org/2002/07/owl#unionOf> _:nb836303534234f6da204ac9c66c58162b2 .
+<https://w3id.org/lbd/aec3po/caption> <http://www.w3.org/2000/01/rdf-schema#comment> "The caption of a table, image, etc. "@en .
+_:nb836303534234f6da204ac9c66c58162b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3id.org/lbd/aec3po/Row> <http://purl.org/dc/terms/description> "A row in a table." .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/2000/01/rdf-schema#label> "Column"@en .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b12 .
+_:nb836303534234f6da204ac9c66c58162b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#comment> "A cell in a table. Cells are contained in rows and columns" .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/DocumentSubdivision> .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://www.w3.org/2002/07/owl#Class> <https://linked.data.gov.au/def/ontpub/hasMember> _:nb836303534234f6da204ac9c66c58162b6 .
+<https://w3id.org/lbd/aec3po/Container> <http://purl.org/dc/terms/title> "Container"@en .
+<https://w3id.org/lbd/aec3po/Cell> <http://purl.org/dc/terms/description> "A cell in a table. Cells are contained in rows and columns" .
+<https://w3id.org/lbd/aec3po/Cell> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/lbd/aec3po/Table> .
+<https://w3id.org/lbd/aec3po/table> <http://creativecommons.org/ns#license> <https://creativecommons.org/licenses/by/4.0/> .
+_:nb836303534234f6da204ac9c66c58162b6 <https://linked.data.gov.au/def/ontpub/inRangeOf> <https://w3id.org/lbd/aec3po/isContainedIn> .
+<https://w3id.org/lbd/aec3po/Container> <http://www.w3.org/2000/01/rdf-schema#comment> "A rectangular shape within a document containing and object such as table, image, equation and their respective caption. (Inspired by DoCo ontology)" .
+<https://w3id.org/lbd/aec3po/Column> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/lbd/aec3po/isContainedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "A table contains row, columns and other elements."@en .
+_:nb836303534234f6da204ac9c66c58162b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:nb836303534234f6da204ac9c66c58162b8 .
+<https://w3id.org/lbd/aec3po/table> <http://purl.org/dc/terms/created> "2023-05-26"^^<http://www.w3.org/2001/XMLSchema#date> .
