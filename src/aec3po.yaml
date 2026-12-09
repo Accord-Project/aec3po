@@ -21,8 +21,7 @@
   temporal:               {'@id': dct:temporal, '@type': xsd:gYear} # not xsd:date
   title:                  dct:title
   relation:               dct:relation
-  references:             dct:references
-  unit:                   qudt:unit       
+  references:             dct:references   
   # external ontologies
   executes:               {'@id': fno:executes, '@type': '@id' }
   hasUnit:                {'@id': qudt:hasUnit, '@type': '@id' }
