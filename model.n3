@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -11,7 +11,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-_:n5a0a36a427c049db807bdfe4863e3dfcb1 a rdfs:Class,
+_:nd0ae2d8c454949f09ab209a7c15d67c4b1 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( schema:Place <AdministrativeArea> ) ;
     ns1:inRangeOf <locationCoverage> .
@@ -133,7 +133,7 @@ schema:Model ns1:inDomainOf <location>,
     dct:title "location coverage"@en ;
     rdfs:comment "The spatialCoverage indicates the place(s) or the administrative areas which are the focus of the BIM model."@en ;
     rdfs:domain schema:Model ;
-    rdfs:range _:n5a0a36a427c049db807bdfe4863e3dfcb1 ;
+    rdfs:range _:nd0ae2d8c454949f09ab209a7c15d67c4b1 ;
     owl:equivalentProperty schema:spatialCoverage .
 
 <material> a owl:DatatypeProperty ;
@@ -145,14 +145,14 @@ schema:Model ns1:inDomainOf <location>,
     rdfs:range xsd:string ;
     owl:equivalentProperty schema:material .
 
-rdfs:Class ns1:hasMember _:n5a0a36a427c049db807bdfe4863e3dfcb1,
+rdfs:Class ns1:hasMember _:nd0ae2d8c454949f09ab209a7c15d67c4b1,
         <Classification>,
         <Dimension>,
         <Element>,
         <Model>,
         <Phase> .
 
-owl:Class ns1:hasMember _:n5a0a36a427c049db807bdfe4863e3dfcb1,
+owl:Class ns1:hasMember _:nd0ae2d8c454949f09ab209a7c15d67c4b1,
         <Classification>,
         <Dimension>,
         <Element>,

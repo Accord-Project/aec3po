@@ -3,7 +3,7 @@
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dicl: <https://w3id.org/digitalconstruction/0.5/Lifecycle#> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -20,7 +20,7 @@
     rdfs:comment "The class of permitting stages."@en ;
     rdfs:isDefinedBy <permitting_stage> ;
     rdfs:subClassOf skos:Concept ;
-    owl:equivalentClass _:n2cf5492505df4290a678dced1a9d4c59b1 ;
+    owl:equivalentClass _:ncd33c8468d20410f8c88095a60a2ed35b1 ;
     ns1:hasMember <UK_Building_Control_Submission>,
         <UK_Planning_Permission> ;
     ns1:inRangeOf <hasPermittingStage> .
@@ -33,11 +33,11 @@ owl:ObjectProperty ns1:hasMember <hasPermittingStage> .
 
 owl:Ontology ns1:hasMember <permitting_stage> .
 
-owl:Restriction ns1:hasMember _:n2cf5492505df4290a678dced1a9d4c59b2 .
+owl:Restriction ns1:hasMember _:ncd33c8468d20410f8c88095a60a2ed35b2 .
 
 skos:ConceptScheme ns1:hasMember <PermittingStageNomenclature> .
 
-owl:Class ns1:hasMember _:n2cf5492505df4290a678dced1a9d4c59b1,
+owl:Class ns1:hasMember _:ncd33c8468d20410f8c88095a60a2ed35b1,
         <PermittingStage> .
 
 owl:NamedIndividual ns1:hasMember <UK_Building_Control_Submission>,
@@ -109,13 +109,13 @@ skos:Concept ns1:hasMember <UK_Building_Control_Submission>,
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" ;
     owl:imports <administrative_areas> .
 
-_:n2cf5492505df4290a678dced1a9d4c59b3 rdf:first skos:Concept ;
-    rdf:rest ( _:n2cf5492505df4290a678dced1a9d4c59b2 ) .
+_:ncd33c8468d20410f8c88095a60a2ed35b3 rdf:first skos:Concept ;
+    rdf:rest ( _:ncd33c8468d20410f8c88095a60a2ed35b2 ) .
 
-_:n2cf5492505df4290a678dced1a9d4c59b1 a owl:Class ;
-    owl:intersectionOf _:n2cf5492505df4290a678dced1a9d4c59b3 .
+_:ncd33c8468d20410f8c88095a60a2ed35b1 a owl:Class ;
+    owl:intersectionOf _:ncd33c8468d20410f8c88095a60a2ed35b3 .
 
-_:n2cf5492505df4290a678dced1a9d4c59b2 a owl:Restriction ;
+_:ncd33c8468d20410f8c88095a60a2ed35b2 a owl:Restriction ;
     owl:hasValue <PermittingStageNomenclature> ;
     owl:onProperty skos:inScheme .
 

@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <check_method_operators> ;
     rdfs:subClassOf skos:Concept,
         <CheckMethod> ;
-    owl:equivalentClass _:ne52e7b893d57409bb4747ea36f44d160b1 ;
+    owl:equivalentClass _:n603689177957445ab95243e99fa5db3db1 ;
     ns1:hasMember <CheckMethodOperator-addition>,
         <CheckMethodOperator-division>,
         <CheckMethodOperator-exists>,
@@ -37,7 +37,7 @@ owl:ObjectProperty ns1:hasMember <hasOperator> .
 
 owl:Ontology ns1:hasMember <check_method_operators> .
 
-owl:Restriction ns1:hasMember _:ne52e7b893d57409bb4747ea36f44d160b2 .
+owl:Restriction ns1:hasMember _:n603689177957445ab95243e99fa5db3db2 .
 
 skos:ConceptScheme ns1:hasMember <CheckMethodOperatorNomenclature> .
 
@@ -45,7 +45,7 @@ skos:ConceptScheme ns1:hasMember <CheckMethodOperatorNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasOperator> .
 
-owl:Class ns1:hasMember _:ne52e7b893d57409bb4747ea36f44d160b1,
+owl:Class ns1:hasMember _:n603689177957445ab95243e99fa5db3db1,
         <CheckMethodOperator> .
 
 <CheckMethod> ns1:inRangeOf <hasOperator> ;
@@ -192,13 +192,13 @@ skos:Concept ns1:hasMember <CheckMethodOperator-addition>,
         <CheckMethodOperator-notExists>,
         <CheckMethodOperator-subtraction> .
 
-_:ne52e7b893d57409bb4747ea36f44d160b3 rdf:first skos:Concept ;
-    rdf:rest ( _:ne52e7b893d57409bb4747ea36f44d160b2 ) .
+_:n603689177957445ab95243e99fa5db3db3 rdf:first skos:Concept ;
+    rdf:rest ( _:n603689177957445ab95243e99fa5db3db2 ) .
 
-_:ne52e7b893d57409bb4747ea36f44d160b1 a owl:Class ;
-    owl:intersectionOf _:ne52e7b893d57409bb4747ea36f44d160b3 .
+_:n603689177957445ab95243e99fa5db3db1 a owl:Class ;
+    owl:intersectionOf _:n603689177957445ab95243e99fa5db3db3 .
 
-_:ne52e7b893d57409bb4747ea36f44d160b2 a owl:Restriction ;
+_:n603689177957445ab95243e99fa5db3db2 a owl:Restriction ;
     owl:hasValue <CheckMethodOperatorNomenclature> ;
     owl:onProperty skos:inScheme .
 

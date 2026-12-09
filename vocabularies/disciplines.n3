@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -19,7 +19,7 @@
     rdfs:comment "The AEC discipline to which something pertains." ;
     rdfs:isDefinedBy <discipline> ;
     rdfs:subClassOf skos:Concept ;
-    owl:equivalentClass _:n5533daec6fbe4e3b8802a8040b5bb0c1b1 ;
+    owl:equivalentClass _:n1e44485c2ddd4670b91f453b9434cedab1 ;
     ns1:hasMember <Discipline-architecture>,
         <Discipline-buildingServices>,
         <Discipline-construction>,
@@ -35,11 +35,11 @@ owl:ObjectProperty ns1:hasMember <hasDiscipline> .
 
 owl:Ontology ns1:hasMember <discipline> .
 
-owl:Restriction ns1:hasMember _:n5533daec6fbe4e3b8802a8040b5bb0c1b2 .
+owl:Restriction ns1:hasMember _:n1e44485c2ddd4670b91f453b9434cedab2 .
 
 skos:ConceptScheme ns1:hasMember <DisciplineNomenclature> .
 
-owl:Class ns1:hasMember _:n5533daec6fbe4e3b8802a8040b5bb0c1b1,
+owl:Class ns1:hasMember _:n1e44485c2ddd4670b91f453b9434cedab1,
         <Discipline> .
 
 <hasDiscipline> a owl:ObjectProperty ;
@@ -155,13 +155,13 @@ skos:Concept ns1:hasMember <Discipline-architecture>,
         <Discipline-planning>,
         <Discipline-structuralEngineering> .
 
-_:n5533daec6fbe4e3b8802a8040b5bb0c1b3 rdf:first skos:Concept ;
-    rdf:rest ( _:n5533daec6fbe4e3b8802a8040b5bb0c1b2 ) .
+_:n1e44485c2ddd4670b91f453b9434cedab3 rdf:first skos:Concept ;
+    rdf:rest ( _:n1e44485c2ddd4670b91f453b9434cedab2 ) .
 
-_:n5533daec6fbe4e3b8802a8040b5bb0c1b1 a owl:Class ;
-    owl:intersectionOf _:n5533daec6fbe4e3b8802a8040b5bb0c1b3 .
+_:n1e44485c2ddd4670b91f453b9434cedab1 a owl:Class ;
+    owl:intersectionOf _:n1e44485c2ddd4670b91f453b9434cedab3 .
 
-_:n5533daec6fbe4e3b8802a8040b5bb0c1b2 a owl:Restriction ;
+_:n1e44485c2ddd4670b91f453b9434cedab2 a owl:Restriction ;
     owl:hasValue <DisciplineNomenclature> ;
     owl:onProperty skos:inScheme .
 

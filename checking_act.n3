@@ -3,7 +3,7 @@
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -31,10 +31,10 @@
 
 """@en ;
     rdfs:isDefinedBy <checking_act> ;
-    rdfs:subClassOf _:n6f0691f64dd545c7a651751188964b14b1,
-        _:n6f0691f64dd545c7a651751188964b14b2,
-        _:n6f0691f64dd545c7a651751188964b14b3,
-        _:n6f0691f64dd545c7a651751188964b14b4,
+    rdfs:subClassOf _:n7371e2cae1ef4b6c82ab0966df4c820bb1,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb2,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb3,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb4,
         dul:Event ;
     ns1:inDomainOf <checked>,
         <endTime>,
@@ -96,10 +96,10 @@ owl:ObjectProperty ns1:hasMember <checked>,
         <madeBy>,
         <usedMethod> .
 
-owl:Restriction ns1:hasMember _:n6f0691f64dd545c7a651751188964b14b1,
-        _:n6f0691f64dd545c7a651751188964b14b2,
-        _:n6f0691f64dd545c7a651751188964b14b3,
-        _:n6f0691f64dd545c7a651751188964b14b4 .
+owl:Restriction ns1:hasMember _:n7371e2cae1ef4b6c82ab0966df4c820bb1,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb2,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb3,
+        _:n7371e2cae1ef4b6c82ab0966df4c820bb4 .
 
 <hasReport> a owl:ObjectProperty ;
     rdfs:label "has report"@en ;
@@ -141,22 +141,22 @@ owl:Restriction ns1:hasMember _:n6f0691f64dd545c7a651751188964b14b1,
     owl:imports <check_method>,
         <compliance_verification_report> .
 
-_:n6f0691f64dd545c7a651751188964b14b1 a owl:Restriction ;
+_:n7371e2cae1ef4b6c82ab0966df4c820bb1 a owl:Restriction ;
     owl:onProperty <usedMethod> ;
     owl:someValuesFrom <CheckMethod> ;
     ns1:superClassOf <CheckingAct> .
 
-_:n6f0691f64dd545c7a651751188964b14b2 a owl:Restriction ;
+_:n7371e2cae1ef4b6c82ab0966df4c820bb2 a owl:Restriction ;
     owl:onProperty <madeBy> ;
     owl:someValuesFrom <ProcessVerifier> ;
     ns1:superClassOf <CheckingAct> .
 
-_:n6f0691f64dd545c7a651751188964b14b3 a owl:Restriction ;
+_:n7371e2cae1ef4b6c82ab0966df4c820bb3 a owl:Restriction ;
     owl:onProperty <checked> ;
     owl:someValuesFrom owl:Thing ;
     ns1:superClassOf <CheckingAct> .
 
-_:n6f0691f64dd545c7a651751188964b14b4 a owl:Restriction ;
+_:n7371e2cae1ef4b6c82ab0966df4c820bb4 a owl:Restriction ;
     owl:onProperty <hasReport> ;
     owl:someValuesFrom <ComplianceVerificationReport> ;
     ns1:superClassOf <CheckingAct> .

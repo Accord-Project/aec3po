@@ -2,7 +2,7 @@
 <html>
  <head>
   <title>
-   Permitting stage nomenclature
+   Quantity Kind nomenclature
   </title>
   <style>
    #pylode {
@@ -56,16 +56,21 @@
         dd {
             margin-bottom: 10px;
             padding-top: 7px;
+            line-height: 1.6em;
         }
 
-        #metadata ul,
-        #classes ul {
+        ul.pylodelitlist {
             list-style-type: none;
+            margin-left: -40px;
         }
 
         #metadata ul li,
         #classes ul li {
-            margin-left: -40px;
+            margin-bottom: 10px;
+        }
+
+        #metadata dd p {
+          margin: 0 0 1em 0;
         }
 
         ul.hlist {
@@ -75,12 +80,19 @@
             background-color: #F4FFFF;
         }
 
-        ul.hierarchy {
-            border: 1px solid navy;
-            padding: 5px 25px 5px 25px;
+        div.hierarchy {
+            margin-bottom: 30px;
             background-color: #F4FFFF;
+            padding: 10px;
         }
 
+        ul.hierarchy {
+            padding: 5px 25px 5px 25px;
+        }
+
+        ul.hierarchy li {
+            margin-top:5px;
+        }
 
         ul.hlist li {
             display: inline;
@@ -132,7 +144,10 @@
             border-bottom: 1px solid navy;
         }
         h4 { font: bold 100% sans-serif }
-        h5 { font: italic 100% sans-serif }
+        h5 {
+            font: italic 100% sans-serif;
+            margin-bottom: 10px;
+        }
         h6 { font: small-caps 100% sans-serif }
 
         body {
@@ -167,7 +182,9 @@
         .sup-p,
         .sup-ni,
         .sup-con,
-        .sup-col {
+        .sup-col,
+        .sup-ns,
+        .sup-ps {
             cursor:help;
         }
 
@@ -207,6 +224,14 @@
             color:darkred;
         }
 
+        .sup-ns {
+            color:lightgreen;
+        }
+
+        .sup-ps {
+            color:lightblue;
+        }
+
         sup {
             margin-left: -3px;
         }
@@ -221,89 +246,142 @@
             text-decoration: none;
         }
 
-#toc {
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 2;
-    height: 100%;
-    overflow-y: auto;
-    padding: 10px;
-    border: solid 1px navy;
-    font-size: small;
-    width: 180px;
-}
-#toc h3 {
-    margin-top: 5px;
-}
+        #toc {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 2;
+            height: 100%;
+            overflow-y: auto;
+            padding: 10px;
+            border: solid 1px navy;
+            font-size: small;
+            width: 180px;
+        }
+        #toc h3 {
+            margin-top: 5px;
+        }
 
-#toc ul {
-    list-style: none;
-    padding-left: 0;
-}
+        #toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
 
-#toc .first > li {
-    margin-top: 5px;
-}
+        #toc .first > li {
+            margin-top: 5px;
+        }
 
-#toc .second,
-#toc .third {
-    padding-left: 10px;
-}
+        #toc .second,
+        #toc .third {
+            padding-left: 10px;
+        }
 
-#content {
-    width: calc(100% - 150px);
-}
+        .second li {
+            margin-top: 0.5em;
+        }
 
-.hover_property {
-    cursor: help;
-    text-decoration: none;
-    border-bottom: dashed 1px;
-}
+        #content {
+            width: calc(100% - 150px);
+        }
 
-.setclass {
-    list-style-type: none;
-}
+        .hover_property {
+            cursor: help;
+            text-decoration: none;
+            border-bottom: dashed 1px;
+        }
 
-code{
-    word-wrap: break-word;
-  }
-table {
-    table-layout: fixed;
-    width: 100%;
-}
-td {
-    word-wrap: break-word;
-}
-#legend table.entity {
-    width: 25%;
-}
+        .setclass {
+            list-style-type: none;
+        }
+
+        code{
+            word-wrap: break-word;
+          }
+        table {
+            table-layout: fixed;
+            width: 100%;
+        }
+        td {
+            word-wrap: break-word;
+            line-height: 1.6em ;
+        }
+        #legend table.entity {
+            width: 25%;
+        }
+        @media (max-width: 768px) {
+            /* #toc and #pylode are siblings of #content directly under
+               body; flex ordering pulls the ToC (last in the document)
+               to the top of the page */
+            body {
+                display: flex;
+                flex-direction: column;
+                padding: 1em 16px;
+            }
+
+            dd {
+                margin-left: 20px;
+            }
+
+            #pylode {
+                display: none;
+            }
+
+            #content {
+                width: 100%;
+            }
+
+            #toc {
+                order: -1;
+                position: static;
+                width: auto;
+                height: auto;
+                overflow-y: visible;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            /* long IRIs in link text must be able to break anywhere */
+            a {
+                overflow-wrap: anywhere;
+            }
+
+            /* stack property tables otherwise columns are squeezed */
+            table,
+            thead,
+            tbody,
+            tr,
+            th,
+            td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .entity th,
+            .entity td {
+                padding-bottom: 6px;
+            }
+
+            .entity td {
+                padding-bottom: 16px;
+            }
+
+            #legend table.entity {
+                width: 100%;
+            }
+        }
   </style>
   <link href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhklEQVQ4jbWPzStEURjG3yQLirlGKUnKFO45Z+SjmXvnnmthQcpCoVhYmD/AwmJiI3OvZuZc2U3UlKU0/gAslMw9JgvhHxAr2fko7r0jHSsl+TgbTz2Lt5731/MASEiJW9ONml2QyX6rsGalmnT74v8BDf12hxJfpV8d1uwNKUBYszabdFv84L8B9X0rESVmmUup2fme0cVhJWaZHw4NWL1SewEAfDe6H3Dy6Ll456WEJsRZS630MwCAOI20ei5OBpxse5zcBZw8eS4uPpfIuDiCainIg9umBCU0GZzgLZ9Hn31OgoATL+CkLDGB5H1OKj4nFd/FBxUXJ0UZNb4edw/6nLyJXaj5FeCVyPLNIVmYK8TG1IwWb16L1gEACAFV90ftoT8bdOX0EeyY99gxBXZMgRz6qGb1KantAACI0UvE6F5XJqEjpsdURouI0Vt5gGOUkUNnPu7ObGIIMfNaGqDmjDRi9FZldF1lRgYzeqUyeoiY4ag5Iy3RgOYRM8+/M2bG8efsO4hGrpmJseyMAAAAAElFTkSuQmCC" rel="icon" sizes="16x16" type="image/png"/>
   <link href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAC40lEQVRYhe2UT0hUQRzHp6Iss1B3VZKIDbbdfW9mnoi4f3zzjkJQeOgS0SEIb1EWBGGlLLu460zQPQM1unUIIjA6rfpm6ZAhHjoIRVQUFUlEbG+euTsdXG1d3VL3bVD4g+9h+L35fT/8fvN7ADgY9aHY5fpIvK82HO9ysu66wxWOzbkjcekKx0a2ALYA/n2AGi3a6ArFezcidziecQygNhhrcUficjP6PwBqtGijKxy/thnVBePHywYoDsFhl53GV8SEcsTx4usCMLUewTVpc23BNvEzm6Neyf1+KcG2vwqwUjgrOJq2JmHftwmkVBRGTvncFodnbI7vChO/FRznCmHsNM7aHM9Yk7Df5iqsLMw9sMNOK2g+jS4IEz0UJv4iuJZb2RltWnB4UZqH6ioGAgAAGe5vtiZhtzDx7OoRadLmeM7m6IRjhnLMW2Vx1bA5GhAmnhIcz6/xNj4Ujsky8UspwfayjDPjsF2Y6L7N8Vzx/BfP+KPg6LbgSqd8DnfJW2CnbaLhfH5ephpqygJYvQU4Z3P82TLRsDDhUTnmrSq+Y3N0Mg+Xldy/zwEAnLMWZ3pHpNExmfLs/t0dOdVcbT0JeKxUwFP2VljjqiE47Jp53LTXNxhsUZjerTByXWX6VZWRs/4bIQ2ACv+UAomgDzLCISNZxAxZKMhIDjLy1JfsaK+I+eGBUBNk5E2x8RogX/PdcDZUqieWTSh5D6nOVKqfhoycUmlHFFIyu5RXqf7AcQDISCpv/tqbMBqK883RtmpISRoxQyJKPgGn3wNk5NEigDFa6hslqV/Kj+FdBQD0bshIDlKSLlVcoWQo36UhR80BAMB73lulMn0EMpJTqD6qJiOt3mho/8GbkT2BZNgDB/V+RI0fkOrT3kRIVQbaDizJm2hdNbINBxwk5xAj3yEjuV9rZ1iIkgxixkLBA83mz8uCjLwoGwAx0vOnFSy5mtR4VTaAQvVORMnwZgSpzkrV/QmdE2tKe46+MQAAAABJRU5ErkJggg==" rel="icon" sizes="32x32" type="image/png"/>
   <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <script id="schema.org" type="application/ld+json">
    [
   {
-    "@id": "https://w3id.org/lbd/aec3po/PermittingStageNomenclature",
-    "@type": [
-      "https://schema.org/DefinedTermSet"
-    ],
-    "https://schema.org/description": [
-      {
-        "@language": "en",
-        "@value": "A set of values for permitting stages.\n  AEC3PO includes a set of values for this nomenclature.\n  These values are :\n  - UK_Building_Control_Submission;\n  - UK_Planning_Permission."
-      }
-    ],
-    "https://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Permitting stage nomenclature"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/lbd/aec3po/permitting_stage",
+    "@id": "https://w3id.org/lbd/aec3po/quantity_kinds",
     "@type": [
       "https://schema.org/DefinedTermSet"
     ],
@@ -315,29 +393,43 @@ td {
     "https://schema.org/dateCreated": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-05-25"
+        "@value": "2023-08-31"
       }
     ],
     "https://schema.org/dateModified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-05-25"
-      },
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-08-31"
+        "@value": "2025-04-22"
       }
     ],
     "https://schema.org/description": [
       {
         "@language": "en",
-        "@value": "Definition of a permitting stage concept scheme for AEC3PO."
+        "@value": "Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity. (source: QUDT)\n\n  Whenever applicable, instances of qudt:QuantityKind from the QUDT Quantity Kind vocabulary should be reused [QUDT Quantity Kind vocabulary](http://qudt.org/2.1/vocab/quantitykind) \n\n  This AEC3PO module defines `c3po:QuantityKind` as an equivalent to `qudt:QuantityKind`, and some instances that a relevant for the AEC3PO domain."
       }
     ],
     "https://schema.org/name": [
       {
         "@language": "en",
-        "@value": "AEC3PO: Permitting Stage"
+        "@value": "AEC3PO: Quantity Kinds"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/lbd/aec3po/QuantityKindNomenclature",
+    "@type": [
+      "https://schema.org/DefinedTermSet"
+    ],
+    "https://schema.org/description": [
+      {
+        "@language": "en",
+        "@value": "A set of values for quantity kinds.\n    AEC3PO includes a set of values for this nomenclature."
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Quantity Kind nomenclature"
       }
     ]
   }
@@ -348,7 +440,7 @@ td {
   <div id="content">
    <div class="section" id="metadata">
     <h1>
-     AEC3PO: Permitting StagePermitting stage nomenclature
+     AEC3PO: Quantity KindsQuantity Kind nomenclature
     </h1>
     <h2>
      Metadata
@@ -362,7 +454,7 @@ td {
       </dt>
       <dd>
        <code>
-        https://w3id.org/lbd/aec3po/PermittingStageNomenclature
+        https://w3id.org/lbd/aec3po/QuantityKindNomenclature
        </code>
       </dd>
      </div>
@@ -373,15 +465,15 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
+       <ul class="pylodelitlist">
         <li>
          <p>
-          AEC3PO: Permitting Stage
+          AEC3PO: Quantity Kinds
          </p>
         </li>
         <li>
          <p>
-          Permitting stage nomenclature
+          Quantity Kind nomenclature
          </p>
         </li>
        </ul>
@@ -405,7 +497,7 @@ td {
       </dt>
       <dd>
        <p>
-        2023-05-25
+        2023-08-31
        </p>
       </dd>
      </div>
@@ -416,18 +508,9 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
-        <li>
-         <p>
-          2023-05-25
-         </p>
-        </li>
-        <li>
-         <p>
-          2023-08-31
-         </p>
-        </li>
-       </ul>
+       <p>
+        2025-04-22
+       </p>
       </dd>
      </div>
      <div>
@@ -461,22 +544,60 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
+       <ul class="pylodelitlist">
         <li>
          <p>
-          Definition of a permitting stage concept scheme for AEC3PO.
+          Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity. (source: QUDT)
+         </p>
+         <p>
+          Whenever applicable, instances of qudt:QuantityKind from the QUDT Quantity Kind vocabulary should be reused
+          <a href="http://qudt.org/2.1/vocab/quantitykind">
+           QUDT Quantity Kind vocabulary
+          </a>
+         </p>
+         <p>
+          This AEC3PO module defines
+          <code>
+           c3po:QuantityKind
+          </code>
+          as an equivalent to
+          <code>
+           qudt:QuantityKind
+          </code>
+          , and some instances that a relevant for the AEC3PO domain.
          </p>
         </li>
         <li>
          <p>
-          A set of values for permitting stages.
-  AEC3PO includes a set of values for this nomenclature.
-  These values are :
-  - UK_Building_Control_Submission;
-  - UK_Planning_Permission.
+          A set of values for quantity kinds.
+    AEC3PO includes a set of values for this nomenclature.
          </p>
         </li>
        </ul>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://creativecommons.org/ns#license" title="None. Defined in None">
+        License
+       </a>
+      </dt>
+      <dd>
+       <a href="https://creativecommons.org/licenses/by/4.0/">
+        https://creativecommons.org/licenses/by/4.0/
+       </a>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">
+        Is Defined By
+       </a>
+      </dt>
+      <dd>
+       <a href="#quantity_kinds">
+        AEC3PO: Quantity Kinds
+       </a>
       </dd>
      </div>
     </dl>
@@ -485,9 +606,31 @@ td {
     <h2>
      Classes
     </h2>
-    <div class="property entity" id="PermittingStage">
+    <h3 id="class-hierarchy">
+     Class Hierarchy
+    </h3>
+    <div class="hierarchy">
+     <ul class="hierarchy">
+      <li>
+       <a href="#QuantityKind">
+        Quantity Kind
+       </a>
+       <ul class="hierarchy">
+        <li>
+         <a href="#QuantityKind1">
+          Quantity Kind
+         </a>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </div>
+    <h3 id="class-definitions">
+     Class Definitions
+    </h3>
+    <div class="property entity" id="QuantityKind1">
      <h3>
-      Permitting Stage
+      Quantity Kind
       <sup class="sup-c" title="OWL/RDFS Class">
        c
       </sup>
@@ -499,7 +642,7 @@ td {
        </th>
        <td>
         <code>
-         https://w3id.org/lbd/aec3po/PermittingStage
+         https://w3id.org/lbd/aec3po/QuantityKind
         </code>
        </td>
       </tr>
@@ -510,8 +653,8 @@ td {
         </a>
        </th>
        <td>
-        <a href="#permitting_stage">
-         AEC3PO: Permitting Stage
+        <a href="#quantity_kinds">
+         AEC3PO: Quantity Kinds
         </a>
        </td>
       </tr>
@@ -523,7 +666,46 @@ td {
        </th>
        <td>
         <p>
-         The class of permitting stages.
+         A Quantity Kind is any observable property that can be quantified numerically. Familiar examples include physical properties such as length, mass, time, force, energy, power, electric charge, etc. Less familiar examples include currency, interest rate, price to earning ratio, and information capacity.
+        </p>
+        <p>
+         It is expected that the property kinds are organized in a hierarchy of concepts using
+         <code>
+          skos:broader
+         </code>
+         /
+         <code>
+          skos:narrower
+         </code>
+         .
+        </p>
+        <p>
+         Property kinds may be taken from the
+         <a href="http://qudt.org/2.1/vocab/quantitykind">
+          QUDT Quantity Kind vocabulary
+         </a>
+        </p>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#example" title="An example of the use of a concept. Defined in SKOS Vocabulary">
+         Example
+        </a>
+       </th>
+       <td>
+        <pre>Length, Area, U-Value.</pre>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#note" title="A general note, for any purpose. Defined in SKOS Vocabulary">
+         Note
+        </a>
+       </th>
+       <td>
+        <p>
+         Maxime Lefrançois argues that both qudt:QuantityKind and qudt:QuantityValue are aligned to dul:Region. A dimensional space such as "Length" or "Thermal Transmittance" is a maximal Region, and a specific quantity value such as "13 m" or "3.5 W/(m^2.K)" is a minimal Region.
         </p>
        </td>
       </tr>
@@ -531,6 +713,42 @@ td {
        <th>
         <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">
          Sub Class Of
+        </a>
+       </th>
+       <td>
+        <ul class="pylodelitlist">
+         <li>
+          <span>
+           <a href="http://www.w3.org/2004/02/skos/core#Concept">
+            Concept
+           </a>
+           <sup class="sup-c" title="OWL/RDFS Class">
+            c
+           </sup>
+          </span>
+         </li>
+         <li>
+          <a href="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Region">
+           dul:Region
+          </a>
+         </li>
+         <li>
+          <span>
+           <a href="http://qudt.org/schema/qudt/QuantityKind">
+            qudt:QuantityKind
+           </a>
+           <sup class="sup-c" title="OWL/RDFS Class">
+            c
+           </sup>
+          </span>
+         </li>
+        </ul>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#equivalentClass" title="The property that determines that two given classes are equivalent, and that is used to specify datatype definitions. Defined in The OWL 2 Schema vocabulary (OWL 2)">
+         Equivalent Class
         </a>
        </th>
        <td>
@@ -542,15 +760,9 @@ td {
           c
          </sup>
         </span>
-       </td>
-      </tr>
-      <tr>
-       <th>
-        <a class="hover_property" href="http://www.w3.org/2002/07/owl#equivalentClass" title="The property that determines that two given classes are equivalent, and that is used to specify datatype definitions. Defined in The OWL 2 Schema vocabulary (OWL 2)">
-         Equivalentclass
-        </a>
-       </th>
-       <td>
+        <span class="cardinality">
+         and
+        </span>
         <span>
          <span>
           <span>
@@ -567,8 +779,8 @@ td {
            </span>
            <span>
             <span>
-             <a href="#PermittingStageNomenclature">
-              Permitting stage nomenclature
+             <a href="#QuantityKindNomenclature">
+              Quantity Kind nomenclature
              </a>
              <sup class="sup-c" title="OWL/RDFS Class">
               c
@@ -579,48 +791,66 @@ td {
           <br/>
          </span>
         </span>
-        <span class="cardinality">
-         and
-        </span>
-        <span>
-         <a href="http://www.w3.org/2004/02/skos/core#Concept">
-          Concept
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
        </td>
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">
-         In Range Of
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/hasMember" title="None. Defined in None">
+         Has Member
         </a>
        </th>
        <td>
-        <span>
-         <a href="#hasPermittingStage">
-          has permitting stage
-         </a>
-         <sup class="sup-op" title="OWL Object Property">
-          op
-         </sup>
-        </span>
+        <ul class="pylodelitlist">
+         <li>
+          <a href="#ModularRoomHeight">
+           modular room height
+          </a>
+         </li>
+         <li>
+          <a href="#WidthOfAngledCorridor">
+           width of angled corridor
+          </a>
+         </li>
+         <li>
+          <a href="#CompressiveForce">
+           compressive force
+          </a>
+         </li>
+         <li>
+          <a href="#PartialSafetyFactor">
+           Partial Safety Factor
+          </a>
+         </li>
+         <li>
+          <a href="#PartialSafetyFactor0">
+           Partial Safety Factor
+          </a>
+         </li>
+         <li>
+          <a href="#PartialSafetyFactor1">
+           Partial Safety Factor
+          </a>
+         </li>
+         <li>
+          <a href="#AxialCompressionStress">
+           axial compression stress
+          </a>
+         </li>
+         <li>
+          <a href="#ModificationFactorKmod">
+           Modification Factor Kmod
+          </a>
+         </li>
+        </ul>
        </td>
       </tr>
      </table>
     </div>
-   </div>
-   <div class="section" id="objectproperties">
-    <h2>
-     Object Properties
-    </h2>
-    <div class="property entity" id="hasPermittingStage">
+    <div class="property entity" id="QuantityKind">
      <h3>
-      has permitting stage
-      <sup class="sup-op" title="OWL Object Property">
-       op
+      Quantity Kind
+      <sup class="sup-c" title="OWL/RDFS Class">
+       c
       </sup>
      </h3>
      <table>
@@ -630,7 +860,7 @@ td {
        </th>
        <td>
         <code>
-         https://w3id.org/lbd/aec3po/hasPermittingStage
+         http://qudt.org/schema/qudt/QuantityKind
         </code>
        </td>
       </tr>
@@ -641,33 +871,21 @@ td {
         </a>
        </th>
        <td>
-        <a href="#permitting_stage">
-         AEC3PO: Permitting Stage
+        <a href="http://qudt.org/2.1/schema/qudt">
+         http://qudt.org/2.1/schema/qudt
         </a>
        </td>
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">
-         Description
-        </a>
-       </th>
-       <td>
-        <p>
-         Links an entity to the permitting stage this entity pertains
-        </p>
-       </td>
-      </tr>
-      <tr>
-       <th>
-        <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">
-         Range
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
+         Super Class Of
         </a>
        </th>
        <td>
         <span>
-         <a href="#PermittingStage">
-          Permitting Stage
+         <a href="#QuantityKind1">
+          Quantity Kind
          </a>
          <sup class="sup-c" title="OWL/RDFS Class">
           c
@@ -707,12 +925,12 @@ td {
        http://purl.org/dc/terms/
       </code>
      </dd>
-     <dt id="dicl">
-      dicl
+     <dt id="dul">
+      dul
      </dt>
      <dd>
       <code>
-       https://w3id.org/digitalconstruction/0.5/Lifecycle#
+       http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#
       </code>
      </dd>
      <dt id="owl">
@@ -729,6 +947,30 @@ td {
      <dd>
       <code>
        http://www.w3.org/ns/prov#
+      </code>
+     </dd>
+     <dt id="qkdv">
+      qkdv
+     </dt>
+     <dd>
+      <code>
+       http://qudt.org/vocab/dimensionvector/
+      </code>
+     </dd>
+     <dt id="quantitykind">
+      quantitykind
+     </dt>
+     <dd>
+      <code>
+       http://qudt.org/vocab/quantitykind/
+      </code>
+     </dd>
+     <dt id="qudt">
+      qudt
+     </dt>
+     <dd>
+      <code>
+       http://qudt.org/schema/qudt/
       </code>
      </dd>
      <dt id="rdf">
@@ -780,16 +1022,6 @@ td {
        Classes
       </td>
      </tr>
-     <tr>
-      <td>
-       <sup class="sup-op" title="OWL Object Property">
-        op
-       </sup>
-      </td>
-      <td>
-       Object Properties
-      </td>
-     </tr>
     </table>
    </div>
   </div>
@@ -807,13 +1039,13 @@ td {
       LODE
      </span>
     </a>
-    <a href="https://github.com/rdflib/pyLODE/release/3.2.1" id="version">
-     3.2.1
+    <a href="https://github.com/rdflib/pyLODE/release/3.6.1" id="version">
+     3.6.1
     </a>
     <span>
      with the
     </span>
-    <a href="https://w3id.org/profile/ontpub" id="profile">
+    <a href="https://linked.data.gov.au/def/ontpub" id="profile">
      OntPub
     </a>
     <span>
@@ -839,24 +1071,25 @@ td {
        Classes
       </a>
      </h4>
+     <h5>
+      <a href="#class-hierarchy" style="margin-left:10px;">
+       Class Hierarchy
+      </a>
+     </h5>
+     <h5>
+      <a href="#class-definitions" style="margin-left:10px;">
+       Class Definitions
+      </a>
+     </h5>
      <ul class="second">
-      <li>
-       <a href="#PermittingStage">
-        Permitting Stage
+      <li style="margin-left:10px;">
+       <a href="#QuantityKind1">
+        Quantity Kind
        </a>
       </li>
-     </ul>
-    </li>
-    <li>
-     <h4>
-      <a href="#objectproperties">
-       Object Properties
-      </a>
-     </h4>
-     <ul class="second">
-      <li>
-       <a href="#hasPermittingStage">
-        has permitting stage
+      <li style="margin-left:10px;">
+       <a href="#QuantityKind">
+        Quantity Kind
        </a>
       </li>
      </ul>
@@ -884,8 +1117,8 @@ td {
        </a>
       </li>
       <li>
-       <a href="#dicl">
-        dicl
+       <a href="#dul">
+        dul
        </a>
       </li>
       <li>
@@ -896,6 +1129,21 @@ td {
       <li>
        <a href="#prov">
         prov
+       </a>
+      </li>
+      <li>
+       <a href="#qkdv">
+        qkdv
+       </a>
+      </li>
+      <li>
+       <a href="#quantitykind">
+        quantitykind
+       </a>
+      </li>
+      <li>
+       <a href="#qudt">
+        qudt
        </a>
       </li>
       <li>

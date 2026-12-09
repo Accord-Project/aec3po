@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-  xmlns:qudt="http://qudt.org/schema/qudt/"
-  xmlns:cc="http://creativecommons.org/ns#"
-  xmlns:vann="http://purl.org/vocab/vann/"
-  xmlns:ns1="https://w3id.org/profile/ontdoc/"
-  xmlns:prov="http://www.w3.org/ns/prov#"
   xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:qudt="http://qudt.org/schema/qudt/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
   xmlns:aec3po="https://w3id.org/lbd/aec3po/"
+  xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:vann="http://purl.org/vocab/vann/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:cc="http://creativecommons.org/ns#"
 >
   <owl:Class rdf:about="QuantityKind">
     <rdf:type>
@@ -64,10 +64,10 @@
     <skos:example xml:lang="en">Length, Area, U-Value.</skos:example>
     <skos:note xml:lang="en">Maxime Lefrançois argues that both qudt:QuantityKind and qudt:QuantityValue are aligned to dul:Region. A dimensional space such as "Length" or "Thermal Transmittance" is a maximal Region, and a specific quantity value such as "13 m" or "3.5 W/(m^2.K)" is a minimal Region.</skos:note>
     <owl:equivalentClass>
-      <owl:Class rdf:nodeID="nf2a7ad4589694cb1b05355b5663f5a94b1">
+      <owl:Class rdf:nodeID="n22dc290e9669478bb4ab8b60952d26e6b1">
         <owl:intersectionOf rdf:parseType="Collection">
           <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
-          <owl:Restriction rdf:nodeID="nf2a7ad4589694cb1b05355b5663f5a94b2">
+          <owl:Restriction rdf:nodeID="n22dc290e9669478bb4ab8b60952d26e6b2">
             <owl:hasValue>
               <owl:NamedIndividual rdf:about="QuantityKindNomenclature">
                 <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
@@ -202,9 +202,6 @@
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/2.1/schema/qudt"/>
     <ns1:superClassOf rdf:resource="QuantityKind"/>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
-    <ns1:hasMember rdf:resource="quantity_kinds"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#NamedIndividual">
     <ns1:hasMember rdf:resource="QuantityKindNomenclature"/>
     <ns1:hasMember rdf:resource="ModularRoomHeight"/>
@@ -216,16 +213,19 @@
     <ns1:hasMember rdf:resource="AxialCompressionStress"/>
     <ns1:hasMember rdf:resource="ModificationFactorKmod"/>
   </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="QuantityKind"/>
     <ns1:hasMember rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
-    <ns1:hasMember rdf:nodeID="nf2a7ad4589694cb1b05355b5663f5a94b1"/>
+    <ns1:hasMember rdf:nodeID="n22dc290e9669478bb4ab8b60952d26e6b1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="nf2a7ad4589694cb1b05355b5663f5a94b2"/>
+    <ns1:hasMember rdf:nodeID="n22dc290e9669478bb4ab8b60952d26e6b2"/>
   </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
     <ns1:hasMember rdf:resource="QuantityKindNomenclature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <ns1:hasMember rdf:resource="quantity_kinds"/>
   </rdf:Description>
 </rdf:RDF>

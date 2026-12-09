@@ -56,16 +56,21 @@
         dd {
             margin-bottom: 10px;
             padding-top: 7px;
+            line-height: 1.6em;
         }
 
-        #metadata ul,
-        #classes ul {
+        ul.pylodelitlist {
             list-style-type: none;
+            margin-left: -40px;
         }
 
         #metadata ul li,
         #classes ul li {
-            margin-left: -40px;
+            margin-bottom: 10px;
+        }
+
+        #metadata dd p {
+          margin: 0 0 1em 0;
         }
 
         ul.hlist {
@@ -75,12 +80,19 @@
             background-color: #F4FFFF;
         }
 
-        ul.hierarchy {
-            border: 1px solid navy;
-            padding: 5px 25px 5px 25px;
+        div.hierarchy {
+            margin-bottom: 30px;
             background-color: #F4FFFF;
+            padding: 10px;
         }
 
+        ul.hierarchy {
+            padding: 5px 25px 5px 25px;
+        }
+
+        ul.hierarchy li {
+            margin-top:5px;
+        }
 
         ul.hlist li {
             display: inline;
@@ -132,7 +144,10 @@
             border-bottom: 1px solid navy;
         }
         h4 { font: bold 100% sans-serif }
-        h5 { font: italic 100% sans-serif }
+        h5 {
+            font: italic 100% sans-serif;
+            margin-bottom: 10px;
+        }
         h6 { font: small-caps 100% sans-serif }
 
         body {
@@ -167,7 +182,9 @@
         .sup-p,
         .sup-ni,
         .sup-con,
-        .sup-col {
+        .sup-col,
+        .sup-ns,
+        .sup-ps {
             cursor:help;
         }
 
@@ -207,6 +224,14 @@
             color:darkred;
         }
 
+        .sup-ns {
+            color:lightgreen;
+        }
+
+        .sup-ps {
+            color:lightblue;
+        }
+
         sup {
             margin-left: -3px;
         }
@@ -221,65 +246,136 @@
             text-decoration: none;
         }
 
-#toc {
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 2;
-    height: 100%;
-    overflow-y: auto;
-    padding: 10px;
-    border: solid 1px navy;
-    font-size: small;
-    width: 180px;
-}
-#toc h3 {
-    margin-top: 5px;
-}
+        #toc {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 2;
+            height: 100%;
+            overflow-y: auto;
+            padding: 10px;
+            border: solid 1px navy;
+            font-size: small;
+            width: 180px;
+        }
+        #toc h3 {
+            margin-top: 5px;
+        }
 
-#toc ul {
-    list-style: none;
-    padding-left: 0;
-}
+        #toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
 
-#toc .first > li {
-    margin-top: 5px;
-}
+        #toc .first > li {
+            margin-top: 5px;
+        }
 
-#toc .second,
-#toc .third {
-    padding-left: 10px;
-}
+        #toc .second,
+        #toc .third {
+            padding-left: 10px;
+        }
 
-#content {
-    width: calc(100% - 150px);
-}
+        .second li {
+            margin-top: 0.5em;
+        }
 
-.hover_property {
-    cursor: help;
-    text-decoration: none;
-    border-bottom: dashed 1px;
-}
+        #content {
+            width: calc(100% - 150px);
+        }
 
-.setclass {
-    list-style-type: none;
-}
+        .hover_property {
+            cursor: help;
+            text-decoration: none;
+            border-bottom: dashed 1px;
+        }
 
-code{
-    word-wrap: break-word;
-  }
-table {
-    table-layout: fixed;
-    width: 100%;
-}
-td {
-    word-wrap: break-word;
-}
-#legend table.entity {
-    width: 25%;
-}
+        .setclass {
+            list-style-type: none;
+        }
+
+        code{
+            word-wrap: break-word;
+          }
+        table {
+            table-layout: fixed;
+            width: 100%;
+        }
+        td {
+            word-wrap: break-word;
+            line-height: 1.6em ;
+        }
+        #legend table.entity {
+            width: 25%;
+        }
+        @media (max-width: 768px) {
+            /* #toc and #pylode are siblings of #content directly under
+               body; flex ordering pulls the ToC (last in the document)
+               to the top of the page */
+            body {
+                display: flex;
+                flex-direction: column;
+                padding: 1em 16px;
+            }
+
+            dd {
+                margin-left: 20px;
+            }
+
+            #pylode {
+                display: none;
+            }
+
+            #content {
+                width: 100%;
+            }
+
+            #toc {
+                order: -1;
+                position: static;
+                width: auto;
+                height: auto;
+                overflow-y: visible;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            /* long IRIs in link text must be able to break anywhere */
+            a {
+                overflow-wrap: anywhere;
+            }
+
+            /* stack property tables otherwise columns are squeezed */
+            table,
+            thead,
+            tbody,
+            tr,
+            th,
+            td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .entity th,
+            .entity td {
+                padding-bottom: 6px;
+            }
+
+            .entity td {
+                padding-bottom: 16px;
+            }
+
+            #legend table.entity {
+                width: 100%;
+            }
+        }
   </style>
   <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <script id="schema.org" type="application/ld+json">
    [
   {
@@ -380,7 +476,7 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
+       <ul class="pylodelitlist">
         <li>
          https://w3id.org/lbd/aec3po/edlira
         </li>
@@ -397,7 +493,7 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
+       <ul class="pylodelitlist">
         <li>
          http://maxime-lefrancois.info/me#
         </li>
@@ -471,6 +567,94 @@ td {
        <p>
         Main classes and properties in the AEC3PO ontology are aligned to higher level ontologies, such as DUL.
        </p>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://www.w3.org/2002/07/owl#imports" title="The property that is used for importing other ontologies into a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">
+        Imports
+       </a>
+      </dt>
+      <dd>
+       <ul class="pylodelitlist">
+        <li>
+         <a href="#check_method">
+          aec3po:check_method
+         </a>
+        </li>
+        <li>
+         <a href="#checking_act">
+          aec3po:checking_act
+         </a>
+        </li>
+        <li>
+         <a href="#compliance_verification_report">
+          aec3po:compliance_verification_report
+         </a>
+        </li>
+        <li>
+         <a href="#design">
+          aec3po:design
+         </a>
+        </li>
+        <li>
+         <a href="#document">
+          aec3po:document
+         </a>
+        </li>
+        <li>
+         <a href="#feature_of_interest">
+          aec3po:feature_of_interest
+         </a>
+        </li>
+        <li>
+         <a href="#legal_verifier">
+          aec3po:legal_verifier
+         </a>
+        </li>
+        <li>
+         <a href="#model">
+          aec3po:model
+         </a>
+        </li>
+        <li>
+         <a href="#statement">
+          aec3po:statement
+         </a>
+        </li>
+        <li>
+         <a href="#table">
+          aec3po:table
+         </a>
+        </li>
+        <li>
+         <a href="#evidence">
+          aec3po:evidence
+         </a>
+        </li>
+        <li>
+         <a href="#data_requirement">
+          aec3po:data_requirement
+         </a>
+        </li>
+        <li>
+         <a href="#rase_statement">
+          aec3po:rase_statement
+         </a>
+        </li>
+       </ul>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://creativecommons.org/ns#license" title="None. Defined in None">
+        License
+       </a>
+      </dt>
+      <dd>
+       <a href="https://creativecommons.org/licenses/by/4.0/">
+        https://creativecommons.org/licenses/by/4.0/
+       </a>
       </dd>
      </div>
     </dl>
@@ -1703,6 +1887,16 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     <h2>
      Classes
     </h2>
+    <h3 id="class-hierarchy">
+     Class Hierarchy
+    </h3>
+    <div class="hierarchy">
+     <ul class="hierarchy">
+     </ul>
+    </div>
+    <h3 id="class-definitions">
+     Class Definitions
+    </h3>
    </div>
    <div class="section" id="datatypeproperties">
     <h2>
@@ -1770,6 +1964,17 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
        </th>
        <td>
         <span>
+         <a href="#FeatureOfInterest">
+          aec3po:FeatureOfInterest
+         </a>
+         <sup class="sup-c" title="OWL/RDFS Class">
+          c
+         </sup>
+        </span>
+        <span class="cardinality">
+         or
+        </span>
+        <span>
          <a href="#Property">
           aec3po:Property
          </a>
@@ -1783,17 +1988,6 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
         <span>
          <a href="#CheckMethod">
           aec3po:CheckMethod
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
-        <span class="cardinality">
-         or
-        </span>
-        <span>
-         <a href="#FeatureOfInterest">
-          aec3po:FeatureOfInterest
          </a>
          <sup class="sup-c" title="OWL/RDFS Class">
           c
@@ -1857,6 +2051,18 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
         </a>
        </td>
       </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#hiddenLabel" title="A lexical label for a resource that should be hidden when generating visual displays of the resource, but should still be accessible to free text search operations. Defined in None">
+         Hidden Label
+        </a>
+       </th>
+       <td>
+        <p>
+         text
+        </p>
+       </td>
+      </tr>
      </table>
     </div>
    </div>
@@ -1866,7 +2072,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </h2>
     <div class="property entity" id="license">
      <h3>
-      license
+      License
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1886,7 +2092,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="contributor">
      <h3>
-      contributor
+      Contributor
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1906,7 +2112,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="creator">
      <h3>
-      creator
+      Creator
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1926,7 +2132,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="description">
      <h3>
-      description
+      Description
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1946,7 +2152,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="issued">
      <h3>
-      issued
+      Issued
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1966,7 +2172,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="source">
      <h3>
-      source
+      Source
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -1986,7 +2192,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="title">
      <h3>
-      title
+      Title
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2006,7 +2212,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="preferredNamespacePrefix">
      <h3>
-      preferred namespace prefix
+      Preferred Namespace Prefix
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2026,7 +2232,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="preferredNamespaceUri">
      <h3>
-      preferred namespace uri
+      Preferred Namespace Uri
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2046,7 +2252,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="affiliation">
      <h3>
-      affiliation
+      Affiliation
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2066,7 +2272,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="email">
      <h3>
-      email
+      Email
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2086,7 +2292,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="identifier">
      <h3>
-      identifier
+      Identifier
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2106,7 +2312,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="name">
      <h3>
-      name
+      Name
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2126,7 +2332,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="url">
      <h3>
-      url
+      Url
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2146,7 +2352,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="example">
      <h3>
-      example
+      Example
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2166,7 +2372,7 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
     </div>
     <div class="property entity" id="note">
      <h3>
-      note
+      Note
       <sup class="sup-ap" title="OWL Annotation Property">
        ap
       </sup>
@@ -2251,8 +2457,8 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
        </th>
        <td>
         <span>
-         <a href="#CheckMethod">
-          aec3po:CheckMethod
+         <a href="#FeatureOfInterest">
+          aec3po:FeatureOfInterest
          </a>
          <sup class="sup-c" title="OWL/RDFS Class">
           c
@@ -2273,8 +2479,8 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
          or
         </span>
         <span>
-         <a href="#FeatureOfInterest">
-          aec3po:FeatureOfInterest
+         <a href="#CheckMethod">
+          aec3po:CheckMethod
          </a>
          <sup class="sup-c" title="OWL/RDFS Class">
           c
@@ -2336,6 +2542,18 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
         <a href="http://www.w3.org/2001/XMLSchema#string">
          xsd:string
         </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2004/02/skos/core#hiddenLabel" title="A lexical label for a resource that should be hidden when generating visual displays of the resource, but should still be accessible to free text search operations. Defined in None">
+         Hidden Label
+        </a>
+       </th>
+       <td>
+        <p>
+         text
+        </p>
        </td>
       </tr>
      </table>
@@ -2528,82 +2746,82 @@ AEC3PO is positioned in the centre, with the imported ontologies represented as 
      <ul class="second">
       <li>
        <a href="#license">
-        license
+        License
        </a>
       </li>
       <li>
        <a href="#contributor">
-        contributor
+        Contributor
        </a>
       </li>
       <li>
        <a href="#creator">
-        creator
+        Creator
        </a>
       </li>
       <li>
        <a href="#description">
-        description
+        Description
        </a>
       </li>
       <li>
        <a href="#issued">
-        issued
+        Issued
        </a>
       </li>
       <li>
        <a href="#source">
-        source
+        Source
        </a>
       </li>
       <li>
        <a href="#title">
-        title
+        Title
        </a>
       </li>
       <li>
        <a href="#preferredNamespacePrefix">
-        preferred namespace prefix
+        Preferred Namespace Prefix
        </a>
       </li>
       <li>
        <a href="#preferredNamespaceUri">
-        preferred namespace uri
+        Preferred Namespace Uri
        </a>
       </li>
       <li>
        <a href="#affiliation">
-        affiliation
+        Affiliation
        </a>
       </li>
       <li>
        <a href="#email">
-        email
+        Email
        </a>
       </li>
       <li>
        <a href="#identifier">
-        identifier
+        Identifier
        </a>
       </li>
       <li>
        <a href="#name">
-        name
+        Name
        </a>
       </li>
       <li>
        <a href="#url">
-        url
+        Url
        </a>
       </li>
       <li>
        <a href="#example">
-        example
+        Example
        </a>
       </li>
       <li>
        <a href="#note">
-        note
+        Note
        </a>
       </li>
      </ul>

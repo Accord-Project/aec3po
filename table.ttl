@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -10,17 +10,17 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-_:n2f8250a1bf294e6eb53c1c9d7b6b1686b1 a rdfs:Class,
+_:na8b56a9527494bb18b743e39b8f57d6fb1 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> <Row> <Column> ) ;
     ns1:inDomainOf <contains> .
 
-_:n2f8250a1bf294e6eb53c1c9d7b6b1686b12 a rdfs:Class,
+_:na8b56a9527494bb18b743e39b8f57d6fb12 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> ) ;
     ns1:inDomainOf <caption> .
 
-_:n2f8250a1bf294e6eb53c1c9d7b6b1686b6 a rdfs:Class,
+_:na8b56a9527494bb18b743e39b8f57d6fb6 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> <Row> <Column> <Cell> ) ;
     ns1:inRangeOf <isContainedIn> .
@@ -88,7 +88,7 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:description "The caption of a table, image, etc. "@en ;
     dct:title "caption"@en ;
     rdfs:comment "The caption of a table, image, etc. "@en ;
-    rdfs:domain _:n2f8250a1bf294e6eb53c1c9d7b6b1686b12 ;
+    rdfs:domain _:na8b56a9527494bb18b743e39b8f57d6fb12 ;
     rdfs:isDefinedBy <table> .
 
 <contains> a owl:ObjectProperty ;
@@ -96,7 +96,7 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:description "A container contains a table and its caption. A table contains row, columns and other elements."@en ;
     dct:title "Contains"@en ;
     rdfs:comment "A container contains a table and its caption. A table contains row, columns and other elements."@en ;
-    rdfs:domain _:n2f8250a1bf294e6eb53c1c9d7b6b1686b1 ;
+    rdfs:domain _:na8b56a9527494bb18b743e39b8f57d6fb1 ;
     rdfs:isDefinedBy <table> .
 
 <isContainedIn> a owl:ObjectProperty ;
@@ -105,20 +105,20 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:title "is contained by"@en ;
     rdfs:comment "A table contains row, columns and other elements."@en ;
     rdfs:isDefinedBy <table> ;
-    rdfs:range _:n2f8250a1bf294e6eb53c1c9d7b6b1686b6 .
+    rdfs:range _:na8b56a9527494bb18b743e39b8f57d6fb6 .
 
-rdfs:Class ns1:hasMember _:n2f8250a1bf294e6eb53c1c9d7b6b1686b1,
-        _:n2f8250a1bf294e6eb53c1c9d7b6b1686b12,
-        _:n2f8250a1bf294e6eb53c1c9d7b6b1686b6,
+rdfs:Class ns1:hasMember _:na8b56a9527494bb18b743e39b8f57d6fb1,
+        _:na8b56a9527494bb18b743e39b8f57d6fb12,
+        _:na8b56a9527494bb18b743e39b8f57d6fb6,
         <Cell>,
         <Column>,
         <Container>,
         <Row>,
         <Table> .
 
-owl:Class ns1:hasMember _:n2f8250a1bf294e6eb53c1c9d7b6b1686b1,
-        _:n2f8250a1bf294e6eb53c1c9d7b6b1686b12,
-        _:n2f8250a1bf294e6eb53c1c9d7b6b1686b6,
+owl:Class ns1:hasMember _:na8b56a9527494bb18b743e39b8f57d6fb1,
+        _:na8b56a9527494bb18b743e39b8f57d6fb12,
+        _:na8b56a9527494bb18b743e39b8f57d6fb6,
         <Cell>,
         <Column>,
         <Container>,

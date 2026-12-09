@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <check_method_comparators> ;
     rdfs:subClassOf skos:Concept,
         <CheckMethod> ;
-    owl:equivalentClass _:n6285b7615b8040869538a3e6602b9a6ab1 ;
+    owl:equivalentClass _:nd85d5995b9144021946e6c5d6b9d5551b1 ;
     ns1:hasMember <CheckMethodComparator-ge>,
         <CheckMethodComparator-gt>,
         <CheckMethodComparator-le>,
@@ -37,7 +37,7 @@ owl:ObjectProperty ns1:hasMember <hasComparator> .
 
 owl:Ontology ns1:hasMember <check_method_comparators> .
 
-owl:Restriction ns1:hasMember _:n6285b7615b8040869538a3e6602b9a6ab2 .
+owl:Restriction ns1:hasMember _:nd85d5995b9144021946e6c5d6b9d5551b2 .
 
 skos:ConceptScheme ns1:hasMember <CheckMethodComparatorNomenclature> .
 
@@ -47,7 +47,7 @@ skos:ConceptScheme ns1:hasMember <CheckMethodComparatorNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasComparator> .
 
-owl:Class ns1:hasMember _:n6285b7615b8040869538a3e6602b9a6ab1,
+owl:Class ns1:hasMember _:nd85d5995b9144021946e6c5d6b9d5551b1,
         <CheckMethodComparator> .
 
 <CheckMethod> ns1:inRangeOf <hasComparator> ;
@@ -223,13 +223,13 @@ skos:Concept ns1:hasMember <CheckMethodComparator-ge>,
         <CheckMethodcomparator-lt>,
         <CheckMethodcomparator-neq> .
 
-_:n6285b7615b8040869538a3e6602b9a6ab3 rdf:first skos:Concept ;
-    rdf:rest ( _:n6285b7615b8040869538a3e6602b9a6ab2 ) .
+_:nd85d5995b9144021946e6c5d6b9d5551b3 rdf:first skos:Concept ;
+    rdf:rest ( _:nd85d5995b9144021946e6c5d6b9d5551b2 ) .
 
-_:n6285b7615b8040869538a3e6602b9a6ab1 a owl:Class ;
-    owl:intersectionOf _:n6285b7615b8040869538a3e6602b9a6ab3 .
+_:nd85d5995b9144021946e6c5d6b9d5551b1 a owl:Class ;
+    owl:intersectionOf _:nd85d5995b9144021946e6c5d6b9d5551b3 .
 
-_:n6285b7615b8040869538a3e6602b9a6ab2 a owl:Restriction ;
+_:nd85d5995b9144021946e6c5d6b9d5551b2 a owl:Restriction ;
     owl:hasValue <CheckMethodComparatorNomenclature> ;
     owl:onProperty skos:inScheme .
 

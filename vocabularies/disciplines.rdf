@@ -1,28 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:cc="http://creativecommons.org/ns#"
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-  xmlns:vann="http://purl.org/vocab/vann/"
-  xmlns:ns1="https://w3id.org/profile/ontdoc/"
-  xmlns:prov="http://www.w3.org/ns/prov#"
   xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:vann="http://purl.org/vocab/vann/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:aec3po="https://w3id.org/lbd/aec3po/"
+  xmlns:cc="http://creativecommons.org/ns#"
 >
-  <owl:NamedIndividual rdf:about="Discipline-planning">
+  <owl:Class rdf:about="Discipline">
     <rdf:type>
-      <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
-        <ns1:superClassOf rdf:resource="Discipline"/>
-        <ns1:hasMember rdf:resource="Discipline-architecture"/>
-        <ns1:hasMember rdf:resource="Discipline-buildingServices"/>
-        <ns1:hasMember rdf:resource="Discipline-construction"/>
-        <ns1:hasMember rdf:resource="Discipline-planning"/>
-        <ns1:hasMember rdf:resource="Discipline-structuralEngineering"/>
+      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
+        <ns1:hasMember rdf:resource="Discipline"/>
       </rdf:Description>
     </rdf:type>
-    <rdf:type rdf:resource="Discipline"/>
+    <rdfs:label xml:lang="en">Discipline</rdfs:label>
+    <rdfs:comment>The AEC discipline to which something pertains.</rdfs:comment>
     <rdfs:isDefinedBy>
       <owl:Ontology rdf:about="discipline">
         <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -36,12 +32,26 @@
         <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-25</dct:created>
       </owl:Ontology>
     </rdfs:isDefinedBy>
-    <skos:definition xml:lang="en">The Planning discipline.</skos:definition>
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="DisciplineNomenclature">
-        <rdfs:label xml:lang="en">Discipline nomenclature</rdfs:label>
-        <rdfs:isDefinedBy rdf:resource="discipline"/>
-        <skos:definition xml:lang="en">A set of values for disciplines.
+    <rdfs:subClassOf>
+      <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
+        <ns1:superClassOf rdf:resource="Discipline"/>
+        <ns1:hasMember rdf:resource="Discipline-architecture"/>
+        <ns1:hasMember rdf:resource="Discipline-buildingServices"/>
+        <ns1:hasMember rdf:resource="Discipline-construction"/>
+        <ns1:hasMember rdf:resource="Discipline-planning"/>
+        <ns1:hasMember rdf:resource="Discipline-structuralEngineering"/>
+      </rdf:Description>
+    </rdfs:subClassOf>
+    <owl:equivalentClass>
+      <owl:Class rdf:nodeID="n1e44485c2ddd4670b91f453b9434cedab1">
+        <owl:intersectionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+          <owl:Restriction rdf:nodeID="n1e44485c2ddd4670b91f453b9434cedab2">
+            <owl:hasValue>
+              <skos:ConceptScheme rdf:about="DisciplineNomenclature">
+                <rdfs:label xml:lang="en">Discipline nomenclature</rdfs:label>
+                <rdfs:isDefinedBy rdf:resource="discipline"/>
+                <skos:definition xml:lang="en">A set of values for disciplines.
   AEC3PO includes a set of values for this nomenclature.
   These values are :
   - architecture;
@@ -49,13 +59,13 @@
   - structural engineering;
   - building services;
   - planning.</skos:definition>
-        <skos:hasTopConcept rdf:resource="Discipline-architecture"/>
-        <skos:hasTopConcept rdf:resource="Discipline-buildingServices"/>
-        <skos:hasTopConcept rdf:resource="Discipline-construction"/>
-        <skos:hasTopConcept rdf:resource="Discipline-planning"/>
-        <skos:hasTopConcept rdf:resource="Discipline-structuralEngineering"/>
-        <dct:title xml:lang="en">Discipline nomenclature</dct:title>
-        <dct:description xml:lang="en">A set of values for disciplines.
+                <skos:hasTopConcept rdf:resource="Discipline-architecture"/>
+                <skos:hasTopConcept rdf:resource="Discipline-buildingServices"/>
+                <skos:hasTopConcept rdf:resource="Discipline-construction"/>
+                <skos:hasTopConcept rdf:resource="Discipline-planning"/>
+                <skos:hasTopConcept rdf:resource="Discipline-structuralEngineering"/>
+                <dct:title xml:lang="en">Discipline nomenclature</dct:title>
+                <dct:description xml:lang="en">A set of values for disciplines.
   AEC3PO includes a set of values for this nomenclature.
   These values are :
   - architecture;
@@ -63,29 +73,8 @@
   - structural engineering;
   - building services;
   - planning.</dct:description>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">planning</skos:prefLabel>
-    <skos:topConceptOf rdf:resource="DisciplineNomenclature"/>
-    <dct:title xml:lang="en">planning</dct:title>
-    <dct:description xml:lang="en">The Planning discipline.</dct:description>
-  </owl:NamedIndividual>
-  <owl:Class rdf:about="Discipline">
-    <rdf:type>
-      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
-        <ns1:hasMember rdf:resource="Discipline"/>
-      </rdf:Description>
-    </rdf:type>
-    <rdfs:label xml:lang="en">Discipline</rdfs:label>
-    <rdfs:comment>The AEC discipline to which something pertains.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="discipline"/>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <owl:equivalentClass>
-      <owl:Class rdf:nodeID="n5533daec6fbe4e3b8802a8040b5bb0c1b1">
-        <owl:intersectionOf rdf:parseType="Collection">
-          <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
-          <owl:Restriction rdf:nodeID="n5533daec6fbe4e3b8802a8040b5bb0c1b2">
-            <owl:hasValue rdf:resource="DisciplineNomenclature"/>
+              </skos:ConceptScheme>
+            </owl:hasValue>
             <owl:onProperty rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
           </owl:Restriction>
         </owl:intersectionOf>
@@ -142,7 +131,19 @@
         <dct:description xml:lang="en">The Construction discipline.</dct:description>
       </owl:NamedIndividual>
     </ns1:hasMember>
-    <ns1:hasMember rdf:resource="Discipline-planning"/>
+    <ns1:hasMember>
+      <owl:NamedIndividual rdf:about="Discipline-planning">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdf:type rdf:resource="Discipline"/>
+        <rdfs:isDefinedBy rdf:resource="discipline"/>
+        <skos:definition xml:lang="en">The Planning discipline.</skos:definition>
+        <skos:inScheme rdf:resource="DisciplineNomenclature"/>
+        <skos:prefLabel xml:lang="en">planning</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="DisciplineNomenclature"/>
+        <dct:title xml:lang="en">planning</dct:title>
+        <dct:description xml:lang="en">The Planning discipline.</dct:description>
+      </owl:NamedIndividual>
+    </ns1:hasMember>
     <ns1:hasMember>
       <owl:NamedIndividual rdf:about="Discipline-structuralEngineering">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -157,9 +158,7 @@
       </owl:NamedIndividual>
     </ns1:hasMember>
   </owl:Class>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="n5533daec6fbe4e3b8802a8040b5bb0c1b2"/>
-  </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#NamedIndividual">
     <ns1:hasMember rdf:resource="Discipline-architecture"/>
     <ns1:hasMember rdf:resource="Discipline-buildingServices"/>
@@ -167,18 +166,20 @@
     <ns1:hasMember rdf:resource="Discipline-planning"/>
     <ns1:hasMember rdf:resource="Discipline-structuralEngineering"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
-    <ns1:hasMember rdf:resource="hasDiscipline"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
     <ns1:hasMember rdf:resource="DisciplineNomenclature"/>
   </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
-    <ns1:hasMember rdf:resource="Discipline"/>
-    <ns1:hasMember rdf:nodeID="n5533daec6fbe4e3b8802a8040b5bb0c1b1"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
+    <ns1:hasMember rdf:nodeID="n1e44485c2ddd4670b91f453b9434cedab2"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
     <ns1:hasMember rdf:resource="discipline"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <ns1:hasMember rdf:resource="hasDiscipline"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
+    <ns1:hasMember rdf:resource="Discipline"/>
+    <ns1:hasMember rdf:nodeID="n1e44485c2ddd4670b91f453b9434cedab1"/>
   </rdf:Description>
 </rdf:RDF>

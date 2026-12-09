@@ -3,7 +3,7 @@
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix eli: <http://data.europa.eu/eli/ontology#> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -21,7 +21,7 @@
     rdfs:isDefinedBy <administrative_areas> ;
     rdfs:seeAlso <https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/atu> ;
     rdfs:subClassOf skos:Concept ;
-    owl:equivalentClass _:n1c2b1af9d3a74c7689cadace53e1fa38b1,
+    owl:equivalentClass _:ne175ee8b0c8f4756ae2cd527af89a728b1,
         eli:AdministrativeArea ;
     ns1:hasMember <England>,
         <Estonia>,
@@ -40,11 +40,11 @@ owl:ObjectProperty ns1:hasMember <forAdministrativeArea> .
 
 owl:Ontology ns1:hasMember <administrative_areas> .
 
-owl:Restriction ns1:hasMember _:n1c2b1af9d3a74c7689cadace53e1fa38b2 .
+owl:Restriction ns1:hasMember _:ne175ee8b0c8f4756ae2cd527af89a728b2 .
 
 skos:ConceptScheme ns1:hasMember <AdministrativeAreaNomenclature> .
 
-owl:Class ns1:hasMember _:n1c2b1af9d3a74c7689cadace53e1fa38b1,
+owl:Class ns1:hasMember _:ne175ee8b0c8f4756ae2cd527af89a728b1,
         <AdministrativeArea> .
 
 <forAdministrativeArea> a owl:ObjectProperty ;
@@ -194,13 +194,13 @@ skos:Concept ns1:hasMember <England>,
         <Italy>,
         <Spain> .
 
-_:n1c2b1af9d3a74c7689cadace53e1fa38b3 rdf:first skos:Concept ;
-    rdf:rest ( _:n1c2b1af9d3a74c7689cadace53e1fa38b2 ) .
+_:ne175ee8b0c8f4756ae2cd527af89a728b3 rdf:first skos:Concept ;
+    rdf:rest ( _:ne175ee8b0c8f4756ae2cd527af89a728b2 ) .
 
-_:n1c2b1af9d3a74c7689cadace53e1fa38b1 a owl:Class ;
-    owl:intersectionOf _:n1c2b1af9d3a74c7689cadace53e1fa38b3 .
+_:ne175ee8b0c8f4756ae2cd527af89a728b1 a owl:Class ;
+    owl:intersectionOf _:ne175ee8b0c8f4756ae2cd527af89a728b3 .
 
-_:n1c2b1af9d3a74c7689cadace53e1fa38b2 a owl:Restriction ;
+_:ne175ee8b0c8f4756ae2cd527af89a728b2 a owl:Restriction ;
     owl:hasValue <AdministrativeAreaNomenclature> ;
     owl:onProperty skos:inScheme .
 

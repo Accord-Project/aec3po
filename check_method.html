@@ -56,16 +56,21 @@
         dd {
             margin-bottom: 10px;
             padding-top: 7px;
+            line-height: 1.6em;
         }
 
-        #metadata ul,
-        #classes ul {
+        ul.pylodelitlist {
             list-style-type: none;
+            margin-left: -40px;
         }
 
         #metadata ul li,
         #classes ul li {
-            margin-left: -40px;
+            margin-bottom: 10px;
+        }
+
+        #metadata dd p {
+          margin: 0 0 1em 0;
         }
 
         ul.hlist {
@@ -75,12 +80,19 @@
             background-color: #F4FFFF;
         }
 
-        ul.hierarchy {
-            border: 1px solid navy;
-            padding: 5px 25px 5px 25px;
+        div.hierarchy {
+            margin-bottom: 30px;
             background-color: #F4FFFF;
+            padding: 10px;
         }
 
+        ul.hierarchy {
+            padding: 5px 25px 5px 25px;
+        }
+
+        ul.hierarchy li {
+            margin-top:5px;
+        }
 
         ul.hlist li {
             display: inline;
@@ -132,7 +144,10 @@
             border-bottom: 1px solid navy;
         }
         h4 { font: bold 100% sans-serif }
-        h5 { font: italic 100% sans-serif }
+        h5 {
+            font: italic 100% sans-serif;
+            margin-bottom: 10px;
+        }
         h6 { font: small-caps 100% sans-serif }
 
         body {
@@ -167,7 +182,9 @@
         .sup-p,
         .sup-ni,
         .sup-con,
-        .sup-col {
+        .sup-col,
+        .sup-ns,
+        .sup-ps {
             cursor:help;
         }
 
@@ -207,6 +224,14 @@
             color:darkred;
         }
 
+        .sup-ns {
+            color:lightgreen;
+        }
+
+        .sup-ps {
+            color:lightblue;
+        }
+
         sup {
             margin-left: -3px;
         }
@@ -221,65 +246,136 @@
             text-decoration: none;
         }
 
-#toc {
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 2;
-    height: 100%;
-    overflow-y: auto;
-    padding: 10px;
-    border: solid 1px navy;
-    font-size: small;
-    width: 180px;
-}
-#toc h3 {
-    margin-top: 5px;
-}
+        #toc {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 2;
+            height: 100%;
+            overflow-y: auto;
+            padding: 10px;
+            border: solid 1px navy;
+            font-size: small;
+            width: 180px;
+        }
+        #toc h3 {
+            margin-top: 5px;
+        }
 
-#toc ul {
-    list-style: none;
-    padding-left: 0;
-}
+        #toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
 
-#toc .first > li {
-    margin-top: 5px;
-}
+        #toc .first > li {
+            margin-top: 5px;
+        }
 
-#toc .second,
-#toc .third {
-    padding-left: 10px;
-}
+        #toc .second,
+        #toc .third {
+            padding-left: 10px;
+        }
 
-#content {
-    width: calc(100% - 150px);
-}
+        .second li {
+            margin-top: 0.5em;
+        }
 
-.hover_property {
-    cursor: help;
-    text-decoration: none;
-    border-bottom: dashed 1px;
-}
+        #content {
+            width: calc(100% - 150px);
+        }
 
-.setclass {
-    list-style-type: none;
-}
+        .hover_property {
+            cursor: help;
+            text-decoration: none;
+            border-bottom: dashed 1px;
+        }
 
-code{
-    word-wrap: break-word;
-  }
-table {
-    table-layout: fixed;
-    width: 100%;
-}
-td {
-    word-wrap: break-word;
-}
-#legend table.entity {
-    width: 25%;
-}
+        .setclass {
+            list-style-type: none;
+        }
+
+        code{
+            word-wrap: break-word;
+          }
+        table {
+            table-layout: fixed;
+            width: 100%;
+        }
+        td {
+            word-wrap: break-word;
+            line-height: 1.6em ;
+        }
+        #legend table.entity {
+            width: 25%;
+        }
+        @media (max-width: 768px) {
+            /* #toc and #pylode are siblings of #content directly under
+               body; flex ordering pulls the ToC (last in the document)
+               to the top of the page */
+            body {
+                display: flex;
+                flex-direction: column;
+                padding: 1em 16px;
+            }
+
+            dd {
+                margin-left: 20px;
+            }
+
+            #pylode {
+                display: none;
+            }
+
+            #content {
+                width: 100%;
+            }
+
+            #toc {
+                order: -1;
+                position: static;
+                width: auto;
+                height: auto;
+                overflow-y: visible;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            /* long IRIs in link text must be able to break anywhere */
+            a {
+                overflow-wrap: anywhere;
+            }
+
+            /* stack property tables otherwise columns are squeezed */
+            table,
+            thead,
+            tbody,
+            tr,
+            th,
+            td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .entity th,
+            .entity td {
+                padding-bottom: 6px;
+            }
+
+            .entity td {
+                padding-bottom: 16px;
+            }
+
+            #legend table.entity {
+                width: 100%;
+            }
+        }
   </style>
   <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <script id="schema.org" type="application/ld+json">
    [
   {
@@ -612,7 +708,7 @@ td {
        </a>
       </dt>
       <dd>
-       <ul>
+       <ul class="pylodelitlist">
         <li>
          <p>
           2023-05-26
@@ -647,6 +743,39 @@ td {
       <dd>
        <a href="https://w3id.org/lbd/aec3po/">
         aec3po:
+       </a>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://www.w3.org/2002/07/owl#imports" title="The property that is used for importing other ontologies into a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">
+        Imports
+       </a>
+      </dt>
+      <dd>
+       <ul class="pylodelitlist">
+        <li>
+         <a href="#statement">
+          aec3po:statement
+         </a>
+        </li>
+        <li>
+         <a href="#compliance_verification_report">
+          aec3po:compliance_verification_report
+         </a>
+        </li>
+       </ul>
+      </dd>
+     </div>
+     <div>
+      <dt>
+       <a class="hover_property" href="http://creativecommons.org/ns#license" title="None. Defined in None">
+        License
+       </a>
+      </dt>
+      <dd>
+       <a href="https://creativecommons.org/licenses/by/4.0/">
+        https://creativecommons.org/licenses/by/4.0/
        </a>
       </dd>
      </div>
@@ -698,6 +827,95 @@ td {
     <h2>
      Classes
     </h2>
+    <h3 id="class-hierarchy">
+     Class Hierarchy
+    </h3>
+    <div class="hierarchy">
+     <ul class="hierarchy">
+      <li>
+       <a href="#CheckMethod">
+        Check Method
+       </a>
+       <ul class="hierarchy">
+        <li>
+         <a href="#BooleanCheckMethod">
+          Boolean Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#CategoryCheckMethod">
+          Category Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#CertificateCheckMethod">
+          Certificate Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#ConceptCheckMethod">
+          Check for Concept
+         </a>
+        </li>
+        <li>
+         <a href="#ComponentCheckMethod">
+          Component Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#DeclarativeCheckMethod">
+          Declarative Check Method
+         </a>
+         <ul class="hierarchy">
+          <li>
+           <a href="#CompositeCheckMethod">
+            Composite Check Method
+           </a>
+          </li>
+          <li>
+           <a href="#JenaCheckMethod">
+            Jena Check Method
+           </a>
+          </li>
+          <li>
+           <a href="#SHACLCheckMethod">
+            SHACL Check Method
+           </a>
+          </li>
+          <li>
+           <a href="#SPARQLCheckMethod">
+            SPARQL Check Method
+           </a>
+          </li>
+          <li>
+           <a href="#SWRLCheckMethod">
+            SWRL Check Method
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li>
+         <a href="#FunctionCheckMethod">
+          Function Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#NumericalCheckMethod">
+          Numerical Check Method
+         </a>
+        </li>
+        <li>
+         <a href="#ProceduralCheckMethod">
+          Procedural Check Method
+         </a>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </div>
+    <h3 id="class-definitions">
+     Class Definitions
+    </h3>
     <div class="property entity" id="CheckMethod">
      <h3>
       Check Method
@@ -754,12 +972,12 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
          In Domain Of
         </a>
        </th>
        <td>
-        <ul>
+        <ul class="pylodelitlist">
          <li>
           <span>
            <a href="#operationalizes">
@@ -785,12 +1003,12 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">
          In Range Of
         </a>
        </th>
        <td>
-        <ul>
+        <ul class="pylodelitlist">
          <li>
           <span>
            <a href="#isOperationalizedBy">
@@ -816,12 +1034,12 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
          Super Class Of
         </a>
        </th>
        <td>
-        <ul>
+        <ul class="pylodelitlist">
          <li>
           <span>
            <a href="#ProceduralCheckMethod">
@@ -1039,12 +1257,12 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">
          Super Class Of
         </a>
        </th>
        <td>
-        <ul>
+        <ul class="pylodelitlist">
          <li>
           <span>
            <a href="#SPARQLCheckMethod">
@@ -1222,7 +1440,7 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
          In Domain Of
         </a>
        </th>
@@ -1418,6 +1636,15 @@ td {
           c
          </sup>
         </span>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#intersectionOf" title="The property that determines the collection of classes or data ranges that build an intersection. Defined in None">
+         Intersection Of
+        </a>
+       </th>
+       <td>
        </td>
       </tr>
      </table>
@@ -1788,7 +2015,7 @@ td {
       </tr>
       <tr>
        <th>
-        <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
+        <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">
          In Domain Of
         </a>
        </th>
@@ -1867,7 +2094,7 @@ td {
       <tr>
        <th>
         <a class="hover_property" href="http://www.w3.org/2002/07/owl#equivalentClass" title="The property that determines that two given classes are equivalent, and that is used to specify datatype definitions. Defined in The OWL 2 Schema vocabulary (OWL 2)">
-         Equivalentclass
+         Equivalent Class
         </a>
        </th>
        <td>
@@ -1879,10 +2106,68 @@ td {
      </table>
     </div>
    </div>
+   <span class="cardinality">
+    ,
+   </span>
    <div class="section" id="objectproperties">
     <h2>
      Object Properties
     </h2>
+    <h3 id="object-property-hierarchy">
+     Object Property Hierarchy
+    </h3>
+    <div class="hierarchy">
+     <ul class="hierarchy">
+      <li>
+       <a href="#hasComparator">
+        has comparator
+       </a>
+      </li>
+      <li>
+       <a href="#hasOperator">
+        has operator
+       </a>
+      </li>
+      <li>
+       <a href="#hasBSDDTarget">
+        hasBSSDDTarget
+       </a>
+      </li>
+      <li>
+       <a href="#hasBSDDValue">
+        hasBSSDDValue
+       </a>
+      </li>
+      <li>
+       <a href="#hasNestedTarget">
+        hasNestedTarget
+       </a>
+      </li>
+      <li>
+       <a href="#hasNestedValue">
+        hasNestedValue
+       </a>
+      </li>
+      <li>
+       <a href="#hasUnit">
+        hasUnit
+       </a>
+      </li>
+      <li>
+       <a href="#isOperationalizedBy">
+        is operationalized by
+       </a>
+      </li>
+      <li>
+       <a href="#operationalizes">
+        operationalizes
+       </a>
+      </li>
+     </ul>
+    </div>
+    <h3 id="object-property-definitions">
+     Object Property Definitions
+    </h3>
     <div class="property entity" id="operationalizes">
      <h3>
       operationalizes
@@ -1954,6 +2239,23 @@ td {
         </a>
        </td>
       </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">
+         Inverse Of
+        </a>
+       </th>
+       <td>
+        <span>
+         <a href="#isOperationalizedBy">
+          is operationalized by
+         </a>
+         <sup class="sup-op" title="OWL Object Property">
+          op
+         </sup>
+        </span>
+       </td>
+      </tr>
      </table>
     </div>
     <div class="property entity" id="isOperationalizedBy">
@@ -2023,6 +2325,23 @@ td {
          </a>
          <sup class="sup-c" title="OWL/RDFS Class">
           c
+         </sup>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">
+         Inverse Of
+        </a>
+       </th>
+       <td>
+        <span>
+         <a href="#operationalizes">
+          operationalizes
+         </a>
+         <sup class="sup-op" title="OWL Object Property">
+          op
          </sup>
         </span>
        </td>
@@ -2102,7 +2421,7 @@ td {
       </tr>
      </table>
     </div>
-    <div class="property entity" id="hasBSSDDTarget">
+    <div class="property entity" id="hasBSDDTarget">
      <h3>
       hasBSSDDTarget
       <sup class="sup-op" title="OWL Object Property">
@@ -2152,17 +2471,6 @@ td {
        </th>
        <td>
         <span>
-         <a href="#CheckMethod">
-          Check Method
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
-        <span class="cardinality">
-         or
-        </span>
-        <span>
          <a href="#FeatureOfInterest">
           aec3po:FeatureOfInterest
          </a>
@@ -2181,11 +2489,22 @@ td {
           c
          </sup>
         </span>
+        <span class="cardinality">
+         or
+        </span>
+        <span>
+         <a href="#CheckMethod">
+          Check Method
+         </a>
+         <sup class="sup-c" title="OWL/RDFS Class">
+          c
+         </sup>
+        </span>
        </td>
       </tr>
      </table>
     </div>
-    <div class="property entity" id="hasBSSDDValue">
+    <div class="property entity" id="hasBSDDValue">
      <h3>
       hasBSSDDValue
       <sup class="sup-op" title="OWL Object Property">
@@ -2340,17 +2659,6 @@ td {
        </th>
        <td>
         <span>
-         <a href="#CheckMethod">
-          Check Method
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
-        <span class="cardinality">
-         or
-        </span>
-        <span>
          <a href="#FeatureOfInterest">
           aec3po:FeatureOfInterest
          </a>
@@ -2369,6 +2677,17 @@ td {
           c
          </sup>
         </span>
+        <span class="cardinality">
+         or
+        </span>
+        <span>
+         <a href="#CheckMethod">
+          Check Method
+         </a>
+         <sup class="sup-c" title="OWL/RDFS Class">
+          c
+         </sup>
+        </span>
        </td>
       </tr>
       <tr>
@@ -2380,6 +2699,18 @@ td {
        <td>
         <a href="http://qudt.org/schema/qudt/Unit">
          qudt:Unit
+        </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#eqivalentProperty" title="None. Defined in None">
+         Eqivalent Property
+        </a>
+       </th>
+       <td>
+        <a href="http://qudt.org/schema/qudt/hasValue">
+         qudt:hasValue
         </a>
        </td>
       </tr>
@@ -2555,7 +2886,7 @@ td {
     <h2>
      Functional Properties
     </h2>
-    <div class="property entity" id="hasBSSDDTarget">
+    <div class="property entity" id="hasBSDDTarget">
      <h3>
       hasBSSDDTarget
       <sup class="sup-fp" title="OWL Functional Property">
@@ -2605,6 +2936,17 @@ td {
        </th>
        <td>
         <span>
+         <a href="#FeatureOfInterest">
+          aec3po:FeatureOfInterest
+         </a>
+         <sup class="sup-c" title="OWL/RDFS Class">
+          c
+         </sup>
+        </span>
+        <span class="cardinality">
+         or
+        </span>
+        <span>
          <a href="#Property">
           aec3po:Property
          </a>
@@ -2623,22 +2965,11 @@ td {
           c
          </sup>
         </span>
-        <span class="cardinality">
-         or
-        </span>
-        <span>
-         <a href="#FeatureOfInterest">
-          aec3po:FeatureOfInterest
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
        </td>
       </tr>
      </table>
     </div>
-    <div class="property entity" id="hasBSSDDValue">
+    <div class="property entity" id="hasBSDDValue">
      <h3>
       hasBSSDDValue
       <sup class="sup-fp" title="OWL Functional Property">
@@ -2732,17 +3063,6 @@ td {
        </th>
        <td>
         <span>
-         <a href="#CheckMethod">
-          Check Method
-         </a>
-         <sup class="sup-c" title="OWL/RDFS Class">
-          c
-         </sup>
-        </span>
-        <span class="cardinality">
-         or
-        </span>
-        <span>
          <a href="#FeatureOfInterest">
           aec3po:FeatureOfInterest
          </a>
@@ -2761,6 +3081,17 @@ td {
           c
          </sup>
         </span>
+        <span class="cardinality">
+         or
+        </span>
+        <span>
+         <a href="#CheckMethod">
+          Check Method
+         </a>
+         <sup class="sup-c" title="OWL/RDFS Class">
+          c
+         </sup>
+        </span>
        </td>
       </tr>
       <tr>
@@ -2772,6 +3103,18 @@ td {
        <td>
         <a href="http://qudt.org/schema/qudt/Unit">
          qudt:Unit
+        </a>
+       </td>
+      </tr>
+      <tr>
+       <th>
+        <a class="hover_property" href="http://www.w3.org/2002/07/owl#eqivalentProperty" title="None. Defined in None">
+         Eqivalent Property
+        </a>
+       </th>
+       <td>
+        <a href="http://qudt.org/schema/qudt/hasValue">
+         qudt:hasValue
         </a>
        </td>
       </tr>
@@ -2953,78 +3296,88 @@ td {
        Classes
       </a>
      </h4>
+     <h5>
+      <a href="#class-hierarchy" style="margin-left:10px;">
+       Class Hierarchy
+      </a>
+     </h5>
+     <h5>
+      <a href="#class-definitions" style="margin-left:10px;">
+       Class Definitions
+      </a>
+     </h5>
      <ul class="second">
-      <li>
+      <li style="margin-left:10px;">
        <a href="#CheckMethod">
         Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#ProceduralCheckMethod">
         Procedural Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#DeclarativeCheckMethod">
         Declarative Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#ConceptCheckMethod">
         Check for Concept
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#NumericalCheckMethod">
         Numerical Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#CertificateCheckMethod">
         Certificate Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#CategoryCheckMethod">
         Category Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#ComponentCheckMethod">
         Component Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#SPARQLCheckMethod">
         SPARQL Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#SHACLCheckMethod">
         SHACL Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#SWRLCheckMethod">
         SWRL Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#CompositeCheckMethod">
         Composite Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#JenaCheckMethod">
         Jena Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#BooleanCheckMethod">
         Boolean Check Method
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#FunctionCheckMethod">
         Function Check Method
        </a>
@@ -3037,48 +3390,58 @@ td {
        Object Properties
       </a>
      </h4>
+     <h5>
+      <a href="#object-property-hierarchy" style="margin-left:10px;">
+       Object Property Hierarchy
+      </a>
+     </h5>
+     <h5>
+      <a href="#object-property-definitions" style="margin-left:10px;">
+       Object Property Definitions
+      </a>
+     </h5>
      <ul class="second">
-      <li>
+      <li style="margin-left:10px;">
        <a href="#operationalizes">
         operationalizes
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#isOperationalizedBy">
         is operationalized by
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#hasComparator">
         has comparator
        </a>
       </li>
-      <li>
-       <a href="#hasBSSDDTarget">
+      <li style="margin-left:10px;">
+       <a href="#hasBSDDTarget">
         hasBSSDDTarget
        </a>
       </li>
-      <li>
-       <a href="#hasBSSDDValue">
+      <li style="margin-left:10px;">
+       <a href="#hasBSDDValue">
         hasBSSDDValue
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#hasNestedValue">
         hasNestedValue
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#hasUnit">
         hasUnit
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#hasOperator">
         has operator
        </a>
       </li>
-      <li>
+      <li style="margin-left:10px;">
        <a href="#hasNestedTarget">
         hasNestedTarget
        </a>
@@ -3107,12 +3470,12 @@ td {
      </h4>
      <ul class="second">
       <li>
-       <a href="#hasBSSDDTarget">
+       <a href="#hasBSDDTarget">
         hasBSSDDTarget
        </a>
       </li>
       <li>
-       <a href="#hasBSSDDValue">
+       <a href="#hasBSDDValue">
         hasBSSDDValue
        </a>
       </li>

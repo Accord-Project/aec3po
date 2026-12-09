@@ -2,7 +2,7 @@
 @prefix aec3po: <https://w3id.org/lbd/aec3po/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/profile/ontdoc/> .
+@prefix ns1: <https://linked.data.gov.au/def/ontpub/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -20,7 +20,7 @@
     rdfs:isDefinedBy <building_structure> ;
     rdfs:subClassOf skos:Concept,
         <Design> ;
-    owl:equivalentClass _:n86b0879d1da94a609255cf917fced11bb1 ;
+    owl:equivalentClass _:n6f01e1aa15fd4c38b443b4e116805b52b1 ;
     ns1:hasMember <BuildingStructure-steel>,
         <BuildingStructure-timber> ;
     ns1:inRangeOf <forBuildingStructure>,
@@ -34,7 +34,7 @@ owl:FunctionalProperty ns1:hasMember <hasBuildingStructure> .
 
 owl:Ontology ns1:hasMember <building_structure> .
 
-owl:Restriction ns1:hasMember _:n86b0879d1da94a609255cf917fced11bb2 .
+owl:Restriction ns1:hasMember _:n6f01e1aa15fd4c38b443b4e116805b52b2 .
 
 skos:ConceptScheme ns1:hasMember <BuildingStructureNomenclature> .
 
@@ -46,7 +46,7 @@ skos:ConceptScheme ns1:hasMember <BuildingStructureNomenclature> .
 
 <hasDesign> ns1:superPropertyOf <hasBuildingStructure> .
 
-owl:Class ns1:hasMember _:n86b0879d1da94a609255cf917fced11bb1,
+owl:Class ns1:hasMember _:n6f01e1aa15fd4c38b443b4e116805b52b1,
         <BuildingStructure> .
 
 owl:NamedIndividual ns1:hasMember <BuildingStructure-steel>,
@@ -133,13 +133,13 @@ skos:Concept ns1:hasMember <BuildingStructure-steel>,
     vann:preferredNamespacePrefix "aec3po" ;
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" .
 
-_:n86b0879d1da94a609255cf917fced11bb3 rdf:first skos:Concept ;
-    rdf:rest ( _:n86b0879d1da94a609255cf917fced11bb2 ) .
+_:n6f01e1aa15fd4c38b443b4e116805b52b3 rdf:first skos:Concept ;
+    rdf:rest ( _:n6f01e1aa15fd4c38b443b4e116805b52b2 ) .
 
-_:n86b0879d1da94a609255cf917fced11bb1 a owl:Class ;
-    owl:intersectionOf _:n86b0879d1da94a609255cf917fced11bb3 .
+_:n6f01e1aa15fd4c38b443b4e116805b52b1 a owl:Class ;
+    owl:intersectionOf _:n6f01e1aa15fd4c38b443b4e116805b52b3 .
 
-_:n86b0879d1da94a609255cf917fced11bb2 a owl:Restriction ;
+_:n6f01e1aa15fd4c38b443b4e116805b52b2 a owl:Restriction ;
     owl:hasValue <BuildingStructureNomenclature> ;
     owl:onProperty skos:inScheme .
 
