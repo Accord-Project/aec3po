@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:cc="http://creativecommons.org/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:cc="http://creativecommons.org/ns#"
 >
   <owl:Class rdf:about="LegalVerifier">
     <rdf:type>
@@ -24,7 +24,7 @@
       </rdf:Description>
     </rdfs:subClassOf>
     <rdfs:subClassOf>
-      <owl:Restriction rdf:nodeID="nb2596fbfdd8d45d7b44bbb07f4614dcab1">
+      <owl:Restriction rdf:nodeID="n77ccf1fba5544fb4ae7ae9a50e098f75b1">
         <owl:onProperty rdf:resource="forDocument"/>
         <owl:allValuesFrom rdf:resource="Document"/>
         <ns1:superClassOf rdf:resource="LegalVerifier"/>
@@ -50,21 +50,11 @@
     <ns1:superClassOf rdf:resource="PrivateVerifier"/>
     <ns1:superClassOf rdf:resource="StateVerifier"/>
   </owl:Class>
-  <owl:Class rdf:about="StateVerifier">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">State Verifier</rdfs:label>
-    <rdfs:comment xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </rdfs:comment>
-    <rdfs:subClassOf rdf:resource="LegalVerifier"/>
-    <rdfs:isDefinedBy rdf:resource="legal_verifier"/>
-    <dct:title xml:lang="en">State Verifier</dct:title>
-    <dct:description xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </dct:description>
-  </owl:Class>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="LegalVerifier"/>
     <ns1:hasMember rdf:resource="PrivateVerifier"/>
     <ns1:hasMember rdf:resource="StateVerifier"/>
   </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
   <owl:Class rdf:about="PrivateVerifier">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:label xml:lang="en">Private Verifier</rdfs:label>
@@ -74,10 +64,20 @@
     <dct:title xml:lang="en">Private Verifier</dct:title>
     <dct:description xml:lang="en">Private verifier refers to an individual or organisation in the private sector, responsible for independently assessing and verifying compliance with regulatory, safety, quality, and design requirements in a construction project. </dct:description>
   </owl:Class>
+  <owl:Class rdf:about="StateVerifier">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:label xml:lang="en">State Verifier</rdfs:label>
+    <rdfs:comment xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </rdfs:comment>
+    <rdfs:subClassOf rdf:resource="LegalVerifier"/>
+    <rdfs:isDefinedBy rdf:resource="legal_verifier"/>
+    <dct:title xml:lang="en">State Verifier</dct:title>
+    <dct:description xml:lang="en">State verifier refers to an individual or organisation in the greater State sector, responsible for assessing and verifying compliance with regulations, legal requirements, and building codes in a construction project. </dct:description>
+  </owl:Class>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="nb2596fbfdd8d45d7b44bbb07f4614dcab1"/>
+    <ns1:hasMember rdf:nodeID="n77ccf1fba5544fb4ae7ae9a50e098f75b1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
     <ns1:hasMember rdf:resource="legal_verifier"/>
   </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
 </rdf:RDF>

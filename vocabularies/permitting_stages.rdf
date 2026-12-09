@@ -1,18 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
   xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-  xmlns:prov="http://www.w3.org/ns/prov#"
-  xmlns:aec3po="https://w3id.org/lbd/aec3po/"
-  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:cc="http://creativecommons.org/ns#"
+  xmlns:aec3po="https://w3id.org/lbd/aec3po/"
+  xmlns:prov="http://www.w3.org/ns/prov#"
 >
-  <skos:ConceptScheme rdf:about="PermittingStageNomenclature">
-    <rdfs:label xml:lang="en">Permitting stage nomenclature</rdfs:label>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
+    <ns1:superClassOf rdf:resource="PermittingStage"/>
+    <ns1:hasMember>
+      <owl:NamedIndividual rdf:about="UK_Building_Control_Submission">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdf:type rdf:resource="PermittingStage"/>
+        <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
+        <skos:definition xml:lang="en">The UK Building Control Submission permitting stage.</skos:definition>
+        <skos:inScheme rdf:resource="PermittingStageNomenclature"/>
+        <skos:prefLabel xml:lang="en">building control submission</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="PermittingStageNomenclature"/>
+        <aec3po:forAdministrativeArea rdf:resource="England"/>
+        <dct:title xml:lang="en">building control submission</dct:title>
+        <dct:description xml:lang="en">The UK Building Control Submission permitting stage.</dct:description>
+      </owl:NamedIndividual>
+    </ns1:hasMember>
+    <ns1:hasMember>
+      <owl:NamedIndividual rdf:about="UK_Planning_Permission">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdf:type rdf:resource="PermittingStage"/>
+        <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
+        <skos:definition xml:lang="en">The UK Planning Permission permitting stage.</skos:definition>
+        <skos:inScheme rdf:resource="PermittingStageNomenclature"/>
+        <skos:prefLabel xml:lang="en">planning permission</skos:prefLabel>
+        <skos:topConceptOf rdf:resource="PermittingStageNomenclature"/>
+        <aec3po:forAdministrativeArea rdf:resource="England"/>
+        <dct:title xml:lang="en">planning permission</dct:title>
+        <dct:description xml:lang="en">The UK Planning Permission permitting stage.</dct:description>
+      </owl:NamedIndividual>
+    </ns1:hasMember>
+  </rdf:Description>
+  <owl:Class rdf:about="PermittingStage">
+    <rdf:type>
+      <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
+        <ns1:hasMember rdf:resource="PermittingStage"/>
+      </rdf:Description>
+    </rdf:type>
+    <rdfs:label xml:lang="en">Permitting Stage</rdfs:label>
+    <rdfs:comment xml:lang="en">The class of permitting stages.</rdfs:comment>
     <rdfs:isDefinedBy>
       <owl:Ontology rdf:about="permitting_stage">
         <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -27,66 +64,31 @@
         <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-25</dct:created>
       </owl:Ontology>
     </rdfs:isDefinedBy>
-    <skos:definition xml:lang="en">A set of values for permitting stages.
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <owl:equivalentClass>
+      <owl:Class rdf:nodeID="n5797c3a10f5d4f53ab939fe2dff3c118b1">
+        <owl:intersectionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+          <owl:Restriction rdf:nodeID="n5797c3a10f5d4f53ab939fe2dff3c118b2">
+            <owl:hasValue>
+              <skos:ConceptScheme rdf:about="PermittingStageNomenclature">
+                <rdfs:label xml:lang="en">Permitting stage nomenclature</rdfs:label>
+                <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
+                <skos:definition xml:lang="en">A set of values for permitting stages.
   AEC3PO includes a set of values for this nomenclature.
   These values are :
   - UK_Building_Control_Submission;
   - UK_Planning_Permission.</skos:definition>
-    <skos:hasTopConcept>
-      <owl:NamedIndividual rdf:about="UK_Building_Control_Submission">
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <rdf:type rdf:resource="PermittingStage"/>
-        <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
-        <skos:definition xml:lang="en">The UK Building Control Submission permitting stage.</skos:definition>
-        <skos:inScheme rdf:resource="PermittingStageNomenclature"/>
-        <skos:prefLabel xml:lang="en">building control submission</skos:prefLabel>
-        <skos:topConceptOf rdf:resource="PermittingStageNomenclature"/>
-        <aec3po:forAdministrativeArea rdf:resource="England"/>
-        <dct:title xml:lang="en">building control submission</dct:title>
-        <dct:description xml:lang="en">The UK Building Control Submission permitting stage.</dct:description>
-      </owl:NamedIndividual>
-    </skos:hasTopConcept>
-    <skos:hasTopConcept>
-      <owl:NamedIndividual rdf:about="UK_Planning_Permission">
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <rdf:type rdf:resource="PermittingStage"/>
-        <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
-        <skos:definition xml:lang="en">The UK Planning Permission permitting stage.</skos:definition>
-        <skos:inScheme rdf:resource="PermittingStageNomenclature"/>
-        <skos:prefLabel xml:lang="en">planning permission</skos:prefLabel>
-        <skos:topConceptOf rdf:resource="PermittingStageNomenclature"/>
-        <aec3po:forAdministrativeArea rdf:resource="England"/>
-        <dct:title xml:lang="en">planning permission</dct:title>
-        <dct:description xml:lang="en">The UK Planning Permission permitting stage.</dct:description>
-      </owl:NamedIndividual>
-    </skos:hasTopConcept>
-    <dct:title xml:lang="en">Permitting stage nomenclature</dct:title>
-    <dct:description xml:lang="en">A set of values for permitting stages.
+                <skos:hasTopConcept rdf:resource="UK_Building_Control_Submission"/>
+                <skos:hasTopConcept rdf:resource="UK_Planning_Permission"/>
+                <dct:title xml:lang="en">Permitting stage nomenclature</dct:title>
+                <dct:description xml:lang="en">A set of values for permitting stages.
   AEC3PO includes a set of values for this nomenclature.
   These values are :
   - UK_Building_Control_Submission;
   - UK_Planning_Permission.</dct:description>
-  </skos:ConceptScheme>
-  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
-    <ns1:hasMember rdf:resource="PermittingStage"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
-    <ns1:superClassOf rdf:resource="PermittingStage"/>
-    <ns1:hasMember rdf:resource="UK_Building_Control_Submission"/>
-    <ns1:hasMember rdf:resource="UK_Planning_Permission"/>
-  </rdf:Description>
-  <owl:Class rdf:about="PermittingStage">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:label xml:lang="en">Permitting Stage</rdfs:label>
-    <rdfs:comment xml:lang="en">The class of permitting stages.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="permitting_stage"/>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <owl:equivalentClass>
-      <owl:Class rdf:nodeID="ncd33c8468d20410f8c88095a60a2ed35b1">
-        <owl:intersectionOf rdf:parseType="Collection">
-          <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
-          <owl:Restriction rdf:nodeID="ncd33c8468d20410f8c88095a60a2ed35b2">
-            <owl:hasValue rdf:resource="PermittingStageNomenclature"/>
+              </skos:ConceptScheme>
+            </owl:hasValue>
             <owl:onProperty rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
           </owl:Restriction>
         </owl:intersectionOf>
@@ -111,7 +113,9 @@
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
     <ns1:hasMember rdf:resource="hasPermittingStage"/>
   </rdf:Description>
-  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
+    <ns1:hasMember rdf:resource="PermittingStageNomenclature"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#NamedIndividual">
     <ns1:hasMember rdf:resource="UK_Building_Control_Submission"/>
     <ns1:hasMember rdf:resource="UK_Planning_Permission"/>
@@ -121,12 +125,10 @@
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
     <ns1:hasMember rdf:resource="PermittingStage"/>
-    <ns1:hasMember rdf:nodeID="ncd33c8468d20410f8c88095a60a2ed35b1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
-    <ns1:hasMember rdf:resource="PermittingStageNomenclature"/>
+    <ns1:hasMember rdf:nodeID="n5797c3a10f5d4f53ab939fe2dff3c118b1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Restriction">
-    <ns1:hasMember rdf:nodeID="ncd33c8468d20410f8c88095a60a2ed35b2"/>
+    <ns1:hasMember rdf:nodeID="n5797c3a10f5d4f53ab939fe2dff3c118b2"/>
   </rdf:Description>
+  <prov:Agent rdf:about="http://maxime-lefrancois.info/me#"/>
 </rdf:RDF>

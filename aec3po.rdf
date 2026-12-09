@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xml:base="https://w3id.org/lbd/aec3po/"
-  xmlns:schema1="http://schema.org/"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-  xmlns:dct="http://purl.org/dc/terms/"
-  xmlns:vann="http://purl.org/vocab/vann/"
   xmlns:ns1="https://linked.data.gov.au/def/ontpub/"
+  xmlns:vann="http://purl.org/vocab/vann/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:cc="http://creativecommons.org/ns#"
+  xmlns:schema1="http://schema.org/"
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
   xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:cc="http://creativecommons.org/ns#"
 >
-  <rdf:Description rdf:about="https://www.bcu.ac.uk/">
-    <schema1:name>Birmingham City University</schema1:name>
-    <schema1:url rdf:resource="https://www.bcu.ac.uk/"/>
+  <rdf:Description rdf:about="https://www.ontotext.com/">
+    <schema1:name>Ontotext</schema1:name>
+    <schema1:url rdf:resource="https://www.ontotext.com/"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://www.cardiff.ac.uk/">
     <schema1:name>Cardiff University</schema1:name>
     <schema1:url rdf:resource="https://www.cardiff.ac.uk/"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://www.ontotext.com/">
-    <schema1:name>Ontotext</schema1:name>
-    <schema1:url rdf:resource="https://www.ontotext.com/"/>
+  <rdf:Description rdf:about="https://www.bcu.ac.uk/">
+    <schema1:name>Birmingham City University</schema1:name>
+    <schema1:url rdf:resource="https://www.bcu.ac.uk/"/>
   </rdf:Description>
-  <owl:DatatypeProperty rdf:about="asText">
+  <owl:DatatypeProperty rdf:about="hasValue">
     <rdf:type>
       <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#FunctionalProperty">
         <ns1:hasMember rdf:resource="hasValue"/>
         <ns1:hasMember rdf:resource="asText"/>
       </rdf:Description>
     </rdf:type>
-    <rdfs:label xml:lang="en">as text</rdfs:label>
-    <rdfs:comment xml:lang="en">de facto used to link something (anything: property, statement, property design, check, cell, column, ...) to a literal string.</rdfs:comment>
+    <rdfs:label xml:lang="en">has value</rdfs:label>
+    <rdfs:comment xml:lang="en">de facto used to link something (anything: property, check, cell, column, ...) to a value, expressed as a literal.</rdfs:comment>
     <rdfs:isDefinedBy>
       <owl:Ontology rdf:about="">
         <cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -60,141 +60,12 @@
         <owl:imports rdf:resource="data_requirement"/>
         <owl:imports rdf:resource="rase_statement"/>
         <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-24</dct:created>
-        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-04-22</dct:modified>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:modified>
       </owl:Ontology>
     </rdfs:isDefinedBy>
-    <skos:hiddenLabel>text</skos:hiddenLabel>
-    <rdfs:range>
-      <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
-        <ns1:inRangeOf rdf:resource="asText"/>
-      </rdf:Description>
-    </rdfs:range>
-    <dct:title xml:lang="en">as text</dct:title>
-    <dct:description xml:lang="en">de facto used to link something (anything: property, statement, property design, check, cell, column, ...) to a literal string.</dct:description>
-  </owl:DatatypeProperty>
-  <owl:AnnotationProperty rdf:about="http://schema.org/url"/>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#AnnotationProperty">
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://creativecommons.org/ns#license"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://schema.org/affiliation"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://schema.org/email"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://schema.org/identifier"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://schema.org/name"/>
-    </ns1:hasMember>
-    <ns1:hasMember rdf:resource="http://schema.org/url"/>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
-    </ns1:hasMember>
-    <ns1:hasMember>
-      <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note"/>
-    </ns1:hasMember>
-  </rdf:Description>
-  <schema1:Person rdf:about="http://maxime-lefrancois.info/me#">
-    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-    <schema1:affiliation>
-      <rdf:Description rdf:about="https://www.mines-stetienne.fr/">
-        <schema1:name>MINES Saint-Étienne</schema1:name>
-        <schema1:url rdf:resource="https://mines-stetienne.fr"/>
-      </rdf:Description>
-    </schema1:affiliation>
-    <schema1:email>maxime.lefrancois@emse.fr</schema1:email>
-    <schema1:identifier rdf:resource="http://orcid.org/0000-0001-9814-8991"/>
-    <schema1:name>Maxime Lefrançois</schema1:name>
-    <schema1:url rdf:resource="http://maxime-lefrancois.info/"/>
-  </schema1:Person>
-  <schema1:Person rdf:about="thomas">
-    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-    <schema1:affiliation rdf:resource="https://www.cardiff.ac.uk/"/>
-    <schema1:email>beachth@cardiff.ac.uk</schema1:email>
-    <schema1:identifier rdf:resource="http://orcid.org/0000-0001-5610-8027"/>
-    <schema1:name>Thomas Beach</schema1:name>
-    <schema1:url rdf:resource="https://profiles.cardiff.ac.uk/staff/beachth"/>
-  </schema1:Person>
-  <schema1:Person rdf:about="amna">
-    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-    <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
-    <schema1:email>Amna.Dridi@bcu.ac.uk</schema1:email>
-    <schema1:identifier rdf:resource="http://orcid.org/0000-0002-0185-103X"/>
-    <schema1:name>Amna Dridi</schema1:name>
-    <schema1:url rdf:resource="https://www.researchgate.net/profile/Amna-Dridi-3"/>
-  </schema1:Person>
-  <schema1:Person rdf:about="pan">
-    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-    <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
-    <schema1:email>Panagiotis.Patlakas@bcu.ac.uk</schema1:email>
-    <schema1:identifier rdf:resource="http://orcid.org/0000-0002-7248-8952"/>
-    <schema1:name>Panagiotis Patlakas</schema1:name>
-    <schema1:url rdf:resource="https://www.bcu.ac.uk/built-environment/about-us/our-staff/panagiotis-patlakas"/>
-  </schema1:Person>
-  <rdf:Description rdf:about="http://schema.org/Person">
-    <ns1:hasMember rdf:resource="http://maxime-lefrancois.info/me#"/>
-    <ns1:hasMember>
-      <schema1:Person rdf:about="edlira">
-        <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-        <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
-        <schema1:email>edlira.vakaj@bcu.ac.uk</schema1:email>
-        <schema1:identifier rdf:resource="http://orcid.org/0000-0002-0712-0959"/>
-        <schema1:name>Edlira Vakaj</schema1:name>
-        <schema1:url rdf:resource="https://www.bcu.ac.uk/computing/about-us/our-staff/edlira-vakaj"/>
-      </schema1:Person>
-    </ns1:hasMember>
-    <ns1:hasMember rdf:resource="amna"/>
-    <ns1:hasMember rdf:resource="pan"/>
-    <ns1:hasMember rdf:resource="thomas"/>
-    <ns1:hasMember>
-      <schema1:Person rdf:about="vladimir">
-        <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
-        <schema1:affiliation rdf:resource="https://www.ontotext.com/"/>
-        <schema1:email>vladimir.alexiev@ontotext.com</schema1:email>
-        <schema1:identifier rdf:resource="https://orcid.org/0000-0001-7508-7428"/>
-        <schema1:name>Vladimir Alexiev</schema1:name>
-        <schema1:url rdf:resource="https://www.ontotext.com/blog/author/vladimir/"/>
-      </schema1:Person>
-    </ns1:hasMember>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
-    <ns1:hasMember rdf:resource=""/>
-  </rdf:Description>
-  <owl:DatatypeProperty rdf:about="hasValue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">has value</rdfs:label>
-    <rdfs:comment xml:lang="en">de facto used to link something (anything: property, property design, check, cell, column, ...) to a value, expressed as a literal.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource=""/>
     <skos:note xml:lang="en">The value of the literal may be a XSD literal (boolean, integer, decimal, string), it may also use custom datatypes such as cdt:ucum</skos:note>
     <rdfs:domain>
-      <owl:Class rdf:nodeID="n73a4f4f7a38f476c86c8e6c4073e6c90b1">
+      <owl:Class rdf:nodeID="nf15781444b984c5292a54f5aba7b3d77b1">
         <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
         <owl:unionOf rdf:parseType="Collection">
           <rdf:Description rdf:about="FeatureOfInterest"/>
@@ -205,16 +76,135 @@
       </owl:Class>
     </rdfs:domain>
     <dct:title xml:lang="en">has value</dct:title>
-    <dct:description xml:lang="en">de facto used to link something (anything: property, property design, check, cell, column, ...) to a value, expressed as a literal.</dct:description>
+    <dct:description xml:lang="en">de facto used to link something (anything: property, check, cell, column, ...) to a value, expressed as a literal.</dct:description>
   </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="asText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">as text</rdfs:label>
+    <rdfs:comment xml:lang="en">de facto used to link something (anything: property, statement, check, cell, column, ...) to a literal string.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource=""/>
+    <skos:hiddenLabel>text</skos:hiddenLabel>
+    <rdfs:range>
+      <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
+        <ns1:inRangeOf rdf:resource="asText"/>
+      </rdf:Description>
+    </rdfs:range>
+    <dct:title xml:lang="en">as text</dct:title>
+    <dct:description xml:lang="en">de facto used to link something (anything: property, statement, check, cell, column, ...) to a literal string.</dct:description>
+  </owl:DatatypeProperty>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+  <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+  <rdf:Description rdf:about="https://www.mines-stetienne.fr/">
+    <schema1:name>MINES Saint-Étienne</schema1:name>
+    <schema1:url rdf:resource="https://mines-stetienne.fr"/>
+  </rdf:Description>
+  <owl:AnnotationProperty rdf:about="http://schema.org/affiliation"/>
+  <schema1:Person rdf:about="edlira">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
+    <schema1:email>edlira.vakaj@bcu.ac.uk</schema1:email>
+    <schema1:identifier rdf:resource="http://orcid.org/0000-0002-0712-0959"/>
+    <schema1:name>Edlira Vakaj</schema1:name>
+    <schema1:url rdf:resource="https://www.bcu.ac.uk/computing/about-us/our-staff/edlira-vakaj"/>
+  </schema1:Person>
+  <schema1:Person rdf:about="thomas">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <schema1:affiliation rdf:resource="https://www.cardiff.ac.uk/"/>
+    <schema1:email>beachth@cardiff.ac.uk</schema1:email>
+    <schema1:identifier rdf:resource="http://orcid.org/0000-0001-5610-8027"/>
+    <schema1:name>Thomas Beach</schema1:name>
+    <schema1:url rdf:resource="https://profiles.cardiff.ac.uk/staff/beachth"/>
+  </schema1:Person>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+  <schema1:Person rdf:about="http://maxime-lefrancois.info/me#">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <schema1:affiliation rdf:resource="https://www.mines-stetienne.fr/"/>
+    <schema1:email>maxime.lefrancois@emse.fr</schema1:email>
+    <schema1:identifier rdf:resource="http://orcid.org/0000-0001-9814-8991"/>
+    <schema1:name>Maxime Lefrançois</schema1:name>
+    <schema1:url rdf:resource="http://maxime-lefrancois.info/"/>
+  </schema1:Person>
+  <owl:AnnotationProperty rdf:about="http://schema.org/name"/>
+  <schema1:Person rdf:about="amna">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
+    <schema1:email>Amna.Dridi@bcu.ac.uk</schema1:email>
+    <schema1:identifier rdf:resource="http://orcid.org/0000-0002-0185-103X"/>
+    <schema1:name>Amna Dridi</schema1:name>
+    <schema1:url rdf:resource="https://www.researchgate.net/profile/Amna-Dridi-3"/>
+  </schema1:Person>
+  <owl:AnnotationProperty rdf:about="http://schema.org/url"/>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#AnnotationProperty">
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://creativecommons.org/ns#license"/>
+    </ns1:hasMember>
+    <ns1:hasMember rdf:resource="http://purl.org/dc/terms/contributor"/>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    </ns1:hasMember>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    </ns1:hasMember>
+    <ns1:hasMember rdf:resource="http://purl.org/dc/terms/issued"/>
+    <ns1:hasMember rdf:resource="http://purl.org/dc/terms/source"/>
+    <ns1:hasMember rdf:resource="http://purl.org/dc/terms/title"/>
+    <ns1:hasMember rdf:resource="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    </ns1:hasMember>
+    <ns1:hasMember rdf:resource="http://schema.org/affiliation"/>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://schema.org/email"/>
+    </ns1:hasMember>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://schema.org/identifier"/>
+    </ns1:hasMember>
+    <ns1:hasMember rdf:resource="http://schema.org/name"/>
+    <ns1:hasMember rdf:resource="http://schema.org/url"/>
+    <ns1:hasMember rdf:resource="http://www.w3.org/2004/02/skos/core#example"/>
+    <ns1:hasMember>
+      <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note"/>
+    </ns1:hasMember>
+  </rdf:Description>
+  <schema1:Person rdf:about="vladimir">
+    <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <schema1:affiliation rdf:resource="https://www.ontotext.com/"/>
+    <schema1:email>vladimir.alexiev@ontotext.com</schema1:email>
+    <schema1:identifier rdf:resource="https://orcid.org/0000-0001-7508-7428"/>
+    <schema1:name>Vladimir Alexiev</schema1:name>
+    <schema1:url rdf:resource="https://www.ontotext.com/blog/author/vladimir/"/>
+  </schema1:Person>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
+    <ns1:hasMember rdf:nodeID="nf15781444b984c5292a54f5aba7b3d77b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://schema.org/Person">
+    <ns1:hasMember rdf:resource="http://maxime-lefrancois.info/me#"/>
+    <ns1:hasMember rdf:resource="edlira"/>
+    <ns1:hasMember rdf:resource="amna"/>
+    <ns1:hasMember>
+      <schema1:Person rdf:about="pan">
+        <rdf:type rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+        <schema1:affiliation rdf:resource="https://www.bcu.ac.uk/"/>
+        <schema1:email>Panagiotis.Patlakas@bcu.ac.uk</schema1:email>
+        <schema1:identifier rdf:resource="http://orcid.org/0000-0002-7248-8952"/>
+        <schema1:name>Panagiotis Patlakas</schema1:name>
+        <schema1:url rdf:resource="https://www.bcu.ac.uk/built-environment/about-us/our-staff/panagiotis-patlakas"/>
+      </schema1:Person>
+    </ns1:hasMember>
+    <ns1:hasMember rdf:resource="thomas"/>
+    <ns1:hasMember rdf:resource="vladimir"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#DatatypeProperty">
     <ns1:hasMember rdf:resource="hasValue"/>
     <ns1:hasMember rdf:resource="asText"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
-    <ns1:hasMember rdf:nodeID="n73a4f4f7a38f476c86c8e6c4073e6c90b1"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Class">
-    <ns1:hasMember rdf:nodeID="n73a4f4f7a38f476c86c8e6c4073e6c90b1"/>
+    <ns1:hasMember rdf:nodeID="nf15781444b984c5292a54f5aba7b3d77b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Ontology">
+    <ns1:hasMember rdf:resource=""/>
   </rdf:Description>
 </rdf:RDF>

@@ -16,7 +16,7 @@
     dct:title "Compliance Verification Report"@en ;
     rdfs:comment "Result of a checking act. May be compliant or not."@en ;
     rdfs:isDefinedBy <compliance_verification_report> ;
-    rdfs:subClassOf _:nd716c9a7b18b4bc29d9a6c6272e7f042b1 ;
+    rdfs:subClassOf _:n682b632447e845ccaa5135ce44eed8c3b1 ;
     ns1:inDomainOf <conforms>,
         <hasResult> .
 
@@ -39,8 +39,8 @@
     dct:title "Verification Result"@en ;
     rdfs:comment "Individual verification result of a Compliance Verification Report."@en ;
     rdfs:isDefinedBy <compliance_verification_report> ;
-    rdfs:subClassOf _:nd716c9a7b18b4bc29d9a6c6272e7f042b2,
-        _:nd716c9a7b18b4bc29d9a6c6272e7f042b3 ;
+    rdfs:subClassOf _:n682b632447e845ccaa5135ce44eed8c3b2,
+        _:n682b632447e845ccaa5135ce44eed8c3b3 ;
     ns1:inDomainOf <hasSeverity>,
         <resultMessage>,
         <verificationFocus>,
@@ -111,9 +111,9 @@ owl:NamedIndividual ns1:hasMember <Info>,
         <Violation>,
         <Warning> .
 
-owl:Restriction ns1:hasMember _:nd716c9a7b18b4bc29d9a6c6272e7f042b1,
-        _:nd716c9a7b18b4bc29d9a6c6272e7f042b2,
-        _:nd716c9a7b18b4bc29d9a6c6272e7f042b3 .
+owl:Restriction ns1:hasMember _:n682b632447e845ccaa5135ce44eed8c3b1,
+        _:n682b632447e845ccaa5135ce44eed8c3b2,
+        _:n682b632447e845ccaa5135ce44eed8c3b3 .
 
 <hasResult> a owl:ObjectProperty ;
     rdfs:label "has result"@en ;
@@ -176,17 +176,17 @@ owl:ObjectProperty ns1:hasMember <hasResult>,
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" ;
     owl:imports <check_method> .
 
-_:nd716c9a7b18b4bc29d9a6c6272e7f042b1 a owl:Restriction ;
+_:n682b632447e845ccaa5135ce44eed8c3b1 a owl:Restriction ;
     owl:cardinality 1 ;
     owl:onProperty <conforms> ;
     ns1:superClassOf <ComplianceVerificationReport> .
 
-_:nd716c9a7b18b4bc29d9a6c6272e7f042b2 a owl:Restriction ;
+_:n682b632447e845ccaa5135ce44eed8c3b2 a owl:Restriction ;
     owl:cardinality 1 ;
     owl:onProperty <verificationFocus> ;
     ns1:superClassOf <VerificationResult> .
 
-_:nd716c9a7b18b4bc29d9a6c6272e7f042b3 a owl:Restriction ;
+_:n682b632447e845ccaa5135ce44eed8c3b3 a owl:Restriction ;
     owl:cardinality 1 ;
     owl:onProperty <hasSeverity> ;
     ns1:superClassOf <VerificationResult> .

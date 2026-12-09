@@ -12,7 +12,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-_:n73a4f4f7a38f476c86c8e6c4073e6c90b1 a rdfs:Class,
+_:nf15781444b984c5292a54f5aba7b3d77b1 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <FeatureOfInterest> <Property> <CheckMethod> ) ;
     ns1:inDomainOf <hasValue> .
@@ -45,11 +45,11 @@ schema1:name a owl:AnnotationProperty .
 
 schema1:url a owl:AnnotationProperty .
 
-rdfs:Class ns1:hasMember _:n73a4f4f7a38f476c86c8e6c4073e6c90b1 .
+rdfs:Class ns1:hasMember _:nf15781444b984c5292a54f5aba7b3d77b1 .
 
 xsd:string ns1:inRangeOf <asText> .
 
-owl:Class ns1:hasMember _:n73a4f4f7a38f476c86c8e6c4073e6c90b1 .
+owl:Class ns1:hasMember _:nf15781444b984c5292a54f5aba7b3d77b1 .
 
 owl:Ontology ns1:hasMember <> .
 
@@ -130,7 +130,7 @@ owl:FunctionalProperty ns1:hasMember <asText>,
     dct:creator <edlira>,
         <pan> ;
     dct:description "The Architecture, Engineering and Construction Compliance Checking and Permitting ontology (AEC3PO), based on the statements on building compliance-related document and design codes."@en ;
-    dct:modified "2025-04-22"^^xsd:date ;
+    dct:modified "2026-12-09"^^xsd:date ;
     dct:title "AEC3PO"@en ;
     vann:preferredNamespacePrefix "aec3po" ;
     vann:preferredNamespaceUri "https://w3id.org/lbd/aec3po/" ;
@@ -152,9 +152,9 @@ owl:FunctionalProperty ns1:hasMember <asText>,
 <asText> a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "as text"@en ;
-    dct:description "de facto used to link something (anything: property, statement, property design, check, cell, column, ...) to a literal string."@en ;
+    dct:description "de facto used to link something (anything: property, statement, check, cell, column, ...) to a literal string."@en ;
     dct:title "as text"@en ;
-    rdfs:comment "de facto used to link something (anything: property, statement, property design, check, cell, column, ...) to a literal string."@en ;
+    rdfs:comment "de facto used to link something (anything: property, statement, check, cell, column, ...) to a literal string."@en ;
     rdfs:isDefinedBy <> ;
     rdfs:range xsd:string ;
     skos:hiddenLabel "text" .
@@ -162,10 +162,10 @@ owl:FunctionalProperty ns1:hasMember <asText>,
 <hasValue> a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "has value"@en ;
-    dct:description "de facto used to link something (anything: property, property design, check, cell, column, ...) to a value, expressed as a literal."@en ;
+    dct:description "de facto used to link something (anything: property, check, cell, column, ...) to a value, expressed as a literal."@en ;
     dct:title "has value"@en ;
-    rdfs:comment "de facto used to link something (anything: property, property design, check, cell, column, ...) to a value, expressed as a literal."@en ;
-    rdfs:domain _:n73a4f4f7a38f476c86c8e6c4073e6c90b1 ;
+    rdfs:comment "de facto used to link something (anything: property, check, cell, column, ...) to a value, expressed as a literal."@en ;
+    rdfs:domain _:nf15781444b984c5292a54f5aba7b3d77b1 ;
     rdfs:isDefinedBy <> ;
     skos:note "The value of the literal may be a XSD literal (boolean, integer, decimal, string), it may also use custom datatypes such as cdt:ucum"@en .
 

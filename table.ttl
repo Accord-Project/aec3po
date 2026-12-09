@@ -10,17 +10,17 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-_:na8b56a9527494bb18b743e39b8f57d6fb1 a rdfs:Class,
+_:nb01d4609da1d4036b9d27fdb8e9579b3b1 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> <Row> <Column> ) ;
     ns1:inDomainOf <contains> .
 
-_:na8b56a9527494bb18b743e39b8f57d6fb12 a rdfs:Class,
+_:nb01d4609da1d4036b9d27fdb8e9579b3b12 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> ) ;
     ns1:inDomainOf <caption> .
 
-_:na8b56a9527494bb18b743e39b8f57d6fb6 a rdfs:Class,
+_:nb01d4609da1d4036b9d27fdb8e9579b3b6 a rdfs:Class,
         owl:Class ;
     owl:unionOf ( <Table> <Image> <Row> <Column> <Cell> ) ;
     ns1:inRangeOf <isContainedIn> .
@@ -88,7 +88,7 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:description "The caption of a table, image, etc. "@en ;
     dct:title "caption"@en ;
     rdfs:comment "The caption of a table, image, etc. "@en ;
-    rdfs:domain _:na8b56a9527494bb18b743e39b8f57d6fb12 ;
+    rdfs:domain _:nb01d4609da1d4036b9d27fdb8e9579b3b12 ;
     rdfs:isDefinedBy <table> .
 
 <contains> a owl:ObjectProperty ;
@@ -96,7 +96,7 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:description "A container contains a table and its caption. A table contains row, columns and other elements."@en ;
     dct:title "Contains"@en ;
     rdfs:comment "A container contains a table and its caption. A table contains row, columns and other elements."@en ;
-    rdfs:domain _:na8b56a9527494bb18b743e39b8f57d6fb1 ;
+    rdfs:domain _:nb01d4609da1d4036b9d27fdb8e9579b3b1 ;
     rdfs:isDefinedBy <table> .
 
 <isContainedIn> a owl:ObjectProperty ;
@@ -105,20 +105,20 @@ owl:ObjectProperty ns1:hasMember <contains>,
     dct:title "is contained by"@en ;
     rdfs:comment "A table contains row, columns and other elements."@en ;
     rdfs:isDefinedBy <table> ;
-    rdfs:range _:na8b56a9527494bb18b743e39b8f57d6fb6 .
+    rdfs:range _:nb01d4609da1d4036b9d27fdb8e9579b3b6 .
 
-rdfs:Class ns1:hasMember _:na8b56a9527494bb18b743e39b8f57d6fb1,
-        _:na8b56a9527494bb18b743e39b8f57d6fb12,
-        _:na8b56a9527494bb18b743e39b8f57d6fb6,
+rdfs:Class ns1:hasMember _:nb01d4609da1d4036b9d27fdb8e9579b3b1,
+        _:nb01d4609da1d4036b9d27fdb8e9579b3b12,
+        _:nb01d4609da1d4036b9d27fdb8e9579b3b6,
         <Cell>,
         <Column>,
         <Container>,
         <Row>,
         <Table> .
 
-owl:Class ns1:hasMember _:na8b56a9527494bb18b743e39b8f57d6fb1,
-        _:na8b56a9527494bb18b743e39b8f57d6fb12,
-        _:na8b56a9527494bb18b743e39b8f57d6fb6,
+owl:Class ns1:hasMember _:nb01d4609da1d4036b9d27fdb8e9579b3b1,
+        _:nb01d4609da1d4036b9d27fdb8e9579b3b12,
+        _:nb01d4609da1d4036b9d27fdb8e9579b3b6,
         <Cell>,
         <Column>,
         <Container>,
